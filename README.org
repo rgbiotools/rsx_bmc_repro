@@ -24,7 +24,7 @@ pixi run bench
 
 The package is self-contained: all build and run logic lives in =pixi.toml= tasks
 (there are no helper shell scripts). Run as dependencies of =smoke=/=bench=:
-- =build-rsx= clones =rsx-rs= at the pinned =v0.2.2= tag into =rsx-rs/= and builds
+- =build-rsx= clones =rsx-rs= at the pinned =v0.2.3= tag into =rsx-rs/= and builds
   the =rsx= binary;
 - =build-radsex= clones and builds the C++ RADSex v1.2.0 reference into
   =tools/radsex=, so no system =radsex= install is needed;
@@ -73,6 +73,6 @@ Primary paper: rsx BMC Bioinformatics (in prep/submission). Cite the rsx-rs repo
 
 * Relation to rsx-rs
 The workflow drives the analysis and plotting scripts in =rsx-rs/benchmarks/= from a
-pinned clone (=v0.2.2=), so the repro and the upstream source never drift. =build-rsx=
+pinned clone (=v0.2.3=), so the repro and the upstream source never drift. =build-rsx=
 performs the clone and =cargo build --release -p rsx-cli=; the exact commit and binary
 version are recorded in MANIFEST.txt after a run.

@@ -12,7 +12,7 @@ repository-code: "https://github.com/HaoZeke/rsx-rs"
 license: GPL-3.0-or-later
 doi: "10.5281/zenodo.20531539"
 version: "0.2.2"
-commit: "rsx-rs v0.2.2; see MANIFEST.txt in the archive for the exact commit hash and rsx binary version"
+commit: "rsx-rs v0.2.3; see MANIFEST.txt in the archive for the exact commit hash and rsx binary version"
 date-released: 2026-06-04
 references:
   - type: article
