@@ -1,0 +1,40 @@
+# Full matrix for the paper benchmarks.
+
+rsx_repo: rsx-rs
+rsx_bin: rsx-rs/target/release/rsx
+radsex_bin: tools/radsex
+threads: 16
+download_method: ena
+work_dir: work
+literature_workdir: work/literature-workdir
+literature_manifest: benchmarks/literature_datasets.tsv
+results_dir: results
+data_dir: benchmarks/data
+
+synthetic_scales:
+  - small
+  - medium
+  - large
+
+literature_datasets:
+  - danio_albolineatus
+  - notothenia_rossii
+  - plecoglossus_altivelis
+  - tinca_tinca
+
+min_depths: [1, 2, 5, 10]
+
+# Low-depth mode sweep (depth-stability figure) and the prior x linked-probability
+# grid behind the prior-sensitivity heatmap.
+low_depths: [3, 5, 8, 10]
+priors: [0.001, 0.005, 0.01, 0.02, 0.05, 0.1]
+p_sexes: [0.8, 0.85, 0.9, 0.95]
+
+commands:
+  - process
+  - distrib
+  - signif
+  - depth
+  - freq
+
+medaka: false

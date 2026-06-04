@@ -1,0 +1,11 @@
+
+# generated / heavy artifacts (recreated by `pixi run bench`)
+.pixi/
+rsx-rs/
+tools/
+work/
+work-smoke/
+.snakemake/
+results/
+*.tar.xz
+*.tar.xz.sha256

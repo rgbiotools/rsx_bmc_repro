@@ -1,0 +1,39 @@
+[workspace]
+authors = ["Rohit Goswami <rgoswami@ieee.org>"]
+channels = ["conda-forge", "bioconda"]
+description = "rsx_bmc_repro: Snakemake reproducibility package for rsx BMC Bioinformatics benchmarks."
+name = "rsx_bmc_repro"
+platforms = ["linux-64", "osx-64", "osx-arm64"]
+version = "0.2.2"
+
+[dependencies]
+rust = ">=1.85"
+python = ">=3.11"
+bc = "*"
+cmake = "*"
+compilers = ">=1.8"
+git = "*"
+make = "*"
+maturin = ">=1.5"
+matplotlib-base = "*"
+pandas = ">=2.2,<3"
+pkg-config = "*"
+plotnine = "*"
+snakemake-minimal = ">=8.0"
+sra-tools = "*"
+zlib = "*"
+
+[pypi-dependencies]
+siuba = "*"
+
+# All build/run logic lives here as pixi tasks; there are no helper shell scripts.
+# build-rsx clones rsx-rs at the pinned release and builds the rsx binary;
+# build-radsex clones+builds the C++ RADSex 1.2.0 reference; build-python installs
+# the pyrsx extension that the mode/unlock/binding analyses import.
+[tasks]
+build-rsx = "bash -c 'set -e; if [ ! -x rsx-rs/target/release/rsx ]; then if [ ! -d rsx-rs/.git ]; then git clone --branch v0.2.2 --depth 1 https://github.com/HaoZeke/rsx-rs rsx-rs; fi; cargo build --release --manifest-path rsx-rs/Cargo.toml -p rsx-cli; fi; rsx-rs/target/release/rsx --version'"
+build-radsex = { cmd = "bash -c 'set -e; if [ ! -x tools/radsex ]; then mkdir -p tools; export RADSEX_PREFIX=\"$PWD/tools/radsex-cpp\" RADSEX_BUILD_JOBS=\"${RADSEX_BUILD_JOBS:-8}\"; bin=$(bash rsx-rs/benchmarks/build_radsex_cpp.sh | tail -1); ln -sf \"$bin\" tools/radsex; fi; echo radsex-ready'", depends-on = ["build-rsx"] }
+build-python = { cmd = "bash -c 'set -e; PYO3_USE_ABI3_FORWARD_COMPATIBILITY=1 maturin develop --release --manifest-path rsx-rs/rsx-python/Cargo.toml'", depends-on = ["build-rsx"] }
+smoke = { cmd = "snakemake smoke --profile profiles/builder --configfile config/smoke.yaml", depends-on = ["build-rsx", "build-radsex", "build-python"] }
+bench = { cmd = "snakemake all --profile profiles/builder --configfile config/config.yaml", depends-on = ["build-rsx", "build-radsex", "build-python"] }
+package-archive = "bash -c 'set -e; ts=$(date -u +%Y%m%d); out=rsx_bmc_repro_archive_${ts}.tar.xz; tar --exclude=./.pixi --exclude=./.git --exclude=./rsx-rs --exclude=./tools --exclude=./work --exclude=./work-smoke --exclude=./.snakemake --exclude=__pycache__ -cJf \"$out\" .; sha256sum \"$out\" | tee \"$out.sha256\"'"

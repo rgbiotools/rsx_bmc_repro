@@ -1,0 +1,78 @@
+#+TITLE: rsx_bmc_repro
+#+AUTHOR: Rohit Goswami
+#+OPTIONS: toc:nil
+
+Snakemake + pixi reproducibility harness for the benchmarks in the rsx BMC Bioinformatics paper ("rsx: a high-performance streaming toolkit for RAD-seq sex determination").
+
+This package follows the exact shape of other MCA/Zenodo repro entries in this collection (e.g. gprd_orchestrator, nebmmf_repro): pixi envs, profiles/<machine>/ for snakemake, workflow/Snakefile with param sweeps, smoke vs full configs, results, and archive tarball for deposition.
+
+* What this reproduces
+- Synthetic RAD-seq-like timing regression suite (small/medium/large scales for process/distrib/signif/depth/freq/map/subset).
+- Literature-derived biological panel: 4 public RAD-seq datasets (danio, notothenia, plecoglossus, tinca) from the RADSex paper workflow, run at min-depth 1/2/5/10. Includes timing breakdown, same-input speedup vs C++ RADSex v1.2.0, Bayesian evidence, triage, prior sensitivity, depth stability, Python bindings parity.
+
+All numbers/figures in the paper come from these runs (or the tracked results CSVs).
+
+* Quick start (heavy builder)
+#+begin_src bash
+cd /path/to/rsx_bmc_repro
+pixi install
+# smoke (tiny matrix, fast sanity); builds rsx + RADSex 1.2.0 first
+pixi run smoke
+# full paper matrix; downloads the literature FASTQs on first run
+pixi run bench
+#+end_src
+
+The package is self-contained: all build and run logic lives in =pixi.toml= tasks
+(there are no helper shell scripts). Run as dependencies of =smoke=/=bench=:
+- =build-rsx= clones =rsx-rs= at the pinned =v0.2.2= tag into =rsx-rs/= and builds
+  the =rsx= binary;
+- =build-radsex= clones and builds the C++ RADSex v1.2.0 reference into
+  =tools/radsex=, so no system =radsex= install is needed;
+- =build-python= installs the =pyrsx= extension (used by the mode/unlock/binding
+  analyses).
+
+A single =pixi run bench= regenerates **every** figure and data file the paper
+uses: the speedup tables (all 56 paired command/dataset/depth timings, including
+=depth=), Bayesian evidence, mode/QC effects, biological unlocks, sex-system
+inference, candidate triage, prior-sensitivity heatmap, depth stability, Python
+bindings parity, and all =results/figures/= plots. Outputs land in =results/=.
+
+=pixi run package-archive= produces the Zenodo / Materials Cloud Archive tarball.
+
+* Data
+- Synthetic: generated on the fly by the synthetic benchmark rule from the data
+  shipped in the cloned =rsx-rs/benchmarks/data=.
+- Literature: public SRA/BioProject accessions in =benchmarks/literature_datasets.tsv=,
+  downloaded by the workflow on first run (ENA). The heavyweight FASTQs and the
+  regenerated marker-table workdir are recreated by the workflow and excluded from
+  the deposition tarball. See =rsx-rs/benchmarks/literature_benchmarks.org= (in the
+  cloned checkout) for full biological context and the RADSex references.
+
+* Archive for Zenodo/MCA
+After a successful full run on the builder profile (or equivalent 16-core machine):
+#+begin_src bash
+pixi run package-archive
+# produces rsx_bmc_repro_archive_YYYYMMDD.tar.xz (or similar)
+#+end_src
+
+The tar contains:
+- the full repro tree (pixi.toml/lock, workflow/Snakefile, profiles, config, README, CITATION, LICENSE)
+- results/ with the regenerated CSVs and plots
+- benchmarks/literature_datasets.tsv (accession manifest)
+- MANIFEST.txt with release/source provenance (rsx-rs commit + version) and re-run entry points
+
+The cloned =rsx-rs/=, the built =tools/=, and the downloaded =work/= are excluded
+from the tarball; =pixi run bench= recreates them on extraction.
+
+Extract on a machine with pixi, cd into the tree, then `pixi run bench` to regenerate.
+
+* Citation
+See CITATION.cff .
+
+Primary paper: rsx BMC Bioinformatics (in prep/submission). Cite the rsx-rs repo + this archive (Zenodo DOI 10.5281/zenodo.20531539) + the original RADSex DOI 10.1111/1755-0998.13360 for the literature datasets.
+
+* Relation to rsx-rs
+The workflow drives the analysis and plotting scripts in =rsx-rs/benchmarks/= from a
+pinned clone (=v0.2.2=), so the repro and the upstream source never drift. =build-rsx=
+performs the clone and =cargo build --release -p rsx-cli=; the exact commit and binary
+version are recorded in MANIFEST.txt after a run.
