@@ -257,9 +257,9 @@ rule literature_depth_stability:
         set -euo pipefail
         mkdir -p "{FIG}"
         python "{RSX_REPO}/benchmarks/summarise_depth_stability.py" \
-          --sweep "{input}" \
+          --input "{input}" \
           --summary "{output.csv}" \
-          --output "{FIG}"
+          --figure-dir "{FIG}"
         """
 
 
@@ -317,9 +317,9 @@ rule literature_prior_heatmap:
         set -euo pipefail
         mkdir -p "{FIG}"
         python "{RSX_REPO}/benchmarks/plot_prior_sensitivity_heatmap.py" \
-          --shard-dir "{RESULTS}/slurm" \
+          --slurm-dir "{RESULTS}/slurm" \
           --summary-csv "{output.csv}" \
-          --output "{FIG}"
+          --figure-dir "{FIG}"
         """
 
 
