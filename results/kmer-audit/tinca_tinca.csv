@@ -1,0 +1,5 @@
+input,k,sample_size,seed,sequence_count,substitution_cases,recovered,missed,recall
+literature-workdir/tinca_tinca/markers_table.tsv,8,250,20260727,250,70500,62273,8227,0.883304964539
+literature-workdir/tinca_tinca/markers_table.tsv,16,250,20260727,250,70500,56487,14013,0.801234042553
+literature-workdir/tinca_tinca/markers_table.tsv,24,250,20260727,250,70500,50695,19805,0.719078014184
+literature-workdir/tinca_tinca/markers_table.tsv,32,250,20260727,250,70500,44895,25605,0.636808510638

@@ -1,0 +1,5 @@
+input,k,sample_size,seed,sequence_count,substitution_cases,recovered,missed,recall
+literature-workdir/plecoglossus_altivelis/markers_table.tsv,8,250,20260727,250,70500,61832,8668,0.87704964539
+literature-workdir/plecoglossus_altivelis/markers_table.tsv,16,250,20260727,250,70500,55649,14851,0.78934751773
+literature-workdir/plecoglossus_altivelis/markers_table.tsv,24,250,20260727,250,70500,50167,20333,0.711588652482
+literature-workdir/plecoglossus_altivelis/markers_table.tsv,32,250,20260727,250,70500,44528,25972,0.631602836879

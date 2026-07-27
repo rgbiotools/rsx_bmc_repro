@@ -1,0 +1,5 @@
+input,k,sample_size,seed,sequence_count,substitution_cases,recovered,missed,recall
+literature-workdir/notothenia_rossii/markers_table.tsv,8,250,20260727,250,70500,62490,8010,0.886382978723
+literature-workdir/notothenia_rossii/markers_table.tsv,16,250,20260727,250,70500,56741,13759,0.804836879433
+literature-workdir/notothenia_rossii/markers_table.tsv,24,250,20260727,250,70500,51010,19490,0.723546099291
+literature-workdir/notothenia_rossii/markers_table.tsv,32,250,20260727,250,70500,45270,25230,0.642127659574

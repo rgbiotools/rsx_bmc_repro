@@ -1,0 +1,5 @@
+input,k,sample_size,seed,sequence_count,substitution_cases,recovered,missed,recall
+literature-workdir/danio_albolineatus/markers_table.tsv,8,250,20260727,250,70500,62680,7820,0.889078014184
+literature-workdir/danio_albolineatus/markers_table.tsv,16,250,20260727,250,70500,56888,13612,0.806921985816
+literature-workdir/danio_albolineatus/markers_table.tsv,24,250,20260727,250,70500,51088,19412,0.72465248227
+literature-workdir/danio_albolineatus/markers_table.tsv,32,250,20260727,250,70500,45252,25248,0.641872340426
