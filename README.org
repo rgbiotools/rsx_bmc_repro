@@ -9,6 +9,10 @@ This package follows the exact shape of other MCA/Zenodo repro entries in this c
 * What this reproduces
 - Synthetic RAD-seq-like timing regression suite (small/medium/large scales for process/distrib/signif/depth/freq/map/subset).
 - Literature-derived biological panel: 4 public RAD-seq datasets (danio, notothenia, plecoglossus, tinca) from the RADSex paper workflow, run at min-depth 1/2/5/10. Includes timing breakdown, same-input speedup vs C++ RADSex v1.2.0, Bayesian evidence, triage, prior sensitivity, depth stability, Python bindings parity.
+- Independent amphibian panel: the deposited /Rana berlandieri/ Stacks archive
+  (334,411 catalog loci and phenotypic sex labels) is converted to the RADSex
+  marker-table representation, analyzed at depths 1/2/5/10 with Bonferroni and
+  FDR procedures, and compared with the deposited XY/ZW candidate FASTAs.
 - Exact depth-median contract: odd sample counts select the middle depth, while
   even sample counts average the adjacent middle depths and preserve
   half-integer values.
@@ -32,12 +36,14 @@ pixi run smoke
 pixi run bench
 # response evidence unit contracts
 pixi run response-tests
+# literature-derived amphibian matrix
+pixi run frog-validation
 #+end_src
 
 The package is self-contained: all build and run logic lives in =pixi.toml= tasks
 (there are no helper shell scripts). Run as dependencies of =smoke=/=bench=:
 - =build-rsx= clones =rsx-rs= at pinned commit
-  =d0d793cb5fd7c62a3fb04323343a26f98680c358= into =rsx-rs/=, verifies the
+  =208b22b607fb34a0eee13a34dab75dc129a2a869= into =rsx-rs/=, verifies the
   checkout, and builds the =rsx= binary;
 - =build-radsex= clones and builds the C++ RADSex v1.2.0 reference into
   =tools/radsex=, so no system =radsex= install is needed;

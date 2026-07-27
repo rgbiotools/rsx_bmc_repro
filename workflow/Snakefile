@@ -56,6 +56,7 @@ PLOT_FIGS = [
 localrules:
     all,
     smoke,
+    frog_validation,
     package_manifest,
 
 
@@ -100,6 +101,19 @@ rule smoke:
         RESULTS / "literature_benchmark_results.csv",
         RESULTS / "literature_benchmark_summary.tsv",
         RESULTS / "median_contract.tsv",
+
+
+rule frog_validation:
+    input:
+        FROG_RESULTS / "conversion_provenance.json",
+        FROG_RESULTS / "published_candidate_overlap.tsv",
+        expand(str(FROG_RESULTS / "triage_d{depth}.tsv"), depth=FROG_DEPTHS),
+        expand(
+            str(FROG_RESULTS / "signif_{correction}_{test}_d{depth}.tsv"),
+            correction=FROG_CORRECTIONS,
+            test=FROG_TESTS,
+            depth=FROG_DEPTHS,
+        ),
 
 
 rule median_contract:
