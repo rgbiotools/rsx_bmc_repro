@@ -1,3 +1,4 @@
+import json
 import os
 from pathlib import Path
 
@@ -18,6 +19,15 @@ THREADS = int(config.get("threads", 16))
 DOWNLOAD_METHOD = config.get("download_method", "ena")
 LITERATURE_MANIFEST = Path(config.get("literature_manifest", "benchmarks/literature_datasets.tsv"))
 MEDIAN_FIXTURE = Path("fixtures/median-contract")
+FROG_SPEC_PATH = Path("config/rana_berlandieri_validation.json")
+FROG_SPEC = json.loads(FROG_SPEC_PATH.read_text())
+FROG_DEPTHS = [str(depth) for depth in FROG_SPEC["depths"]]
+FROG_CORRECTIONS = FROG_SPEC["corrections"]
+FROG_TESTS = FROG_SPEC["tests"]
+FROG_DOWNLOAD = WORK / "literature-downloads" / FROG_SPEC["archive_name"]
+FROG_SOURCE = WORK / "rana-berlandieri-source"
+FROG_WORK = LITERATURE_WORK / FROG_SPEC["dataset"]
+FROG_RESULTS = RESULTS / "rana-berlandieri"
 
 ROOT = Path(os.getcwd())
 RSX_REPO = Path(config.get("rsx_repo", os.environ.get("RSX_REPO", ROOT / "rsx-rs"))).expanduser()
@@ -73,6 +83,15 @@ rule all:
         RESULTS / "MANIFEST.txt",
         RESULTS / "median_contract.tsv",
         expand(str(RESULTS / "kmer-audit" / "{ds}.csv"), ds=DATASETS),
+        FROG_RESULTS / "conversion_provenance.json",
+        FROG_RESULTS / "published_candidate_overlap.tsv",
+        expand(str(FROG_RESULTS / "triage_d{depth}.tsv"), depth=FROG_DEPTHS),
+        expand(
+            str(FROG_RESULTS / "signif_{correction}_{test}_d{depth}.tsv"),
+            correction=FROG_CORRECTIONS,
+            test=FROG_TESTS,
+            depth=FROG_DEPTHS,
+        ),
 
 
 rule smoke:
@@ -101,6 +120,151 @@ rule median_contract:
           --output-file "{output}" \
           --min-frequency 0
         diff -u "{input.expected}" "{output}"
+        """
+
+
+rule rana_berlandieri_archive:
+    input:
+        spec=FROG_SPEC_PATH,
+    output:
+        archive=FROG_DOWNLOAD,
+        checksum=FROG_DOWNLOAD.with_suffix(FROG_DOWNLOAD.suffix + ".md5.ok"),
+    params:
+        url=FROG_SPEC["archive_url"],
+        md5=FROG_SPEC["archive_md5"],
+    shell:
+        r"""
+        set -euo pipefail
+        mkdir -p "{WORK}/literature-downloads"
+        curl -L --fail --show-error --output "{output.archive}.part" "{params.url}"
+        echo "{params.md5}  {output.archive}.part" | md5sum --check -
+        mv "{output.archive}.part" "{output.archive}"
+        echo "{params.md5}" > "{output.checksum}"
+        """
+
+
+rule rana_berlandieri_extract:
+    input:
+        archive=FROG_DOWNLOAD,
+        checksum=FROG_DOWNLOAD.with_suffix(FROG_DOWNLOAD.suffix + ".md5.ok"),
+    output:
+        directory(FROG_SOURCE),
+    params:
+        outer="R_berlandieri_Stacks_and_sex_linked_markers",
+    shell:
+        r"""
+        set -euo pipefail
+        mkdir -p "{output}"
+        tar -xzf "{input.archive}" -C "{output}"
+        tar -xzf "{output}/{params.outer}/R_berlandieri_Stacks.tgz" \
+          -C "{output}/{params.outer}"
+        """
+
+
+rule rana_berlandieri_convert:
+    input:
+        source=FROG_SOURCE,
+        spec=FROG_SPEC_PATH,
+    output:
+        markers=FROG_WORK / "markers_table.tsv",
+        popmap=FROG_WORK / "popmap.tsv",
+        provenance=FROG_RESULTS / "conversion_provenance.json",
+    params:
+        catalog=FROG_SPEC["catalog_member"],
+        matches=FROG_SPEC["matches_member"],
+        sex_info=FROG_SPEC["sex_info_member"],
+        dataset_doi=FROG_SPEC["dataset_doi"],
+        archive_url=FROG_SPEC["archive_url"],
+        archive_md5=FROG_SPEC["archive_md5"],
+    shell:
+        r"""
+        set -euo pipefail
+        mkdir -p "{FROG_WORK}" "{FROG_RESULTS}"
+        python scripts/stacks_to_radsex.py \
+          --catalog "{input.source}/{params.catalog}" \
+          --matches-dir "{input.source}/{params.matches}" \
+          --sex-info "{input.source}/{params.sex_info}" \
+          --marker-table "{output.markers}" \
+          --popmap "{output.popmap}" \
+          --provenance "{output.provenance}" \
+          --dataset-doi "{params.dataset_doi}" \
+          --archive-url "{params.archive_url}" \
+          --archive-md5 "{params.archive_md5}"
+        """
+
+
+rule rana_berlandieri_triage:
+    input:
+        markers=FROG_WORK / "markers_table.tsv",
+        popmap=FROG_WORK / "popmap.tsv",
+    output:
+        FROG_RESULTS / "triage_d{depth}.tsv",
+    params:
+        groups=FROG_SPEC["groups"],
+    wildcard_constraints:
+        depth="|".join(FROG_DEPTHS),
+    shell:
+        r"""
+        set -euo pipefail
+        "{RSX_BIN}" triage \
+          --markers-table "{input.markers}" \
+          --popmap "{input.popmap}" \
+          --output-file "{output}" \
+          --min-depth "{wildcards.depth}" \
+          --groups "{params.groups}"
+        """
+
+
+rule rana_berlandieri_signif:
+    input:
+        markers=FROG_WORK / "markers_table.tsv",
+        popmap=FROG_WORK / "popmap.tsv",
+    output:
+        FROG_RESULTS / "signif_{correction}_{test}_d{depth}.tsv",
+    params:
+        groups=FROG_SPEC["groups"],
+    wildcard_constraints:
+        correction="|".join(FROG_CORRECTIONS),
+        test="|".join(FROG_TESTS),
+        depth="|".join(FROG_DEPTHS),
+    shell:
+        r"""
+        set -euo pipefail
+        "{RSX_BIN}" signif \
+          --markers-table "{input.markers}" \
+          --popmap "{input.popmap}" \
+          --output-file "{output}" \
+          --min-depth "{wildcards.depth}" \
+          --groups "{params.groups}" \
+          --correction "{wildcards.correction}" \
+          --test "{wildcards.test}"
+        """
+
+
+rule rana_berlandieri_candidate_overlap:
+    input:
+        source=FROG_SOURCE,
+        triage=expand(
+            str(FROG_RESULTS / "triage_d{depth}.tsv"),
+            depth=FROG_DEPTHS,
+        ),
+    output:
+        FROG_RESULTS / "published_candidate_overlap.tsv",
+    params:
+        xy=FROG_SPEC["xy_candidates_member"],
+        zw=FROG_SPEC["zw_candidates_member"],
+        triage_args=" ".join(
+            f"--triage {depth}={FROG_RESULTS / f'triage_d{depth}.tsv'}"
+            for depth in FROG_DEPTHS
+        ),
+    shell:
+        r"""
+        set -euo pipefail
+        python scripts/compare_published_candidates.py \
+          --published "XY={input.source}/{params.xy}" \
+          --published "ZW={input.source}/{params.zw}" \
+          {params.triage_args} \
+          --output "{output}"
         """
 
 
