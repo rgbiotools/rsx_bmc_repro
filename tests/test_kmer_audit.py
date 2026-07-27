@@ -48,6 +48,24 @@ class KmerAuditTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "shorter than k"):
             audit.audit_sequences(["ACG"], 4)
 
+    def test_marker_sampling_is_seeded_and_bounded(self):
+        audit = load_audit_module()
+        with tempfile.TemporaryDirectory() as directory:
+            marker_table = Path(directory) / "markers.tsv"
+            rows = ["#Number of markers: 20", "id\tsequence\tsample"]
+            rows.extend(
+                f"{index}\tACGTTG{index % 10}A\t1" for index in range(20)
+            )
+            marker_table.write_text("\n".join(rows) + "\n")
+
+            first = audit.read_marker_sequences(marker_table, sample_size=5, seed=17)
+            repeated = audit.read_marker_sequences(marker_table, sample_size=5, seed=17)
+            different = audit.read_marker_sequences(marker_table, sample_size=5, seed=19)
+
+            self.assertEqual(len(first), 5)
+            self.assertEqual(first, repeated)
+            self.assertNotEqual(first, different)
+
     def test_cli_writes_a_machine_readable_audit(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -67,6 +85,10 @@ class KmerAuditTests(unittest.TestCase):
                     str(marker_table),
                     "--k",
                     "4",
+                    "--sample-size",
+                    "1",
+                    "--seed",
+                    "17",
                     "--output",
                     str(output),
                 ],
@@ -76,11 +98,13 @@ class KmerAuditTests(unittest.TestCase):
             with output.open(newline="") as stream:
                 rows = list(csv.DictReader(stream))
             self.assertEqual(len(rows), 1)
-            self.assertEqual(rows[0]["sequence_count"], "2")
-            self.assertEqual(rows[0]["substitution_cases"], str(2 * 8 * 3))
+            self.assertEqual(rows[0]["sequence_count"], "1")
+            self.assertEqual(rows[0]["sample_size"], "1")
+            self.assertEqual(rows[0]["seed"], "17")
+            self.assertEqual(rows[0]["substitution_cases"], str(8 * 3))
             self.assertEqual(
                 int(rows[0]["recovered"]) + int(rows[0]["missed"]),
-                2 * 8 * 3,
+                8 * 3,
             )
 
 
