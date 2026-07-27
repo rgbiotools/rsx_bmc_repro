@@ -31,11 +31,11 @@ zlib = "*"
 siuba = "*"
 
 # All build/run logic lives here as pixi tasks; there are no helper shell scripts.
-# build-rsx clones rsx-rs at the pinned release and builds the rsx binary;
+# build-rsx clones rsx-rs at the pinned revision and builds the rsx binary;
 # build-radsex clones+builds the C++ RADSex 1.2.0 reference; build-python installs
 # the pyrsx extension that the mode/unlock/binding analyses import.
 [tasks]
-build-rsx = "bash -c 'set -e; if [ ! -x rsx-rs/target/release/rsx ]; then if [ ! -d rsx-rs/.git ]; then git clone --branch v0.2.3 --depth 1 https://github.com/HaoZeke/rsx-rs rsx-rs; fi; cargo build --release --manifest-path rsx-rs/Cargo.toml -p rsx-cli; fi; rsx-rs/target/release/rsx --version'"
+build-rsx = "bash -c 'set -e; commit=463f98c11f8bf6a15ea07e2849ee5a0fda14eeef; if [ ! -d rsx-rs/.git ]; then git clone --filter=blob:none https://github.com/HaoZeke/rsx-rs rsx-rs; fi; git -C rsx-rs fetch --depth 1 origin \"$commit\"; git -C rsx-rs checkout --detach \"$commit\"; test \"$(git -C rsx-rs rev-parse HEAD)\" = \"$commit\"; cargo build --release --manifest-path rsx-rs/Cargo.toml -p rsx-cli; rsx-rs/target/release/rsx --version'"
 build-radsex = { cmd = "bash -c 'set -e; if [ ! -x tools/radsex ]; then mkdir -p tools; export RADSEX_PREFIX=\"$PWD/tools/radsex-cpp\" RADSEX_BUILD_JOBS=\"${RADSEX_BUILD_JOBS:-8}\"; bin=$(bash rsx-rs/benchmarks/build_radsex_cpp.sh | tail -1); ln -sf \"$bin\" tools/radsex; fi; echo radsex-ready'", depends-on = ["build-rsx"] }
 build-python = { cmd = "bash -c 'set -e; py=$(command -v python); PYO3_USE_ABI3_FORWARD_COMPATIBILITY=1 maturin build --release -i \"$py\" --manifest-path rsx-rs/rsx-python/Cargo.toml --out dist; \"$py\" -m pip install --force-reinstall --no-deps dist/pyrsx-*.whl; \"$py\" -c \"import pyrsx; print(\\\"pyrsx\\\", getattr(pyrsx, \\\"__version__\\\", \\\"ok\\\"))\"'", depends-on = ["build-rsx"] }
 smoke = { cmd = "snakemake smoke --profile profiles/builder --configfile config/smoke.yaml", depends-on = ["build-rsx", "build-radsex", "build-python"] }

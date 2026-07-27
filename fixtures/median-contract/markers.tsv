@@ -1,0 +1,6 @@
+#Number of markers : 4
+id	sequence	ind0	ind1	ind2
+m0	ACGT	1	0	0
+m1	CGTA	2	0	0
+m2	GTAC	3	1	0
+m3	TACG	4	2	1

@@ -1,0 +1,4 @@
+Sample	Group	Reads	Markers	Retained	Min_depth	Max_depth	Median_depth	Average_depth
+ind0	M	10	4	4	1	4	2.5	2
+ind1	F	3	2	4	0	2	0.5	0
+ind2	F	1	1	4	0	1	0	0
