@@ -21,6 +21,9 @@ min_depths: [5]
 low_depths: [5, 10]
 priors: [0.01, 0.05]
 p_sexes: [0.9]
+kmer_audit_ks: [8, 16, 24, 32]
+kmer_audit_sample_size: 10
+kmer_audit_seed: 20260727
 
 commands:
   - process

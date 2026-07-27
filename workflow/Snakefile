@@ -13,6 +13,9 @@ DEPTHS = [str(depth) for depth in config.get("min_depths", [5])]
 LOW_DEPTHS = [str(depth) for depth in config.get("low_depths", [3, 5, 8, 10])]
 PRIORS = [str(p) for p in config.get("priors", [0.001, 0.005, 0.01, 0.02, 0.05, 0.1])]
 PSEXES = [str(p) for p in config.get("p_sexes", [0.8, 0.85, 0.9, 0.95])]
+KMER_AUDIT_KS = [str(k) for k in config.get("kmer_audit_ks", [8, 16, 24, 32])]
+KMER_AUDIT_SAMPLE_SIZE = int(config.get("kmer_audit_sample_size", 250))
+KMER_AUDIT_SEED = int(config.get("kmer_audit_seed", 20260727))
 THREADS = int(config.get("threads", 16))
 DOWNLOAD_METHOD = config.get("download_method", "ena")
 LITERATURE_MANIFEST = Path(config.get("literature_manifest", "benchmarks/literature_datasets.tsv"))
@@ -71,6 +74,7 @@ rule all:
         FIG / "literature_speedup_pairs.tsv",
         RESULTS / "MANIFEST.txt",
         RESULTS / "median_contract.tsv",
+        expand(str(RESULTS / "kmer-audit" / "{ds}.csv"), ds=DATASETS),
 
 
 rule smoke:
@@ -99,6 +103,28 @@ rule median_contract:
           --output-file "{output}" \
           --min-frequency 0
         diff -u "{input.expected}" "{output}"
+        """
+
+
+rule literature_kmer_audit:
+    input:
+        RESULTS / "literature_benchmark_results.csv",
+    output:
+        RESULTS / "kmer-audit" / "{dataset}.csv",
+    params:
+        marker=lambda wildcards: LITERATURE_WORK / wildcards.dataset / "markers_table.tsv",
+        k_args=" ".join(f"--k {k}" for k in KMER_AUDIT_KS),
+    shell:
+        r"""
+        set -euo pipefail
+        test -f "{params.marker}"
+        mkdir -p "{RESULTS}/kmer-audit"
+        python scripts/audit_kmer_dedup.py \
+          --input "{params.marker}" \
+          {params.k_args} \
+          --sample-size {KMER_AUDIT_SAMPLE_SIZE} \
+          --seed {KMER_AUDIT_SEED} \
+          --output "{output}"
         """
 
 
