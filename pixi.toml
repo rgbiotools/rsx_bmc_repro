@@ -40,4 +40,5 @@ build-radsex = { cmd = "bash -c 'set -e; if [ ! -x tools/radsex ]; then mkdir -p
 build-python = { cmd = "bash -c 'set -e; py=$(command -v python); PYO3_USE_ABI3_FORWARD_COMPATIBILITY=1 maturin build --release -i \"$py\" --manifest-path rsx-rs/rsx-python/Cargo.toml --out dist; \"$py\" -m pip install --force-reinstall --no-deps dist/pyrsx-*.whl; \"$py\" -c \"import pyrsx; print(\\\"pyrsx\\\", getattr(pyrsx, \\\"__version__\\\", \\\"ok\\\"))\"'", depends-on = ["build-rsx"] }
 smoke = { cmd = "snakemake smoke --profile profiles/builder --configfile config/smoke.yaml", depends-on = ["build-rsx", "build-radsex", "build-python"] }
 bench = { cmd = "snakemake all --profile profiles/builder --configfile config/config.yaml", depends-on = ["build-rsx", "build-radsex", "build-python"] }
+response-tests = "python -m unittest discover -s tests"
 package-archive = "bash -c 'set -e; ts=$(date -u +%Y%m%d); out=rsx_bmc_repro_archive_${ts}.tar.xz; tar --exclude=./.pixi --exclude=./.git --exclude=./rsx-rs --exclude=./tools --exclude=./work --exclude=./work-smoke --exclude=./.snakemake --exclude=__pycache__ -cJf \"$out\" .; sha256sum \"$out\" | tee \"$out.sha256\"'"

@@ -12,6 +12,13 @@ This package follows the exact shape of other MCA/Zenodo repro entries in this c
 - Exact depth-median contract: odd sample counts select the middle depth, while
   even sample counts average the adjacent middle depths and preserve
   half-integer values.
+- Reviewer resource matrix: five runs per case on Terra and Elja, with raw and
+  aggregate wall, user, system, maximum-RSS, host, scale, and explicit thread
+  metadata under =results/response/=.
+- K-mer approximation audit: seeded samples from all four deposited marker
+  tables, every single-base substitution, and =k= values 8, 16, 24, and 32.
+  The tracked CSV files under =results/kmer-audit/= record recovered and missed
+  cases rather than claiming an edit-distance guarantee.
 
 All numbers/figures in the paper come from these runs (or the tracked results CSVs).
 
@@ -23,6 +30,8 @@ pixi install
 pixi run smoke
 # full paper matrix; downloads the literature FASTQs on first run
 pixi run bench
+# response evidence unit contracts
+pixi run response-tests
 #+end_src
 
 The package is self-contained: all build and run logic lives in =pixi.toml= tasks
@@ -42,6 +51,12 @@ inference, candidate triage, prior-sensitivity heatmap, depth stability, Python
 bindings parity, and all =results/figures/= plots. Outputs land in =results/=.
 
 =pixi run package-archive= produces the Zenodo / Materials Cloud Archive tarball.
+
+The full workflow regenerates the four-panel k-mer sweep from each
+=markers_table.tsv=. Cross-host resource runs use
+=scripts/run_response_benchmarks.sbatch= with =RSX_BENCH_HOST= set to the
+recorded host label; =config/response_benchmarks.json= defines the complete
+five-repetition matrix and the 1/2/4/8/16-thread =process= sweep.
 
 * Data
 - Synthetic: generated on the fly by the synthetic benchmark rule from the data
