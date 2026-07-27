@@ -61,7 +61,7 @@ class ResponseBenchmarkTests(unittest.TestCase):
                                 "dataset": "fixture",
                                 "implementation": "fixture",
                                 "command": "true",
-                                "threads": 1,
+                                "threads": None,
                                 "argv": ["/usr/bin/true"],
                             }
                         ],
@@ -89,6 +89,7 @@ class ResponseBenchmarkTests(unittest.TestCase):
                 raw_rows = list(csv.DictReader(stream))
             self.assertEqual(len(raw_rows), 2)
             self.assertEqual({row["host"] for row in raw_rows}, {"fixture-host"})
+            self.assertEqual({row["threads"] for row in raw_rows}, {"default"})
             with summary.open(newline="") as stream:
                 summary_rows = list(csv.DictReader(stream))
             self.assertEqual(len(summary_rows), 1)
