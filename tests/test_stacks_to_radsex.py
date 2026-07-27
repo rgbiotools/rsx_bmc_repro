@@ -41,8 +41,12 @@ class StacksToRadsexTests(unittest.TestCase):
             catalog = stacks / "batch_1.catalog.tags.tsv.gz"
             with gzip.open(catalog, "wt") as stream:
                 stream.write("# cstacks version 1.30\n")
-                stream.write("0\t1\t7\t\t0\t+\tconsensus\t0\tAAAA\t0\t0\t0\t0\n")
-                stream.write("0\t1\t8\t\t0\t+\tconsensus\t0\tCCCC\t0\t0\t0\t0\n")
+                stream.write(
+                    "0\t1\t7\t\t0\t+\tconsensus\t0\t1_10\tAAAA\t0\t0\t0\t0\n"
+                )
+                stream.write(
+                    "0\t1\t8\t\t0\t+\tconsensus\t0\t1_11\tCCCC\t0\t0\t0\t0\n"
+                )
 
             for sample, rows in {
                 "alice": [(7, 13), (7, 9), (8, 6)],
