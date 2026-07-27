@@ -6,7 +6,7 @@
       "dataset": "small",
       "implementation": "rust",
       "command": "depth",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "depth",
@@ -22,7 +22,7 @@
       "dataset": "small",
       "implementation": "rust",
       "command": "freq",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "freq",
@@ -38,7 +38,7 @@
       "dataset": "small",
       "implementation": "rust",
       "command": "distrib",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "distrib",
@@ -58,7 +58,7 @@
       "dataset": "small",
       "implementation": "rust",
       "command": "signif",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "signif",
@@ -78,7 +78,7 @@
       "dataset": "small",
       "implementation": "cpp",
       "command": "depth",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "depth",
@@ -94,7 +94,7 @@
       "dataset": "small",
       "implementation": "cpp",
       "command": "freq",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "freq",
@@ -110,7 +110,7 @@
       "dataset": "small",
       "implementation": "cpp",
       "command": "distrib",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "distrib",
@@ -130,7 +130,7 @@
       "dataset": "small",
       "implementation": "cpp",
       "command": "signif",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "signif",
@@ -150,7 +150,7 @@
       "dataset": "medium",
       "implementation": "rust",
       "command": "depth",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "depth",
@@ -166,7 +166,7 @@
       "dataset": "medium",
       "implementation": "rust",
       "command": "freq",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "freq",
@@ -182,7 +182,7 @@
       "dataset": "medium",
       "implementation": "rust",
       "command": "distrib",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "distrib",
@@ -202,7 +202,7 @@
       "dataset": "medium",
       "implementation": "rust",
       "command": "signif",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "signif",
@@ -222,7 +222,7 @@
       "dataset": "medium",
       "implementation": "cpp",
       "command": "depth",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "depth",
@@ -238,7 +238,7 @@
       "dataset": "medium",
       "implementation": "cpp",
       "command": "freq",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "freq",
@@ -254,7 +254,7 @@
       "dataset": "medium",
       "implementation": "cpp",
       "command": "distrib",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "distrib",
@@ -274,7 +274,7 @@
       "dataset": "medium",
       "implementation": "cpp",
       "command": "signif",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "signif",
@@ -294,7 +294,7 @@
       "dataset": "large",
       "implementation": "rust",
       "command": "depth",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "depth",
@@ -310,7 +310,7 @@
       "dataset": "large",
       "implementation": "rust",
       "command": "freq",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "freq",
@@ -326,7 +326,7 @@
       "dataset": "large",
       "implementation": "rust",
       "command": "distrib",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "distrib",
@@ -346,7 +346,7 @@
       "dataset": "large",
       "implementation": "rust",
       "command": "signif",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "rsx-rs/target/release/rsx",
         "signif",
@@ -366,7 +366,7 @@
       "dataset": "large",
       "implementation": "cpp",
       "command": "depth",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "depth",
@@ -382,7 +382,7 @@
       "dataset": "large",
       "implementation": "cpp",
       "command": "freq",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "freq",
@@ -398,7 +398,7 @@
       "dataset": "large",
       "implementation": "cpp",
       "command": "distrib",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "distrib",
@@ -418,7 +418,7 @@
       "dataset": "large",
       "implementation": "cpp",
       "command": "signif",
-      "threads": 1,
+      "threads": null,
       "argv": [
         "tools/radsex",
         "signif",
