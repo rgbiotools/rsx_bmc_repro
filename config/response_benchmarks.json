@@ -1,0 +1,618 @@
+{
+  "host_label": "set-by-RSX_BENCH_HOST",
+  "repetitions": 5,
+  "cases": [
+    {
+      "dataset": "small",
+      "implementation": "rust",
+      "command": "depth",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "depth",
+        "-t",
+        "rsx-rs/benchmarks/data/small/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/small/popmap.tsv",
+        "-o",
+        "{output_dir}/small_rust_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "small",
+      "implementation": "rust",
+      "command": "freq",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "freq",
+        "-t",
+        "rsx-rs/benchmarks/data/small/markers.tsv",
+        "-o",
+        "{output_dir}/small_rust_freq_r{rep}.tsv",
+        "-d",
+        "5"
+      ]
+    },
+    {
+      "dataset": "small",
+      "implementation": "rust",
+      "command": "distrib",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "distrib",
+        "-t",
+        "rsx-rs/benchmarks/data/small/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/small/popmap.tsv",
+        "-o",
+        "{output_dir}/small_rust_distrib_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "small",
+      "implementation": "rust",
+      "command": "signif",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "signif",
+        "-t",
+        "rsx-rs/benchmarks/data/small/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/small/popmap.tsv",
+        "-o",
+        "{output_dir}/small_rust_signif_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "small",
+      "implementation": "cpp",
+      "command": "depth",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "depth",
+        "-t",
+        "rsx-rs/benchmarks/data/small/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/small/popmap.tsv",
+        "-o",
+        "{output_dir}/small_cpp_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "small",
+      "implementation": "cpp",
+      "command": "freq",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "freq",
+        "-t",
+        "rsx-rs/benchmarks/data/small/markers.tsv",
+        "-o",
+        "{output_dir}/small_cpp_freq_r{rep}.tsv",
+        "-d",
+        "5"
+      ]
+    },
+    {
+      "dataset": "small",
+      "implementation": "cpp",
+      "command": "distrib",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "distrib",
+        "-t",
+        "rsx-rs/benchmarks/data/small/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/small/popmap.tsv",
+        "-o",
+        "{output_dir}/small_cpp_distrib_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "small",
+      "implementation": "cpp",
+      "command": "signif",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "signif",
+        "-t",
+        "rsx-rs/benchmarks/data/small/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/small/popmap.tsv",
+        "-o",
+        "{output_dir}/small_cpp_signif_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "medium",
+      "implementation": "rust",
+      "command": "depth",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "depth",
+        "-t",
+        "rsx-rs/benchmarks/data/medium/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/medium/popmap.tsv",
+        "-o",
+        "{output_dir}/medium_rust_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "medium",
+      "implementation": "rust",
+      "command": "freq",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "freq",
+        "-t",
+        "rsx-rs/benchmarks/data/medium/markers.tsv",
+        "-o",
+        "{output_dir}/medium_rust_freq_r{rep}.tsv",
+        "-d",
+        "5"
+      ]
+    },
+    {
+      "dataset": "medium",
+      "implementation": "rust",
+      "command": "distrib",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "distrib",
+        "-t",
+        "rsx-rs/benchmarks/data/medium/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/medium/popmap.tsv",
+        "-o",
+        "{output_dir}/medium_rust_distrib_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "medium",
+      "implementation": "rust",
+      "command": "signif",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "signif",
+        "-t",
+        "rsx-rs/benchmarks/data/medium/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/medium/popmap.tsv",
+        "-o",
+        "{output_dir}/medium_rust_signif_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "medium",
+      "implementation": "cpp",
+      "command": "depth",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "depth",
+        "-t",
+        "rsx-rs/benchmarks/data/medium/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/medium/popmap.tsv",
+        "-o",
+        "{output_dir}/medium_cpp_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "medium",
+      "implementation": "cpp",
+      "command": "freq",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "freq",
+        "-t",
+        "rsx-rs/benchmarks/data/medium/markers.tsv",
+        "-o",
+        "{output_dir}/medium_cpp_freq_r{rep}.tsv",
+        "-d",
+        "5"
+      ]
+    },
+    {
+      "dataset": "medium",
+      "implementation": "cpp",
+      "command": "distrib",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "distrib",
+        "-t",
+        "rsx-rs/benchmarks/data/medium/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/medium/popmap.tsv",
+        "-o",
+        "{output_dir}/medium_cpp_distrib_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "medium",
+      "implementation": "cpp",
+      "command": "signif",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "signif",
+        "-t",
+        "rsx-rs/benchmarks/data/medium/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/medium/popmap.tsv",
+        "-o",
+        "{output_dir}/medium_cpp_signif_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "large",
+      "implementation": "rust",
+      "command": "depth",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "depth",
+        "-t",
+        "rsx-rs/benchmarks/data/large/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/large/popmap.tsv",
+        "-o",
+        "{output_dir}/large_rust_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "large",
+      "implementation": "rust",
+      "command": "freq",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "freq",
+        "-t",
+        "rsx-rs/benchmarks/data/large/markers.tsv",
+        "-o",
+        "{output_dir}/large_rust_freq_r{rep}.tsv",
+        "-d",
+        "5"
+      ]
+    },
+    {
+      "dataset": "large",
+      "implementation": "rust",
+      "command": "distrib",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "distrib",
+        "-t",
+        "rsx-rs/benchmarks/data/large/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/large/popmap.tsv",
+        "-o",
+        "{output_dir}/large_rust_distrib_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "large",
+      "implementation": "rust",
+      "command": "signif",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "signif",
+        "-t",
+        "rsx-rs/benchmarks/data/large/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/large/popmap.tsv",
+        "-o",
+        "{output_dir}/large_rust_signif_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "large",
+      "implementation": "cpp",
+      "command": "depth",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "depth",
+        "-t",
+        "rsx-rs/benchmarks/data/large/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/large/popmap.tsv",
+        "-o",
+        "{output_dir}/large_cpp_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "large",
+      "implementation": "cpp",
+      "command": "freq",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "freq",
+        "-t",
+        "rsx-rs/benchmarks/data/large/markers.tsv",
+        "-o",
+        "{output_dir}/large_cpp_freq_r{rep}.tsv",
+        "-d",
+        "5"
+      ]
+    },
+    {
+      "dataset": "large",
+      "implementation": "cpp",
+      "command": "distrib",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "distrib",
+        "-t",
+        "rsx-rs/benchmarks/data/large/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/large/popmap.tsv",
+        "-o",
+        "{output_dir}/large_cpp_distrib_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "large",
+      "implementation": "cpp",
+      "command": "signif",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "signif",
+        "-t",
+        "rsx-rs/benchmarks/data/large/markers.tsv",
+        "-p",
+        "rsx-rs/benchmarks/data/large/popmap.tsv",
+        "-o",
+        "{output_dir}/large_cpp_signif_r{rep}.tsv",
+        "-d",
+        "5",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "medium_reads",
+      "implementation": "rust",
+      "command": "process",
+      "threads": 1,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "process",
+        "-i",
+        "rsx-rs/benchmarks/data/medium/reads",
+        "-o",
+        "{output_dir}/medium_reads_rust_process_t{threads}_r{rep}.tsv",
+        "-T",
+        "{threads}",
+        "-d",
+        "1"
+      ]
+    },
+    {
+      "dataset": "medium_reads",
+      "implementation": "cpp",
+      "command": "process",
+      "threads": 1,
+      "argv": [
+        "tools/radsex",
+        "process",
+        "-i",
+        "rsx-rs/benchmarks/data/medium/reads",
+        "-o",
+        "{output_dir}/medium_reads_cpp_process_t{threads}_r{rep}.tsv",
+        "-T",
+        "{threads}",
+        "-d",
+        "1"
+      ]
+    },
+    {
+      "dataset": "medium_reads",
+      "implementation": "rust",
+      "command": "process",
+      "threads": 2,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "process",
+        "-i",
+        "rsx-rs/benchmarks/data/medium/reads",
+        "-o",
+        "{output_dir}/medium_reads_rust_process_t{threads}_r{rep}.tsv",
+        "-T",
+        "{threads}",
+        "-d",
+        "1"
+      ]
+    },
+    {
+      "dataset": "medium_reads",
+      "implementation": "cpp",
+      "command": "process",
+      "threads": 2,
+      "argv": [
+        "tools/radsex",
+        "process",
+        "-i",
+        "rsx-rs/benchmarks/data/medium/reads",
+        "-o",
+        "{output_dir}/medium_reads_cpp_process_t{threads}_r{rep}.tsv",
+        "-T",
+        "{threads}",
+        "-d",
+        "1"
+      ]
+    },
+    {
+      "dataset": "medium_reads",
+      "implementation": "rust",
+      "command": "process",
+      "threads": 4,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "process",
+        "-i",
+        "rsx-rs/benchmarks/data/medium/reads",
+        "-o",
+        "{output_dir}/medium_reads_rust_process_t{threads}_r{rep}.tsv",
+        "-T",
+        "{threads}",
+        "-d",
+        "1"
+      ]
+    },
+    {
+      "dataset": "medium_reads",
+      "implementation": "cpp",
+      "command": "process",
+      "threads": 4,
+      "argv": [
+        "tools/radsex",
+        "process",
+        "-i",
+        "rsx-rs/benchmarks/data/medium/reads",
+        "-o",
+        "{output_dir}/medium_reads_cpp_process_t{threads}_r{rep}.tsv",
+        "-T",
+        "{threads}",
+        "-d",
+        "1"
+      ]
+    },
+    {
+      "dataset": "medium_reads",
+      "implementation": "rust",
+      "command": "process",
+      "threads": 8,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "process",
+        "-i",
+        "rsx-rs/benchmarks/data/medium/reads",
+        "-o",
+        "{output_dir}/medium_reads_rust_process_t{threads}_r{rep}.tsv",
+        "-T",
+        "{threads}",
+        "-d",
+        "1"
+      ]
+    },
+    {
+      "dataset": "medium_reads",
+      "implementation": "cpp",
+      "command": "process",
+      "threads": 8,
+      "argv": [
+        "tools/radsex",
+        "process",
+        "-i",
+        "rsx-rs/benchmarks/data/medium/reads",
+        "-o",
+        "{output_dir}/medium_reads_cpp_process_t{threads}_r{rep}.tsv",
+        "-T",
+        "{threads}",
+        "-d",
+        "1"
+      ]
+    },
+    {
+      "dataset": "medium_reads",
+      "implementation": "rust",
+      "command": "process",
+      "threads": 16,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "process",
+        "-i",
+        "rsx-rs/benchmarks/data/medium/reads",
+        "-o",
+        "{output_dir}/medium_reads_rust_process_t{threads}_r{rep}.tsv",
+        "-T",
+        "{threads}",
+        "-d",
+        "1"
+      ]
+    },
+    {
+      "dataset": "medium_reads",
+      "implementation": "cpp",
+      "command": "process",
+      "threads": 16,
+      "argv": [
+        "tools/radsex",
+        "process",
+        "-i",
+        "rsx-rs/benchmarks/data/medium/reads",
+        "-o",
+        "{output_dir}/medium_reads_cpp_process_t{threads}_r{rep}.tsv",
+        "-T",
+        "{threads}",
+        "-d",
+        "1"
+      ]
+    }
+  ]
+}

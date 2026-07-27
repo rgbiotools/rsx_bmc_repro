@@ -171,7 +171,7 @@ def main() -> None:
 
     config = json.loads(args.config.read_text())
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    host = str(config["host_label"])
+    host = os.environ.get("RSX_BENCH_HOST", str(config["host_label"]))
     repetitions = int(config.get("repetitions", 3))
     rows = []
     for case in config["cases"]:
