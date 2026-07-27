@@ -9,6 +9,7 @@ import platform
 import shutil
 import statistics
 import subprocess
+import time
 from collections import defaultdict
 from pathlib import Path
 
@@ -84,25 +85,25 @@ def run_case(case: dict[str, object], host: str, repetition: int, output_dir: Pa
     timing_path = output_dir / f"{stem}.time"
     stdout_path = output_dir / f"{stem}.stdout"
     stderr_path = output_dir / f"{stem}.stderr"
-    time_format = (
-        "wall_seconds=%e,user_seconds=%U,system_seconds=%S,max_rss_kb=%M"
-    )
     with stdout_path.open("w") as stdout, stderr_path.open("w") as stderr:
-        completed = subprocess.run(
-            [
-                "/usr/bin/time",
-                "-f",
-                time_format,
-                "-o",
-                str(timing_path),
-                "--",
-                *argv,
-            ],
+        started = time.perf_counter()
+        process = subprocess.Popen(
+            argv,
             stdout=stdout,
             stderr=stderr,
-            check=False,
         )
-    measurement = parse_gnu_time_record(timing_path.read_text())
+        _, status, usage = os.wait4(process.pid, 0)
+        process.returncode = os.waitstatus_to_exitcode(status)
+        wall_seconds = time.perf_counter() - started
+    measurement = {
+        "wall_seconds": wall_seconds,
+        "user_seconds": usage.ru_utime,
+        "system_seconds": usage.ru_stime,
+        "max_rss_kb": usage.ru_maxrss,
+    }
+    timing_path.write_text(
+        ",".join(f"{key}={value}" for key, value in measurement.items()) + "\n"
+    )
     row = {
         "host": host,
         "dataset": case["dataset"],
@@ -111,10 +112,10 @@ def run_case(case: dict[str, object], host: str, repetition: int, output_dir: Pa
         "threads": threads,
         "repetition": repetition,
         **measurement,
-        "exit_code": completed.returncode,
+        "exit_code": process.returncode,
     }
-    if completed.returncode != 0:
-        raise subprocess.CalledProcessError(completed.returncode, argv)
+    if process.returncode != 0:
+        raise subprocess.CalledProcessError(process.returncode, argv)
     return row
 
 
