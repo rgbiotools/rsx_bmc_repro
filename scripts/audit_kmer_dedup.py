@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Measure single-substitution recall of rsx canonical k-mer min-hash."""
 
+import argparse
+import csv
+from pathlib import Path
 from typing import NamedTuple
 
 
@@ -60,3 +63,58 @@ def audit_sequences(sequences: list[str], k: int) -> AuditResult:
                 else:
                     missed += 1
     return AuditResult(len(sequences), recovered + missed, recovered, missed)
+
+
+def read_marker_sequences(path: Path) -> list[str]:
+    sequences = []
+    sequence_index = None
+    with path.open() as stream:
+        for line in stream:
+            if line.startswith("#") or not line.strip():
+                continue
+            fields = line.rstrip("\n").split("\t")
+            if sequence_index is None:
+                sequence_index = fields.index("sequence")
+                continue
+            sequences.append(fields[sequence_index])
+    return sequences
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--input", type=Path, required=True)
+    parser.add_argument("--k", type=int, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+
+    result = audit_sequences(read_marker_sequences(args.input), args.k)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    with args.output.open("w", newline="") as stream:
+        writer = csv.DictWriter(
+            stream,
+            fieldnames=[
+                "input",
+                "k",
+                "sequence_count",
+                "substitution_cases",
+                "recovered",
+                "missed",
+                "recall",
+            ],
+        )
+        writer.writeheader()
+        writer.writerow(
+            {
+                "input": args.input,
+                "k": args.k,
+                "sequence_count": result.sequence_count,
+                "substitution_cases": result.substitution_cases,
+                "recovered": result.recovered,
+                "missed": result.missed,
+                "recall": f"{result.recall:.12g}",
+            }
+        )
+
+
+if __name__ == "__main__":
+    main()
