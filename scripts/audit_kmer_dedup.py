@@ -9,6 +9,7 @@ from typing import NamedTuple
 
 
 DNA = "ACGT"
+ENCODING = {base: value for value, base in enumerate(DNA)}
 COMPLEMENT = str.maketrans("ACGT", "TGCA")
 
 
@@ -32,19 +33,28 @@ def reverse_complement(sequence: str) -> str:
 def encode_kmer(kmer: str) -> int:
     value = 0
     for base in kmer:
-        value = (value << 2) | DNA.index(base)
+        value = (value << 2) | ENCODING[base]
     return value
 
 
 def canonical_min_signature(sequence: str, k: int) -> int:
     sequence = sequence.upper()
+    if not 1 <= k <= 32:
+        raise ValueError("k must be between 1 and 32")
     if len(sequence) < k:
         raise ValueError("sequence is shorter than k")
-    signatures = []
-    for start in range(len(sequence) - k + 1):
-        window = sequence[start : start + k]
-        signatures.append(min(encode_kmer(window), encode_kmer(reverse_complement(window))))
-    return min(signatures)
+    first = sequence[:k]
+    forward = encode_kmer(first)
+    reverse = encode_kmer(reverse_complement(first))
+    signature = min(forward, reverse)
+    mask = (1 << (2 * k)) - 1
+    high_shift = 2 * (k - 1)
+    for base in sequence[k:]:
+        code = ENCODING[base]
+        forward = ((forward << 2) & mask) | code
+        reverse = (reverse >> 2) | ((3 - code) << high_shift)
+        signature = min(signature, forward, reverse)
+    return signature
 
 
 def audit_sequences(sequences: list[str], k: int) -> AuditResult:
