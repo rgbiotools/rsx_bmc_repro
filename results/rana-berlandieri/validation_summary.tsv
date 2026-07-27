@@ -1,0 +1,5 @@
+depth	n_markers	strict	posterior_supported	bayes_factor_only	bonferroni_chisq	bonferroni_fisher	fdr_chisq	fdr_fisher	published_xy	overlap_xy	published_zw	overlap_zw
+1	311313	0	0	1102	0	0	0	0	71	51	18	6
+2	311313	0	0	1102	0	0	0	0	71	51	18	6
+5	228175	0	0	963	0	0	0	0	71	15	18	2
+10	138311	0	0	451	0	0	0	0	71	1	18	0

@@ -1,0 +1,103 @@
+{
+  "archive_md5": "484640237391b8962c01f15514a09436",
+  "archive_url": "https://ndownloader.figshare.com/files/12744794",
+  "catalog": {
+    "path": "batch_1.catalog.tags.tsv.gz",
+    "sha256": "b3f494a39c7e07d17542766aacf44adbf1e9047454a2af52892090659a735018"
+  },
+  "dataset_doi": "10.6084/m9.figshare.6949331.v1",
+  "depth_semantics": "sum of sstacks haplotype stack depths",
+  "marker_count": 334411,
+  "matches": {
+    "BER_1746": {
+      "path": "BER_1746.matches.tsv.gz",
+      "sha256": "31c405a887af6c549f6f1d399e61a52029d65c92114b77325c719f4947391f26"
+    },
+    "BER_1748": {
+      "path": "BER_1748.matches.tsv.gz",
+      "sha256": "69f6359d47bea43b85a4c3c80ee00d503111a9770db32f03b67ae10ceb7c5084"
+    },
+    "BER_1749": {
+      "path": "BER_1749.matches.tsv.gz",
+      "sha256": "3fab9f7fb83da6eae38fd84cdeca77725da54bf244a40807c0747dd57daedadd"
+    },
+    "BER_1750": {
+      "path": "BER_1750.matches.tsv.gz",
+      "sha256": "c3c4952ba821614f5d433a3fc17c8a42029619f2ebee5f4dd110483572ff3137"
+    },
+    "BER_1751": {
+      "path": "BER_1751.matches.tsv.gz",
+      "sha256": "eb403af3bf2b4a28b9ea3a12a94a2e1495d4346b985df0543ddff6b0a1f7540e"
+    },
+    "BER_1753": {
+      "path": "BER_1753.matches.tsv.gz",
+      "sha256": "f79b78aa2a30720115d6193f59cbefa89151aa586e672506fca4a01add73cfb1"
+    },
+    "BER_1756": {
+      "path": "BER_1756.matches.tsv.gz",
+      "sha256": "c7ddb9d9deef3b20876ca591b93f1858b4f412cff35496a63fab03f1a406c757"
+    },
+    "BER_1758": {
+      "path": "BER_1758.matches.tsv.gz",
+      "sha256": "b2d32ecbe5d941d09811f3777939926244cce90300ab0d01697a12692183142a"
+    },
+    "BER_1760": {
+      "path": "BER_1760.matches.tsv.gz",
+      "sha256": "4f0924c065d08da20962dd72ff2bce1f273492ab8d046c36da13f2c73e4563b3"
+    },
+    "BER_1761": {
+      "path": "BER_1761.matches.tsv.gz",
+      "sha256": "e5bbacb3a482e1779fa5f766927fd129777ad89a6b8faf15daa04a365f6d6871"
+    },
+    "BER_1764": {
+      "path": "BER_1764.matches.tsv.gz",
+      "sha256": "045de52192b23a8a3cfb6e028cd0a1e102bfe19dfdd8725cdf61ab897a99690e"
+    },
+    "BER_1765": {
+      "path": "BER_1765.matches.tsv.gz",
+      "sha256": "196ac98cae8050e866a63428f03935b5026244da7ee47f73bb0ffc4c22a594a0"
+    },
+    "BER_1766": {
+      "path": "BER_1766.matches.tsv.gz",
+      "sha256": "76c399b04b8ad7eaa00ea09fcf893a94155ccef689475dbf508327e7146d38fe"
+    },
+    "BER_1767": {
+      "path": "BER_1767.matches.tsv.gz",
+      "sha256": "4fefbb2ee83c0b45cb7485083fcb7f7b6263fc50476488e268af7dbe2c9a0786"
+    },
+    "BER_1769": {
+      "path": "BER_1769.matches.tsv.gz",
+      "sha256": "32ee693d58ea24e3aa94c1525b4770b7580b6489d00186329fde95b7f27ad323"
+    },
+    "BER_1770": {
+      "path": "BER_1770.matches.tsv.gz",
+      "sha256": "36a259713aa6fa92d1775cab0d53262add83d2c716a3543c7d18596ec9ad7597"
+    },
+    "BER_1771": {
+      "path": "BER_1771.matches.tsv.gz",
+      "sha256": "b8703aa21ea932e4e69837faf1073db233b025ea3d582e4cc0650630b52a172b"
+    },
+    "BER_1772": {
+      "path": "BER_1772.matches.tsv.gz",
+      "sha256": "687cd1386747ac3f6bc79cfbb370326d795ea878f10bab6d12657958e5519d1f"
+    },
+    "BER_1773": {
+      "path": "BER_1773.matches.tsv.gz",
+      "sha256": "8e42d2b4b69b88077ed5dcac21d26670a9e3a2c9e83be0160c9499c8ba25b95e"
+    },
+    "BER_1775": {
+      "path": "BER_1775.matches.tsv.gz",
+      "sha256": "92d40e855a347164f1bfaf56ccfc61f3c0c9e19e4642ff8b1bd12c4c8414764b"
+    }
+  },
+  "sample_count": 20,
+  "sex_info": {
+    "path": "Sex_ID_info_kept.txt",
+    "sha256": "20075554adaba23d918ba102ddd2560588fa2ee2f14a3bbbe009ed6f416c9a16"
+  },
+  "sex_label_mapping": {
+    "F": "female",
+    "M": "male"
+  },
+  "stacks_v1_format_reference": "https://catchenlab.life.illinois.edu/stacks/manual-v1/"
+}
