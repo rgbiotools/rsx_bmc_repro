@@ -7,6 +7,7 @@ SCRIPT = Path(__file__).parents[1] / "scripts" / "audit_kmer_dedup.py"
 
 
 def load_audit_module():
+    assert SCRIPT.is_file(), f"missing audit implementation: {SCRIPT}"
     spec = importlib.util.spec_from_file_location("audit_kmer_dedup", SCRIPT)
     if spec is None or spec.loader is None:
         raise RuntimeError(f"cannot load {SCRIPT}")
