@@ -19,6 +19,6 @@ command -v pixi
 pixi run build-rsx
 pixi run build-radsex
 
-python scripts/run_response_benchmarks.py \
+pixi run python scripts/run_response_benchmarks.py \
   --config config/response_benchmarks.json \
   --output-dir "results/response/${host_label}"
