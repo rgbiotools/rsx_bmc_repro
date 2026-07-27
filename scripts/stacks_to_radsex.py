@@ -131,7 +131,7 @@ def build_depth_arrays(
             depths[catalog_id] = total
         columns.append(depths)
         sources[sample] = {
-            "path": str(matches_path),
+            "path": matches_path.name,
             "sha256": sha256(matches_path),
         }
     return columns, sources
@@ -193,8 +193,8 @@ def main() -> None:
         "dataset_doi": args.dataset_doi,
         "archive_url": args.archive_url,
         "archive_md5": args.archive_md5,
-        "catalog": {"path": str(args.catalog), "sha256": sha256(args.catalog)},
-        "sex_info": {"path": str(args.sex_info), "sha256": sha256(args.sex_info)},
+        "catalog": {"path": args.catalog.name, "sha256": sha256(args.catalog)},
+        "sex_info": {"path": args.sex_info.name, "sha256": sha256(args.sex_info)},
         "matches": match_sources,
         "marker_count": len(loci),
         "sample_count": len(samples),
