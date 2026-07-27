@@ -14,6 +14,7 @@ host_label="${RSX_BENCH_HOST:?set RSX_BENCH_HOST to terra or elja}"
 cd "${repo_root}"
 mkdir -p logs "results/response/${host_label}"
 
+export PATH="${HOME}/.pixi/bin:${PATH}"
 command -v pixi
 pixi run build-rsx
 pixi run build-radsex
