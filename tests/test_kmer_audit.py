@@ -21,6 +21,21 @@ def load_audit_module():
 
 
 class KmerAuditTests(unittest.TestCase):
+    def test_rolling_signature_matches_direct_window_encoding(self):
+        audit = load_audit_module()
+        for sequence in ("ACGTTGCAACGT", "TTTTAAAACCCC", "GATTACAGATTACA"):
+            for k in (4, 8):
+                direct = min(
+                    min(
+                        audit.encode_kmer(sequence[start : start + k]),
+                        audit.encode_kmer(
+                            audit.reverse_complement(sequence[start : start + k])
+                        ),
+                    )
+                    for start in range(len(sequence) - k + 1)
+                )
+                self.assertEqual(audit.canonical_min_signature(sequence, k), direct)
+
     def test_reverse_complements_share_a_signature(self):
         audit = load_audit_module()
         sequence = "ACGTTGCAACGT"
