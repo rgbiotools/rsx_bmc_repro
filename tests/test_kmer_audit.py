@@ -100,6 +100,8 @@ class KmerAuditTests(unittest.TestCase):
                     str(marker_table),
                     "--k",
                     "4",
+                    "--k",
+                    "5",
                     "--sample-size",
                     "1",
                     "--seed",
@@ -112,15 +114,17 @@ class KmerAuditTests(unittest.TestCase):
             self.assertTrue(output.is_file(), "CLI did not create the audit CSV")
             with output.open(newline="") as stream:
                 rows = list(csv.DictReader(stream))
-            self.assertEqual(len(rows), 1)
-            self.assertEqual(rows[0]["sequence_count"], "1")
-            self.assertEqual(rows[0]["sample_size"], "1")
-            self.assertEqual(rows[0]["seed"], "17")
-            self.assertEqual(rows[0]["substitution_cases"], str(8 * 3))
-            self.assertEqual(
-                int(rows[0]["recovered"]) + int(rows[0]["missed"]),
-                8 * 3,
-            )
+            self.assertEqual(len(rows), 2)
+            self.assertEqual({row["k"] for row in rows}, {"4", "5"})
+            for row in rows:
+                self.assertEqual(row["sequence_count"], "1")
+                self.assertEqual(row["sample_size"], "1")
+                self.assertEqual(row["seed"], "17")
+                self.assertEqual(row["substitution_cases"], str(8 * 3))
+                self.assertEqual(
+                    int(row["recovered"]) + int(row["missed"]),
+                    8 * 3,
+                )
 
 
 if __name__ == "__main__":
