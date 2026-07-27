@@ -1,5 +1,6 @@
 import gzip
 import importlib.util
+import json
 import subprocess
 import sys
 import tempfile
@@ -95,10 +96,22 @@ class StacksToRadsexTests(unittest.TestCase):
                 ],
             )
             self.assertEqual(popmap.read_text(), "alice\tmale\nbob\tfemale\n")
-            provenance_text = provenance.read_text()
-            self.assertIn('"marker_count": 2', provenance_text)
-            self.assertIn('"sample_count": 2', provenance_text)
-            self.assertIn('"depth_semantics": "sum of sstacks haplotype stack depths"', provenance_text)
+            provenance_data = json.loads(provenance.read_text())
+            self.assertEqual(provenance_data["marker_count"], 2)
+            self.assertEqual(provenance_data["sample_count"], 2)
+            self.assertEqual(
+                provenance_data["depth_semantics"],
+                "sum of sstacks haplotype stack depths",
+            )
+            self.assertEqual(
+                provenance_data["catalog"]["path"],
+                "batch_1.catalog.tags.tsv.gz",
+            )
+            self.assertEqual(provenance_data["sex_info"]["path"], "sex_info.txt")
+            self.assertEqual(
+                provenance_data["matches"]["alice"]["path"],
+                "alice.matches.tsv.gz",
+            )
 
 
 if __name__ == "__main__":
