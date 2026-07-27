@@ -61,7 +61,12 @@ def hardware_metadata(host_label: str, output_dir: Path) -> dict[str, object]:
     }
 
 
-def expanded_argv(argv: list[str], output_dir: Path, repetition: int, threads: int) -> list[str]:
+def expanded_argv(
+    argv: list[str],
+    output_dir: Path,
+    repetition: int,
+    threads: int | str,
+) -> list[str]:
     values = {
         "output_dir": str(output_dir),
         "rep": repetition,
@@ -71,7 +76,10 @@ def expanded_argv(argv: list[str], output_dir: Path, repetition: int, threads: i
 
 
 def run_case(case: dict[str, object], host: str, repetition: int, output_dir: Path) -> dict[str, object]:
-    threads = int(case["threads"])
+    configured_threads = case.get("threads")
+    threads: int | str = (
+        "default" if configured_threads is None else int(configured_threads)
+    )
     argv = expanded_argv(list(case["argv"]), output_dir, repetition, threads)
     stem = "_".join(
         [
