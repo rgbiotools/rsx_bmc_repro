@@ -1,0 +1,311 @@
+{
+  "host_label": "terra-literature",
+  "repetitions": 5,
+  "cases": [
+    {
+      "dataset": "danio_albolineatus",
+      "marker_count": 29357812,
+      "implementation": "rust",
+      "command": "depth",
+      "threads": null,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "depth",
+        "-t",
+        "work/literature-workdir/danio_albolineatus/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/danio_albolineatus/popmap.tsv",
+        "-o",
+        "{output_dir}/danio_albolineatus_rust_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "danio_albolineatus",
+      "marker_count": 29357812,
+      "implementation": "rust",
+      "command": "signif",
+      "threads": null,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "signif",
+        "-t",
+        "work/literature-workdir/danio_albolineatus/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/danio_albolineatus/popmap.tsv",
+        "-o",
+        "{output_dir}/danio_albolineatus_rust_signif_r{rep}.tsv",
+        "-d",
+        "10",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "danio_albolineatus",
+      "marker_count": 29357812,
+      "implementation": "cpp",
+      "command": "depth",
+      "threads": null,
+      "argv": [
+        "tools/radsex",
+        "depth",
+        "-t",
+        "work/literature-workdir/danio_albolineatus/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/danio_albolineatus/popmap.tsv",
+        "-o",
+        "{output_dir}/danio_albolineatus_cpp_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "danio_albolineatus",
+      "marker_count": 29357812,
+      "implementation": "cpp",
+      "command": "signif",
+      "threads": null,
+      "argv": [
+        "tools/radsex",
+        "signif",
+        "-t",
+        "work/literature-workdir/danio_albolineatus/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/danio_albolineatus/popmap.tsv",
+        "-o",
+        "{output_dir}/danio_albolineatus_cpp_signif_r{rep}.tsv",
+        "-d",
+        "10",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "notothenia_rossii",
+      "marker_count": 11337736,
+      "implementation": "rust",
+      "command": "depth",
+      "threads": null,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "depth",
+        "-t",
+        "work/literature-workdir/notothenia_rossii/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/notothenia_rossii/popmap.tsv",
+        "-o",
+        "{output_dir}/notothenia_rossii_rust_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "notothenia_rossii",
+      "marker_count": 11337736,
+      "implementation": "rust",
+      "command": "signif",
+      "threads": null,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "signif",
+        "-t",
+        "work/literature-workdir/notothenia_rossii/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/notothenia_rossii/popmap.tsv",
+        "-o",
+        "{output_dir}/notothenia_rossii_rust_signif_r{rep}.tsv",
+        "-d",
+        "10",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "notothenia_rossii",
+      "marker_count": 11337736,
+      "implementation": "cpp",
+      "command": "depth",
+      "threads": null,
+      "argv": [
+        "tools/radsex",
+        "depth",
+        "-t",
+        "work/literature-workdir/notothenia_rossii/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/notothenia_rossii/popmap.tsv",
+        "-o",
+        "{output_dir}/notothenia_rossii_cpp_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "notothenia_rossii",
+      "marker_count": 11337736,
+      "implementation": "cpp",
+      "command": "signif",
+      "threads": null,
+      "argv": [
+        "tools/radsex",
+        "signif",
+        "-t",
+        "work/literature-workdir/notothenia_rossii/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/notothenia_rossii/popmap.tsv",
+        "-o",
+        "{output_dir}/notothenia_rossii_cpp_signif_r{rep}.tsv",
+        "-d",
+        "10",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "plecoglossus_altivelis",
+      "marker_count": 7338124,
+      "implementation": "rust",
+      "command": "depth",
+      "threads": null,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "depth",
+        "-t",
+        "work/literature-workdir/plecoglossus_altivelis/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/plecoglossus_altivelis/popmap.tsv",
+        "-o",
+        "{output_dir}/plecoglossus_altivelis_rust_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "plecoglossus_altivelis",
+      "marker_count": 7338124,
+      "implementation": "rust",
+      "command": "signif",
+      "threads": null,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "signif",
+        "-t",
+        "work/literature-workdir/plecoglossus_altivelis/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/plecoglossus_altivelis/popmap.tsv",
+        "-o",
+        "{output_dir}/plecoglossus_altivelis_rust_signif_r{rep}.tsv",
+        "-d",
+        "10",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "plecoglossus_altivelis",
+      "marker_count": 7338124,
+      "implementation": "cpp",
+      "command": "depth",
+      "threads": null,
+      "argv": [
+        "tools/radsex",
+        "depth",
+        "-t",
+        "work/literature-workdir/plecoglossus_altivelis/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/plecoglossus_altivelis/popmap.tsv",
+        "-o",
+        "{output_dir}/plecoglossus_altivelis_cpp_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "plecoglossus_altivelis",
+      "marker_count": 7338124,
+      "implementation": "cpp",
+      "command": "signif",
+      "threads": null,
+      "argv": [
+        "tools/radsex",
+        "signif",
+        "-t",
+        "work/literature-workdir/plecoglossus_altivelis/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/plecoglossus_altivelis/popmap.tsv",
+        "-o",
+        "{output_dir}/plecoglossus_altivelis_cpp_signif_r{rep}.tsv",
+        "-d",
+        "10",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "tinca_tinca",
+      "marker_count": 6932387,
+      "implementation": "rust",
+      "command": "depth",
+      "threads": null,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "depth",
+        "-t",
+        "work/literature-workdir/tinca_tinca/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/tinca_tinca/popmap.tsv",
+        "-o",
+        "{output_dir}/tinca_tinca_rust_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "tinca_tinca",
+      "marker_count": 6932387,
+      "implementation": "rust",
+      "command": "signif",
+      "threads": null,
+      "argv": [
+        "rsx-rs/target/release/rsx",
+        "signif",
+        "-t",
+        "work/literature-workdir/tinca_tinca/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/tinca_tinca/popmap.tsv",
+        "-o",
+        "{output_dir}/tinca_tinca_rust_signif_r{rep}.tsv",
+        "-d",
+        "10",
+        "-G",
+        "M,F"
+      ]
+    },
+    {
+      "dataset": "tinca_tinca",
+      "marker_count": 6932387,
+      "implementation": "cpp",
+      "command": "depth",
+      "threads": null,
+      "argv": [
+        "tools/radsex",
+        "depth",
+        "-t",
+        "work/literature-workdir/tinca_tinca/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/tinca_tinca/popmap.tsv",
+        "-o",
+        "{output_dir}/tinca_tinca_cpp_depth_r{rep}.tsv"
+      ]
+    },
+    {
+      "dataset": "tinca_tinca",
+      "marker_count": 6932387,
+      "implementation": "cpp",
+      "command": "signif",
+      "threads": null,
+      "argv": [
+        "tools/radsex",
+        "signif",
+        "-t",
+        "work/literature-workdir/tinca_tinca/markers_table.tsv",
+        "-p",
+        "work/literature-workdir/tinca_tinca/popmap.tsv",
+        "-o",
+        "{output_dir}/tinca_tinca_cpp_signif_r{rep}.tsv",
+        "-d",
+        "10",
+        "-G",
+        "M,F"
+      ]
+    }
+  ]
+}
+
