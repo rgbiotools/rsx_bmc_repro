@@ -86,6 +86,7 @@ rule all:
         expand(str(RESULTS / "kmer-audit" / "{ds}.csv"), ds=DATASETS),
         FROG_RESULTS / "conversion_provenance.json",
         FROG_RESULTS / "published_candidate_overlap.tsv",
+        FROG_RESULTS / "validation_summary.tsv",
         expand(str(FROG_RESULTS / "triage_d{depth}.tsv"), depth=FROG_DEPTHS),
         expand(
             str(FROG_RESULTS / "signif_{correction}_{test}_d{depth}.tsv"),
@@ -107,6 +108,7 @@ rule frog_validation:
     input:
         FROG_RESULTS / "conversion_provenance.json",
         FROG_RESULTS / "published_candidate_overlap.tsv",
+        FROG_RESULTS / "validation_summary.tsv",
         expand(str(FROG_RESULTS / "triage_d{depth}.tsv"), depth=FROG_DEPTHS),
         expand(
             str(FROG_RESULTS / "signif_{correction}_{test}_d{depth}.tsv"),
@@ -278,6 +280,44 @@ rule rana_berlandieri_candidate_overlap:
           --published "XY={input.source}/{params.xy}" \
           --published "ZW={input.source}/{params.zw}" \
           {params.triage_args} \
+          --output "{output}"
+        """
+
+
+rule rana_berlandieri_summary:
+    input:
+        overlap=FROG_RESULTS / "published_candidate_overlap.tsv",
+        triage=expand(
+            str(FROG_RESULTS / "triage_d{depth}.tsv"),
+            depth=FROG_DEPTHS,
+        ),
+        signif=expand(
+            str(FROG_RESULTS / "signif_{correction}_{test}_d{depth}.tsv"),
+            correction=FROG_CORRECTIONS,
+            test=FROG_TESTS,
+            depth=FROG_DEPTHS,
+        ),
+    output:
+        FROG_RESULTS / "validation_summary.tsv",
+    params:
+        triage_args=" ".join(
+            f"--triage {depth}={FROG_RESULTS / f'triage_d{depth}.tsv'}"
+            for depth in FROG_DEPTHS
+        ),
+        signif_args=" ".join(
+            f"--signif {correction}_{test}_{depth}="
+            f"{FROG_RESULTS / f'signif_{correction}_{test}_d{depth}.tsv'}"
+            for correction in FROG_CORRECTIONS
+            for test in FROG_TESTS
+            for depth in FROG_DEPTHS
+        ),
+    shell:
+        r"""
+        set -euo pipefail
+        python scripts/summarize_frog_validation.py \
+          {params.triage_args} \
+          {params.signif_args} \
+          --overlap "{input.overlap}" \
           --output "{output}"
         """
 
