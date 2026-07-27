@@ -1,4 +1,8 @@
 import importlib.util
+import csv
+import subprocess
+import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -43,6 +47,40 @@ class KmerAuditTests(unittest.TestCase):
         audit = load_audit_module()
         with self.assertRaisesRegex(ValueError, "shorter than k"):
             audit.audit_sequences(["ACG"], 4)
+
+    def test_cli_writes_a_machine_readable_audit(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            marker_table = root / "markers.tsv"
+            output = root / "audit.csv"
+            marker_table.write_text(
+                "#Number of markers: 2\n"
+                "id\tsequence\tsample\n"
+                "1\tACGTTGCA\t4\n"
+                "2\tTTGCAACG\t3\n"
+            )
+            subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPT),
+                    "--input",
+                    str(marker_table),
+                    "--k",
+                    "4",
+                    "--output",
+                    str(output),
+                ],
+                check=True,
+            )
+            with output.open(newline="") as stream:
+                rows = list(csv.DictReader(stream))
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(rows[0]["sequence_count"], "2")
+            self.assertEqual(rows[0]["substitution_cases"], str(2 * 8 * 3))
+            self.assertEqual(
+                int(rows[0]["recovered"]) + int(rows[0]["missed"]),
+                2 * 8 * 3,
+            )
 
 
 if __name__ == "__main__":
