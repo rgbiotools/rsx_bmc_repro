@@ -109,16 +109,13 @@ def read_marker_sequences(
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, required=True)
-    parser.add_argument("--k", type=int, required=True)
+    parser.add_argument("--k", type=int, action="append", required=True)
     parser.add_argument("--sample-size", type=int)
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
 
-    result = audit_sequences(
-        read_marker_sequences(args.input, args.sample_size, args.seed),
-        args.k,
-    )
+    sequences = read_marker_sequences(args.input, args.sample_size, args.seed)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("w", newline="") as stream:
         writer = csv.DictWriter(
@@ -136,19 +133,21 @@ def main() -> None:
             ],
         )
         writer.writeheader()
-        writer.writerow(
-            {
-                "input": args.input,
-                "k": args.k,
-                "sample_size": args.sample_size or "all",
-                "seed": args.seed,
-                "sequence_count": result.sequence_count,
-                "substitution_cases": result.substitution_cases,
-                "recovered": result.recovered,
-                "missed": result.missed,
-                "recall": f"{result.recall:.12g}",
-            }
-        )
+        for k in args.k:
+            result = audit_sequences(sequences, k)
+            writer.writerow(
+                {
+                    "input": args.input,
+                    "k": k,
+                    "sample_size": args.sample_size or "all",
+                    "seed": args.seed,
+                    "sequence_count": result.sequence_count,
+                    "substitution_cases": result.substitution_cases,
+                    "recovered": result.recovered,
+                    "missed": result.missed,
+                    "recall": f"{result.recall:.12g}",
+                }
+            )
 
 
 if __name__ == "__main__":
