@@ -1,5 +1,10 @@
 import importlib.util
+import csv
+import json
 import math
+import subprocess
+import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -40,6 +45,54 @@ class ResponseBenchmarkTests(unittest.TestCase):
         self.assertEqual(summary["median"], 2.0)
         self.assertAlmostEqual(summary["mean"], 7.0 / 3.0)
         self.assertAlmostEqual(summary["stdev"], math.sqrt(7.0 / 3.0))
+
+    def test_cli_records_raw_summary_and_host_metadata(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            config = root / "config.json"
+            output_dir = root / "results"
+            config.write_text(
+                json.dumps(
+                    {
+                        "host_label": "fixture-host",
+                        "repetitions": 2,
+                        "cases": [
+                            {
+                                "dataset": "fixture",
+                                "implementation": "fixture",
+                                "command": "true",
+                                "threads": 1,
+                                "argv": ["/usr/bin/true"],
+                            }
+                        ],
+                    }
+                )
+            )
+            subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPT),
+                    "--config",
+                    str(config),
+                    "--output-dir",
+                    str(output_dir),
+                ],
+                check=True,
+            )
+            raw = output_dir / "response_benchmarks_raw.csv"
+            summary = output_dir / "response_benchmarks_summary.csv"
+            hardware = output_dir / "hardware.json"
+            self.assertTrue(raw.is_file(), "runner did not create raw measurements")
+            self.assertTrue(summary.is_file(), "runner did not create summaries")
+            self.assertTrue(hardware.is_file(), "runner did not create hardware metadata")
+            with raw.open(newline="") as stream:
+                raw_rows = list(csv.DictReader(stream))
+            self.assertEqual(len(raw_rows), 2)
+            self.assertEqual({row["host"] for row in raw_rows}, {"fixture-host"})
+            with summary.open(newline="") as stream:
+                summary_rows = list(csv.DictReader(stream))
+            self.assertEqual(len(summary_rows), 1)
+            self.assertEqual(summary_rows[0]["n"], "2")
 
 
 if __name__ == "__main__":
