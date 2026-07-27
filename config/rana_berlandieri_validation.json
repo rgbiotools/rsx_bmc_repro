@@ -1,0 +1,25 @@
+{
+  "dataset": "rana_berlandieri",
+  "species": "Rana berlandieri",
+  "dataset_doi": "10.6084/m9.figshare.6949331.v1",
+  "article_doi": "10.1038/s41467-018-06517-2",
+  "archive_url": "https://ndownloader.figshare.com/files/12744794",
+  "archive_name": "R_berlandieri_Stacks_and_sex_linked_markers.tar.gz",
+  "archive_md5": "484640237391b8962c01f15514a09436",
+  "catalog_member": "R_berlandieri_Stacks_and_sex_linked_markers/R_berlandieri_Stacks/batch_1.catalog.tags.tsv.gz",
+  "matches_member": "R_berlandieri_Stacks_and_sex_linked_markers/R_berlandieri_Stacks",
+  "sex_info_member": "R_berlandieri_Stacks_and_sex_linked_markers/Sex_linked_markers/Sex_ID_info_kept.txt",
+  "xy_candidates_member": "R_berlandieri_Stacks_and_sex_linked_markers/Sex_linked_markers/Putative_XYlinked_makers.fa",
+  "zw_candidates_member": "R_berlandieri_Stacks_and_sex_linked_markers/Sex_linked_markers/Putative_ZWlinked_makers.fa",
+  "depths": [1, 2, 5, 10],
+  "groups": "male,female",
+  "corrections": ["bonferroni", "fdr"],
+  "tests": ["chisq", "fisher"],
+  "triage": {
+    "signif_threshold": 0.05,
+    "posterior_threshold": 0.9,
+    "bayes_factor_threshold": 10.0,
+    "prior_probability": 0.01,
+    "linked_probability": 0.9
+  }
+}
