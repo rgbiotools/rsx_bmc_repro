@@ -72,6 +72,7 @@ class KmerAuditTests(unittest.TestCase):
                 ],
                 check=True,
             )
+            self.assertTrue(output.is_file(), "CLI did not create the audit CSV")
             with output.open(newline="") as stream:
                 rows = list(csv.DictReader(stream))
             self.assertEqual(len(rows), 1)
