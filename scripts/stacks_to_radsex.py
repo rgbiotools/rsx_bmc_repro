@@ -64,10 +64,10 @@ def read_catalog(path: Path) -> list[tuple[int, str]]:
             if line.startswith("#") or not line.strip():
                 continue
             fields = line.rstrip("\n").split("\t")
-            if len(fields) < 9 or fields[6] != "consensus":
+            if len(fields) < 10 or fields[6] != "consensus":
                 continue
             catalog_id = int(fields[2])
-            sequence = fields[8].upper()
+            sequence = fields[9].upper()
             if catalog_id in seen:
                 raise ValueError(f"{path}:{line_number}: duplicate catalog ID {catalog_id}")
             if not sequence or set(sequence) - set("ACGTN"):
