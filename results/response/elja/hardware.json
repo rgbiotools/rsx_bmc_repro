@@ -1,0 +1,12 @@
+{
+  "host": "elja",
+  "hostname": "compute-1",
+  "platform": "Linux-4.18.0-553.126.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "machine": "x86_64",
+  "python": "3.13.13",
+  "cpu_model": "Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz",
+  "logical_cpus": 96,
+  "memory_kb": 197718724,
+  "filesystem_total_bytes": 56004857298944,
+  "filesystem_free_bytes": 295461453824
+}
