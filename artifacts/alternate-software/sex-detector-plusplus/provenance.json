@@ -1,0 +1,22 @@
+{
+  "software": "SEX-DETector++ standard model",
+  "source_url": "https://gitlab.in2p3.fr/sex-det-family/sex-detector-plusplus",
+  "source_revision": "00f7d7234e4032c73b31c4f8911bd4968bcc8dd8",
+  "literature_doi": "10.1093/gbe/evw172",
+  "literature_accession": "PRJEB14171",
+  "distributed_dataset": "example/data.tar.xz:genotypes.gen",
+  "input_archive_sha256": "46052d80f00748ec22d104696d632c120588c4e6d012eac9d1926cb127c6dc93",
+  "compiler": "x86_64-conda-linux-gnu-c++ 14.3.0",
+  "command": "sex_detector -mode xy -female-offspring C1_26_female,C1_27_female,C1_29_female,C1_34_female -male-offspring C1_01_male,C1_3_male,C1_04_male,C1_05_male -female-parent U10_37_mother -male-parent Leuk144-3_father genotypes.gen",
+  "unit_tests": {
+    "test_cases": 16,
+    "assertions": 4217,
+    "failures": 0
+  },
+  "outputs": {
+    "assignment.tsv": "d317397c5b8abecf5f05052be4f5fbed2a214d23c26eaa04284238b3ec10b3bd",
+    "likelihood.tsv": "f6a359029004d56178514b3b7cddb1e87a3a91f9d50422d33aa39ca040667c27",
+    "parameters.tsv": "bdfb5a33237205b8a338c4562e521b5bf74cf05d2c273c81bae6263a23ce195a",
+    "snp_detail.tsv": "7cf595fa1e591a07e4391fed0e7cc9b0ee933570ddd504dcff020b0a7f95b65c"
+  }
+}

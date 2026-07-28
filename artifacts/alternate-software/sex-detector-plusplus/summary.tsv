@@ -1,0 +1,13 @@
+metric	value
+input_genotype_patterns	539
+input_contigs	62
+assignment_autosomal	38
+assignment_sex_linked	6
+assignment_lack_information	18
+optimization_steps	215
+final_log_likelihood	-14352.9272736920
+final_BIC	28902.3028915988
+wall_seconds	0.81
+peak_rss_kib	10184
+unit_test_cases_passed	16
+unit_test_assertions_passed	4217

@@ -1,0 +1,16 @@
+#+title: SEX-DETector++ empirical cross run
+
+This directory records an executed SEX-DETector++ standard-model analysis.
+The input is the processed =genotypes.gen= example distributed by the
+SEX-DETector++ authors.  It contains the Silene latifolia parents and eight
+offspring named in Muyle et al. (2016); the associated RNA-seq study is ENA
+PRJEB14171 (doi:10.1093/gbe/evw172).
+
+The source revision, input and output checksums, command, compiler, test
+results, and resource measurements are recorded in =provenance.json=.  The
+four TSV files are the unmodified model outputs.  =summary.tsv= contains the
+small set of values cited by the manuscript and response.
+
+The dataset and outputs are not compared directly with RAD marker calls.
+SEX-DETector++ answers a complementary question from pedigree RNA-seq
+genotypes, while rsx operates on population RAD marker-presence tables.
