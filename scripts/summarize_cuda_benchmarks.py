@@ -73,9 +73,11 @@ def summarize(rows: list[dict[str, str]]) -> list[dict[str, object]]:
     return summaries
 
 
-def first_crossover(summaries: list[dict[str, object]], metric: str) -> int | None:
+def first_crossover(
+    summaries: list[dict[str, object]], metric: str, threshold: float = 1.0
+) -> int | None:
     for summary in summaries:
-        if float(summary[metric]) > 1.0:
+        if float(summary[metric]) > threshold:
             return int(summary["markers"])
     return None
 
@@ -125,6 +127,9 @@ def main() -> None:
         ),
         "total_crossover_markers": first_crossover(
             summaries, "total_speedup_median"
+        ),
+        "tenfold_total_crossover_markers": first_crossover(
+            summaries, "total_speedup_median", threshold=10.0
         ),
         "largest_batch_markers": largest["markers"],
         "largest_batch_reused_repetitions": largest[
