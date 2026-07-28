@@ -1,0 +1,27 @@
+{
+  "input": "artifacts/cuda/elja/raw.csv",
+  "device": "NVIDIA A100-PCIE-40GB",
+  "sizes": [
+    1000,
+    10000,
+    100000,
+    1000000,
+    10000000,
+    50000000
+  ],
+  "repetitions_per_size": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "kernel_crossover_markers": 1000,
+  "total_crossover_markers": 100000,
+  "largest_batch_markers": 50000000,
+  "largest_batch_reused_repetitions": 4,
+  "largest_batch_h2d_gb_s_median": 9.751267,
+  "largest_batch_d2h_gb_s_median": 15.997526,
+  "max_abs_error": 1.11e-16
+}

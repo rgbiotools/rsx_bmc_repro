@@ -1,0 +1,22 @@
+{
+  "host": "elja",
+  "device": "NVIDIA A100-PCIE-40GB",
+  "driver": "535.309.01",
+  "compute_capability": "8.0",
+  "rsx_revision": "bd4029d3523d9ffbf8e09eb5ce3d2d47751233b2",
+  "benchmark_repetitions": 5,
+  "benchmark_sha256": "c1dc5dd5f62469cd1be8364375d909ab4a9a42e3f4fc53bc6f5fb0ade749e51f",
+  "summary_tsv_sha256": "709902435099a55c6a2d3a64de0ca0cc8ba3251184a30d0357e6ab1ffea7af6d",
+  "summary_json_sha256": "27c4f1f790a1d171adab17ca4f2474cbbd39e1fe7ee7edb3a9f5b7e64662ccd3",
+  "run_log_sha256": "0c7b2d6b5572fa1610e98d274ec42440708fd1143c58678c5ddfb1d8e423b524",
+  "validation_log_sha256": "de2e59370963abb6092d5c1d2e2710713c1d656faac82163dd8280943abfecba",
+  "rsx_cuda_executable_sha256": "20f4c20a76b2706e0b8982ffa44791adcdbe59dfb10d852cfd2876916e5d2a4e",
+  "benchmark_executable_sha256": "e6dfee8744f62c0ec6dcf3b0f82636e50db0dd67a1a0dd0ba46e845da34fe690",
+  "rana_source_loci": 334411,
+  "rana_tested_markers": 311313,
+  "rana_cpu_wall_seconds": 0.29,
+  "rana_cuda_cold_wall_seconds": 1.49,
+  "rana_cpu_output_sha256": "ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d",
+  "rana_cuda_output_sha256": "ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d",
+  "rana_outputs_identical": true
+}

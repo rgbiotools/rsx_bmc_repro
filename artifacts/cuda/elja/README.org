@@ -1,0 +1,25 @@
+#+title: Elja CUDA benchmark evidence
+
+This directory records the five-repetition CUDA crossover benchmark run on an
+NVIDIA A100-PCIE-40GB on Elja.  The benchmark uses the rsx CUDA backend at
+revision =bd4029d3523d9ffbf8e09eb5ce3d2d47751233b2= and compares its batched
+double-precision Yates-corrected chi-square p-values with the scalar CPU
+implementation.
+
+The median end-to-end speedup, including host-to-device and device-to-host
+transfers, first exceeds 10x at 100,000 markers (11.93x).  It is 26.76x at one
+million markers and 26.68x at 50 million markers.  At 50 million markers the
+median transfer rates are 9.75 GB/s to the device and 16.00 GB/s from it.  The
+largest absolute difference from the CPU results is =1.11e-16=.
+
+Four of five repetitions reuse the page-locked output allocation.  CUDA setup
+is paid once in the process.  The raw samples are in =raw.csv=; =summary.tsv=
+and =summary.json= are produced by
+=scripts/summarize_cuda_benchmarks.py=.
+
+The same executable was checked on the 334,411-locus Rana temporaria dataset.
+Both backends tested 311,313 markers and produced identical output files (SHA256
+=ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d=).
+The cold CUDA command took 1.49 s, versus 0.29 s for the CPU
+command, so that dataset is an equivalence check rather than evidence of GPU
+acceleration.  The full hashes and run metadata are in =provenance.json=.
