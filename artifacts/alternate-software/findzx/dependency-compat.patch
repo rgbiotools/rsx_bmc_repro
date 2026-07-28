@@ -1,0 +1,14 @@
+diff --git a/workflow/envs/multiqc.yaml b/workflow/envs/multiqc.yaml
+index 85e95dc..d0d8b21 100644
+--- a/workflow/envs/multiqc.yaml
++++ b/workflow/envs/multiqc.yaml
+@@ -1,5 +1,7 @@
+ channels:
+   - conda-forge
+   - bioconda
+ dependencies:
+-  - multiqc=1.11
+\ No newline at end of file
++  - multiqc=1.11
++  - python<3.12
++  - setuptools<81

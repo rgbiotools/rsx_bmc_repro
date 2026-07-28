@@ -1,0 +1,43 @@
+{
+  "host": "elja",
+  "compute_node": "compute-1",
+  "job_id": 1753455,
+  "findzx_revision": "e926637ac341815cc3cb7b425e15be5fe2016951",
+  "workflow": "workflow/findZX",
+  "config": ".test/config.yml",
+  "command": "snakemake -s workflow/findZX --configfile .test/config.yml --cores 4 -R all --use-conda",
+  "dataset": "findZX mantled-howler-monkey test dataset",
+  "reference_assembly": "GCA_004027835.1",
+  "homogametic_read_sets": ["SRR9655168", "SRR9655169"],
+  "heterogametic_read_sets": ["SRR9655170", "SRR9655171"],
+  "steps_completed": 110,
+  "steps_total": 110,
+  "exit_code": 0,
+  "wall_seconds": 258.91,
+  "user_cpu_seconds": 424.01,
+  "system_cpu_seconds": 43.00,
+  "maximum_resident_kib": 2570776,
+  "input_sha256": {
+    "AloPal_v1_subset.fasta": "b618b0765d58b2756101c4159b8806646e12ad43e54d4e20ff926c4f0e847c85",
+    "subset_SRR9655168_1.fq.gz": "5af6bd661a9ad683ea0872c528c6407ae8e9f6d7bcf7bb24dd116800cf3a4181",
+    "subset_SRR9655168_2.fq.gz": "8d17260cdfe493c7fe72f3babaf0dc605806e780a6a40ab498da09f612933982",
+    "subset_SRR9655169_1.fq.gz": "21a73603d307100ecc9acaf3ba46e289b7f58df055adbf9923bcf8da63dd46d7",
+    "subset_SRR9655169_2.fq.gz": "633d279d3fd2aa9fd0e1066fe69b3d0ae927acab651237ef59be55949bf80945",
+    "subset_SRR9655170_1.fq.gz": "7732a8988965a7973274277ede07b15c012d2aa9c0f47eed234fe63eef91f915",
+    "subset_SRR9655170_2.fq.gz": "c8894ff1ce88bd1c90392452ae562791000bc6640784ee8480db337bb206a75f",
+    "subset_SRR9655171_1.fq.gz": "83b790fc8ce37f16a1cc581bf217533c432026765afb7aa8706a373a7dbba460",
+    "subset_SRR9655171_2.fq.gz": "0bb7c2bda7eeb4fe020b7382ba999f46e926eb03127b649ef0545d560bc2f4dd",
+    "units.tsv": "108606065499f8a2d1c5030644c2aa1b0d985fbf748160ad95d87ce6c737f434"
+  },
+  "artifact_sha256": {
+    "run.log": "e112e500bf169651488be38b7a9f1dd418c26e5a829ef296c3a89db7d9f349f3",
+    "results.tar.gz": "29b4ebf9d3a0d64b92e5eab3c5f32748b2be5cef9340ba20fa3d84dc3bf5d2b3",
+    "run.sbatch": "a7bfe7251b4ed697c19b003f66f7fa55e929ca8101684749003e7f9469ddb9d5",
+    "dependency-compat.patch": "b2b1c72ffedb8d17f869c15bc0d829e188ad8b6d855b294cac54522f7343cc00",
+    "micromamba-compat-wrapper.sh": "c72057dab88f33cd1d61e362a1c6f3d227b05cf27470205054510f8b3afe45e8",
+    "conda-compat-activate.sh": "546cd2aa3a43ee0c1b3efdd417e2fb6e448a6fb76def34d2ef6fa00d0b6e4357",
+    "tables/sexDifferences_mean_SD.25000bp.window.tsv": "7767767e8acc6aef2f9b02208567113351a70060c37d9c5c456df791af71af19",
+    "tables/diffHeterozygosity.25000bp.outlier.out": "99f36a08eca2f9d8f8f799a50ee7e38735920cc797e78e463d7e26258f280a13",
+    "plots/5_confirmSexing.samplesSeparately.mismatch.0.2.pdf": "572ce61f89f89a3a1c576a0655dea0050383eff105fe1fae560fff9a3ca532ac"
+  }
+}

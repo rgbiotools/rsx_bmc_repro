@@ -1,0 +1,25 @@
+#+title: findZX method-native validation
+
+This directory records an execution of findZX revision
+=e926637ac341815cc3cb7b425e15be5fe2016951= on the mantled-howler-monkey
+example distributed by the findZX authors.  The example contains subsets of
+two female read sets (SRR9655168 and SRR9655169), two male read sets
+(SRR9655170 and SRR9655171), and the =AloPal_v1= reference subset derived from
+assembly GCA_004027835.1.
+
+The native no-synteny workflow completed 110 of 110 Snakemake steps.  It
+produced read-QC reports, an indexed reference, aligned-read and variant
+intermediates, sex-specific genome-coverage and heterozygosity tables, and the
+documented plot series.  The timed workflow used 4:18.91 wall time and exited
+with status zero.
+
+=results.tar.gz= contains the complete final =output/= tree and Snakemake log.
+The =tables/= and =plots/= directories expose representative results without
+requiring archive extraction.  =run.log= is the complete scheduler output.
+=run.sbatch= records the invocation.  The dependency patch only constrains the
+legacy MultiQC environment to compatible Python and setuptools versions; the
+two compatibility scripts adapt Snakemake 6.4's Conda calls to the available
+Micromamba interface.  They do not change findZX analysis rules.
+
+This is an operability check on findZX's required WGS/reference design, not a
+runtime or biological-accuracy comparison with rsx's RAD marker-table design.
