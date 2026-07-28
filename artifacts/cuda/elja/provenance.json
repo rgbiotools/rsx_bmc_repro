@@ -30,6 +30,9 @@
     "maximum_absolute_error": 1.11e-16,
     "compute_backend_tests_passed": 4,
     "signif_output_tests_passed": 1,
+    "compiler_warnings": 0,
+    "process_rs_sha256": "ddbbe63a55e6a802aaf2d4fec80540ef8b5ee6809334d889142c6faad829612d",
+    "pca_rs_sha256": "2c3b6c7dc51948eea2bee89856cad78ebe5b5b3b20c8ad17d29c0921d069b44e",
     "compute_backend_test_executable_sha256": "0ea63469f035f52538d986a71ae3bf55c9ac94fdadd78ef69274c684c3ee0ee6",
     "core_test_executable_sha256": "a8da93f04d15b5657eaac6a4af7dfe58bbac7b10454b0fa6ebe52f9407039d5c",
     "rsx_cuda_executable_sha256": "089ba96b72842da609599ce15706c4368ac934a3e97ee5b6a6a3589d36810ad7",
@@ -37,6 +40,8 @@
     "rana_cpu_wall_seconds": 0.21,
     "rana_cuda_cold_wall_seconds": 1.11,
     "rana_outputs_identical": true,
+    "build_summary_sha256": "b653c379e0800194b8724d826ed8ee069c966efc2cab6997519fe52abc7ed1fb",
+    "build_runner_sha256": "f4ad5529c945e6298e3015cdcd457b4df7f5ae067b9a66c3fe8cfae7f02f889e",
     "run_log_sha256": "a1c645897f9f6e9b397d22a9b53337b623f85a5a1a663262ed9623e63a73b21b",
     "runner_sha256": "1812ac8bce971993d5dc31ded77aebe9f7fbc767586d97bf159c1ff9dc197b5e"
   }

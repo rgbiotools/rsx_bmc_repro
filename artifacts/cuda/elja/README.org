@@ -23,7 +23,9 @@ in a clean target directory.  At one million markers, the four repetitions
 after CUDA initialization have a median total speedup of 37.10x and a maximum
 absolute CPU/CUDA difference of =1.11e-16=.  All five CUDA tests passed.  The
 complete output is in =final-validation.log= and the replayable Slurm runner is
-=final-validation.sbatch=.  Ephemeral home and temporary-directory prefixes in
+=final-validation.sbatch=.  =final-build-summary.log= records the clean-target
+compiler result, source and executable hashes, and zero compiler warnings;
+=final-build.sbatch= records that build procedure.  Ephemeral home and temporary-directory prefixes in
 the archived log are represented as =ARTIFACT_DIR= and =RUNTIME_DIR=; measured
 values and executable hashes are unchanged.  The broad crossover matrix above
 remains tied to revision =bd4029d=.
