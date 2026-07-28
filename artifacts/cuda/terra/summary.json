@@ -1,0 +1,28 @@
+{
+  "input": "artifacts/cuda/terra/raw.csv",
+  "device": "NVIDIA GeForce RTX 5070",
+  "sizes": [
+    1000,
+    10000,
+    100000,
+    1000000,
+    10000000,
+    50000000
+  ],
+  "repetitions_per_size": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "kernel_crossover_markers": 10000,
+  "total_crossover_markers": 10000,
+  "tenfold_total_crossover_markers": 1000000,
+  "largest_batch_markers": 50000000,
+  "largest_batch_reused_repetitions": 4,
+  "largest_batch_h2d_gb_s_median": 18.109199,
+  "largest_batch_d2h_gb_s_median": 28.539975,
+  "max_abs_error": 1.11e-16
+}

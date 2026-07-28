@@ -7,7 +7,7 @@
   "benchmark_repetitions": 5,
   "benchmark_sha256": "c1dc5dd5f62469cd1be8364375d909ab4a9a42e3f4fc53bc6f5fb0ade749e51f",
   "summary_tsv_sha256": "709902435099a55c6a2d3a64de0ca0cc8ba3251184a30d0357e6ab1ffea7af6d",
-  "summary_json_sha256": "27c4f1f790a1d171adab17ca4f2474cbbd39e1fe7ee7edb3a9f5b7e64662ccd3",
+  "summary_json_sha256": "dd8c66321760625f7e1db753a936d23a4730a7258b36f60ea7b99b9a8e19a22c",
   "run_log_sha256": "0c7b2d6b5572fa1610e98d274ec42440708fd1143c58678c5ddfb1d8e423b524",
   "validation_log_sha256": "de2e59370963abb6092d5c1d2e2710713c1d656faac82163dd8280943abfecba",
   "rsx_cuda_executable_sha256": "20f4c20a76b2706e0b8982ffa44791adcdbe59dfb10d852cfd2876916e5d2a4e",

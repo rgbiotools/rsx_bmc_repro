@@ -1,0 +1,23 @@
+{
+  "host": "rg.terra",
+  "device": "NVIDIA GeForce RTX 5070",
+  "driver": "610.43.02",
+  "compute_capability": "12.0",
+  "rsx_revision": "bd4029d3523d9ffbf8e09eb5ce3d2d47751233b2",
+  "benchmark_repetitions": 5,
+  "benchmark_sha256": "1f8cd3bd7e766b60283350c86aa2d5e99614c75e7d4568ff1a45e11dacdf3679",
+  "summary_tsv_sha256": "0487de9a536fb5c600fcedaec308205c7486ea90fc982fc51dc67d55e54255c7",
+  "summary_json_sha256": "5289b1154938ced2b6448120b651eafca9b74c73b95bddda1c39147f951d9a5e",
+  "run_log_sha256": "05cee6f46fcddd37441e535df2d8f7000625955893c893247ed2432ebb6ed0ae",
+  "rsx_cuda_executable_sha256": "b30b58c8a2e3b8a7ea0d35b5c1c8505441e907779a49e8fc9bed0d2bc1da872b",
+  "benchmark_executable_sha256": "1cc3826330f59550b9ea282c6f9b7370afa0b67658749282753f85a8836395f8",
+  "rana_marker_table_sha256": "2094dd5873dabc9502daf135ebc6e1835f305203374c9907fcc54c48081de636",
+  "rana_popmap_sha256": "66aa24bac0f14a612a7ee889d5d25c92ea301951f6ef60584dec029ade844073",
+  "rana_source_loci": 334411,
+  "rana_tested_markers": 311313,
+  "rana_cpu_wall_seconds": 0.157,
+  "rana_cuda_cold_wall_seconds": 0.723,
+  "rana_cpu_output_sha256": "ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d",
+  "rana_cuda_output_sha256": "ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d",
+  "rana_outputs_identical": true
+}

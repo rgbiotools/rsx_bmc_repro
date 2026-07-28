@@ -1,0 +1,23 @@
+#+title: Terra CUDA benchmark evidence
+
+This directory records the five-repetition CUDA crossover benchmark run on an
+NVIDIA GeForce RTX 5070 on Terra.  The benchmark uses the rsx CUDA backend at
+revision =bd4029d3523d9ffbf8e09eb5ce3d2d47751233b2= and compares its batched
+binary64 Yates-corrected chi-square p-values with the scalar CPU implementation.
+
+The median total speedup, including both transfers, first exceeds 10x at one
+million markers (14.32x).  It is 15.85x at 10 million markers and 16.84x at 50
+million markers.  The 100,000-marker batch reaches 9.18x.  At 50 million
+markers the median transfer rates are 18.11 GB/s to the device and 28.54 GB/s
+from it.  The largest absolute difference from the CPU results is =1.11e-16=.
+
+Four of five repetitions reuse the page-locked output allocation.  CUDA setup
+is paid once in the process.  The raw samples are in =raw.csv=; =summary.tsv=
+and =summary.json= are produced by =scripts/summarize_cuda_benchmarks.py=.
+
+The same executable was checked on the 334,411-locus Rana temporaria dataset.
+Both backends tested 311,313 markers and produced identical output files
+(SHA256 =ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d=).
+The CPU command took 0.157 s and the cold CUDA command took 0.723 s.  This
+command checks output equivalence rather than GPU acceleration.  The full
+hashes and run metadata are in =provenance.json=.
