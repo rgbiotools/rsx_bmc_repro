@@ -17,7 +17,7 @@ is paid once in the process.  The raw samples are in =raw.csv=; =summary.tsv=
 and =summary.json= are produced by
 =scripts/summarize_cuda_benchmarks.py=.
 
-The same executable was checked on the 334,411-locus Rana temporaria dataset.
+The same executable was checked on the 334,411-locus Rana berlandieri dataset.
 Both backends tested 311,313 markers and produced identical output files (SHA256
 =ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d=).
 The cold CUDA command took 1.49 s, versus 0.29 s for the CPU
