@@ -15,6 +15,15 @@ Four of five repetitions reuse the page-locked output allocation.  CUDA setup
 is paid once in the process.  The raw samples are in =raw.csv=; =summary.tsv=
 and =summary.json= are produced by =scripts/summarize_cuda_benchmarks.py=.
 
+An independent validation at the pinned release revision
+=e65a0b83e0241f51e439c7691c5f27590276e20d= confirms the result without
+reusing build products from the broad benchmark.  At one million markers, the
+four repetitions after CUDA initialization have a median total speedup of
+14.23x and a maximum absolute CPU/CUDA difference of =1.11e-16=.  The complete
+output is in =final-validation.log= and its runner is
+=final-validation.sh=.  These files corroborate the release revision; the raw
+crossover matrix above remains tied to revision =bd4029d=.
+
 The same executable was checked on the 334,411-locus Rana berlandieri dataset.
 Both backends tested 311,313 markers and produced identical output files
 (SHA256 =ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d=).

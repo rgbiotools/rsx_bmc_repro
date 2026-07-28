@@ -19,5 +19,16 @@
   "rana_cuda_cold_wall_seconds": 0.723,
   "rana_cpu_output_sha256": "ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d",
   "rana_cuda_output_sha256": "ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d",
-  "rana_outputs_identical": true
+  "rana_outputs_identical": true,
+  "final_validation": {
+    "rsx_revision": "e65a0b83e0241f51e439c7691c5f27590276e20d",
+    "markers": 1000000,
+    "benchmark_repetitions": 5,
+    "retained_repetitions": 4,
+    "retained_median_total_speedup": 14.226158,
+    "maximum_absolute_error": 1.11e-16,
+    "benchmark_executable_sha256": "515ce61215696d9c3b4aeaa7e961c3ad1c627609b087b7a63c9534fc709b6664",
+    "run_log_sha256": "016df042362a4adad5f43bdc3d9727a1c75e2dd97450aa1cad0477b3a8e63928",
+    "runner_sha256": "b80b8111780f3054cac8c5700ace9d44a070fde66c9f279e615ebc33d1f90a89"
+  }
 }

@@ -1,0 +1,19 @@
+rsx_revision=e65a0b83e0241f51e439c7691c5f27590276e20d
+rgam5terra
+NVIDIA GeForce RTX 5070, 610.43.02, 12227 MiB, 12.0
+515ce61215696d9c3b4aeaa7e961c3ad1c627609b087b7a63c9534fc709b6664  target/release/examples/benchmark_compute_backends
+# repetition=1
+markers,cpu_total_s,cuda_setup_s,cuda_h2d_s,cuda_kernel_s,cuda_d2h_s,cuda_total_s,h2d_bytes,d2h_bytes,h2d_gb_s,d2h_gb_s,kernel_speedup,total_speedup,output_buffer_reused,max_abs_error,device
+1000000,0.020939292,0.257604036,0.004365615,0.000493173,0.002174030,0.264656862,8000000,8000000,1.832502,3.679802,42.458310,0.079119,0,1.110e-16,NVIDIA GeForce RTX 5070
+# repetition=2
+markers,cpu_total_s,cuda_setup_s,cuda_h2d_s,cuda_kernel_s,cuda_d2h_s,cuda_total_s,h2d_bytes,d2h_bytes,h2d_gb_s,d2h_gb_s,kernel_speedup,total_speedup,output_buffer_reused,max_abs_error,device
+1000000,0.020400243,0.000000000,0.000665629,0.000550952,0.000299516,0.001549310,8000000,8000000,12.018707,26.709758,37.027260,13.167309,1,1.110e-16,NVIDIA GeForce RTX 5070
+# repetition=3
+markers,cpu_total_s,cuda_setup_s,cuda_h2d_s,cuda_kernel_s,cuda_d2h_s,cuda_total_s,h2d_bytes,d2h_bytes,h2d_gb_s,d2h_gb_s,kernel_speedup,total_speedup,output_buffer_reused,max_abs_error,device
+1000000,0.020263163,0.000000000,0.000472674,0.000484536,0.000298334,0.001277916,8000000,8000000,16.924984,26.815583,41.819727,15.856412,1,1.110e-16,NVIDIA GeForce RTX 5070
+# repetition=4
+markers,cpu_total_s,cuda_setup_s,cuda_h2d_s,cuda_kernel_s,cuda_d2h_s,cuda_total_s,h2d_bytes,d2h_bytes,h2d_gb_s,d2h_gb_s,kernel_speedup,total_speedup,output_buffer_reused,max_abs_error,device
+1000000,0.019862386,0.000000000,0.000600325,0.000487622,0.000292153,0.001398725,8000000,8000000,13.326115,27.382912,40.733162,14.200351,1,1.110e-16,NVIDIA GeForce RTX 5070
+# repetition=5
+markers,cpu_total_s,cuda_setup_s,cuda_h2d_s,cuda_kernel_s,cuda_d2h_s,cuda_total_s,h2d_bytes,d2h_bytes,h2d_gb_s,d2h_gb_s,kernel_speedup,total_speedup,output_buffer_reused,max_abs_error,device
+1000000,0.019793355,0.000000000,0.000593041,0.000482532,0.000297283,0.001388816,8000000,8000000,13.489792,26.910385,41.019777,14.251964,1,1.110e-16,NVIDIA GeForce RTX 5070
