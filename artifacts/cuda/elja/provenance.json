@@ -18,5 +18,26 @@
   "rana_cuda_cold_wall_seconds": 1.49,
   "rana_cpu_output_sha256": "ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d",
   "rana_cuda_output_sha256": "ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d",
-  "rana_outputs_identical": true
+  "rana_outputs_identical": true,
+  "final_validation": {
+    "rsx_revision": "e65a0b83e0241f51e439c7691c5f27590276e20d",
+    "slurm_job": 1753506,
+    "slurm_partition": "gpu-2xA100",
+    "markers": 1000000,
+    "benchmark_repetitions": 5,
+    "retained_repetitions": 4,
+    "retained_median_total_speedup": 37.102454,
+    "maximum_absolute_error": 1.11e-16,
+    "compute_backend_tests_passed": 4,
+    "signif_output_tests_passed": 1,
+    "compute_backend_test_executable_sha256": "0ea63469f035f52538d986a71ae3bf55c9ac94fdadd78ef69274c684c3ee0ee6",
+    "core_test_executable_sha256": "a8da93f04d15b5657eaac6a4af7dfe58bbac7b10454b0fa6ebe52f9407039d5c",
+    "rsx_cuda_executable_sha256": "089ba96b72842da609599ce15706c4368ac934a3e97ee5b6a6a3589d36810ad7",
+    "benchmark_executable_sha256": "5bb426dec3705a4217770bbb9cff98947c4ffa5f62b8e0f3cde29389ca5371c3",
+    "rana_cpu_wall_seconds": 0.21,
+    "rana_cuda_cold_wall_seconds": 1.11,
+    "rana_outputs_identical": true,
+    "run_log_sha256": "a1c645897f9f6e9b397d22a9b53337b623f85a5a1a663262ed9623e63a73b21b",
+    "runner_sha256": "1812ac8bce971993d5dc31ded77aebe9f7fbc767586d97bf159c1ff9dc197b5e"
+  }
 }

@@ -1,0 +1,178 @@
+rsx_revision=e65a0b83e0241f51e439c7691c5f27590276e20d
+gpu-5
+NVIDIA A100-PCIE-40GB, 535.309.01, 40960 MiB, 8.0
+NVIDIA A100-PCIE-40GB, 535.309.01, 40960 MiB, 8.0
+
+
+Transaction
+
+  Prefix: RUNTIME_DIR/runtime
+
+  Updating specs:
+
+   - bzip2=1.0.8
+   - xz
+   - zlib
+   - cuda-nvrtc=12.2
+
+
+  Package           Version  Build        Channel          Size
+─────────────────────────────────────────────────────────────────
+  Install:
+─────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex       4.5  20_gnu       conda-forge      29kB
+  + bzip2             1.0.8  hda65f42_9   conda-forge     260kB
+  + cuda-nvrtc     12.2.140  hd3aeb46_0   conda-forge      18MB
+  + cuda-version       12.2  he2b69de_3   conda-forge      21kB
+  + libgcc           15.2.0  he0feb66_20  conda-forge       1MB
+  + libgcc-ng        15.2.0  h69a702a_20  conda-forge      28kB
+  + libgomp          15.2.0  he0feb66_20  conda-forge     604kB
+  + liblzma           5.8.3  hb03c661_0   conda-forge     113kB
+  + liblzma-devel     5.8.3  hb03c661_0   conda-forge     491kB
+  + libstdcxx        15.2.0  h934c35e_20  conda-forge       6MB
+  + libstdcxx-ng     15.2.0  hdf11a46_20  conda-forge      28kB
+  + libzlib           1.3.2  h25fd6f3_2   conda-forge      64kB
+  + xz                5.8.3  ha02ee65_0   conda-forge      24kB
+  + xz-gpl-tools      5.8.3  ha02ee65_0   conda-forge      34kB
+  + xz-tools          5.8.3  hb03c661_0   conda-forge      96kB
+  + zlib              1.3.2  h25fd6f3_2   conda-forge      96kB
+
+  Summary:
+
+  Install: 16 packages
+
+  Total download: 27MB
+
+─────────────────────────────────────────────────────────────────
+
+
+
+Transaction starting
+Linking libzlib-1.3.2-h25fd6f3_2
+Linking libgomp-15.2.0-he0feb66_20
+Linking zlib-1.3.2-h25fd6f3_2
+Linking _openmp_mutex-4.5-20_gnu
+Linking libgcc-15.2.0-he0feb66_20
+Linking libstdcxx-15.2.0-h934c35e_20
+Linking libgcc-ng-15.2.0-h69a702a_20
+Linking liblzma-5.8.3-hb03c661_0
+Linking bzip2-1.0.8-hda65f42_9
+Linking libstdcxx-ng-15.2.0-hdf11a46_20
+Linking xz-tools-5.8.3-hb03c661_0
+Linking xz-gpl-tools-5.8.3-ha02ee65_0
+Linking liblzma-devel-5.8.3-hb03c661_0
+Linking xz-5.8.3-ha02ee65_0
+Linking cuda-version-12.2-he2b69de_3
+Linking cuda-nvrtc-12.2.140-hd3aeb46_0
+
+Transaction finished
+
+To activate this environment, use:
+
+    micromamba activate RUNTIME_DIR/runtime
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p RUNTIME_DIR/runtime mycommand
+
+	libcudadebugger.so.1 (libc6,x86-64) => /lib64/libcudadebugger.so.1
+	libcuda.so.1 (libc6,x86-64) => /lib64/libcuda.so.1
+	libcuda.so.1 (libc6) => /lib/libcuda.so.1
+	libcuda.so (libc6,x86-64) => /lib64/libcuda.so
+	libcuda.so (libc6) => /lib/libcuda.so
+lrwxrwxrwx 1 rog32 rog32     15 Jul 28 12:52 RUNTIME_DIR/runtime/lib/libbz2.so -> libbz2.so.1.0.8
+lrwxrwxrwx 1 rog32 rog32     15 Jul 28 12:52 RUNTIME_DIR/runtime/lib/libbz2.so.1.0 -> libbz2.so.1.0.8
+-rwxrwxr-x 2 rog32 rog32 241888 Feb 17 17:43 RUNTIME_DIR/runtime/lib/libbz2.so.1.0.8
+lrwxrwxrwx 1 rog32 rog32     48 Jul 28 12:52 RUNTIME_DIR/runtime/lib/libnvrtc.so.12 -> ../targets/x86_64-linux/lib/libnvrtc.so.12.2.140
+lrwxrwxrwx 1 rog32 rog32     48 Jul 28 12:52 RUNTIME_DIR/runtime/lib/libnvrtc.so.12.2.140 -> ../targets/x86_64-linux/lib/libnvrtc.so.12.2.140
+0ea63469f035f52538d986a71ae3bf55c9ac94fdadd78ef69274c684c3ee0ee6  ARTIFACT_DIR/rsx-test-compute-backend
+a8da93f04d15b5657eaac6a4af7dfe58bbac7b10454b0fa6ebe52f9407039d5c  ARTIFACT_DIR/rsx-core-tests
+089ba96b72842da609599ce15706c4368ac934a3e97ee5b6a6a3589d36810ad7  ARTIFACT_DIR/rsx-cuda
+5bb426dec3705a4217770bbb9cff98947c4ffa5f62b8e0f3cde29389ca5371c3  ARTIFACT_DIR/rsx-benchmark-compute
+2094dd5873dabc9502daf135ebc6e1835f305203374c9907fcc54c48081de636  ARTIFACT_DIR/rana_markers_table.tsv
+66aa24bac0f14a612a7ee889d5d25c92ea301951f6ef60584dec029ade844073  ARTIFACT_DIR/rana_popmap.tsv
+
+running 4 tests
+test backend_names_are_explicit ... ok
+test cpu_batch_matches_scalar_reference ... ok
+test cuda_reuses_compiled_kernel ... ok
+test cuda_batch_matches_cpu_reference ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s
+
+
+running 1 test
+test commands::signif::tests::signif_cuda_matches_cpu_output ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 79 filtered out; finished in 0.39s
+
+# repetition=1
+markers,cpu_total_s,cuda_setup_s,cuda_h2d_s,cuda_kernel_s,cuda_d2h_s,cuda_total_s,h2d_bytes,d2h_bytes,h2d_gb_s,d2h_gb_s,kernel_speedup,total_speedup,output_buffer_reused,max_abs_error,device
+1000000,0.037938933,0.383859606,0.006144322,0.000063232,0.003202837,0.393276294,8000000,8000000,1.302015,2.497786,599.995777,0.096469,0,1.110e-16,NVIDIA A100-PCIE-40GB
+# repetition=2
+markers,cpu_total_s,cuda_setup_s,cuda_h2d_s,cuda_kernel_s,cuda_d2h_s,cuda_total_s,h2d_bytes,d2h_bytes,h2d_gb_s,d2h_gb_s,kernel_speedup,total_speedup,output_buffer_reused,max_abs_error,device
+1000000,0.038405033,0.000000000,0.000619708,0.000058012,0.000437382,0.001124757,8000000,8000000,12.909306,18.290648,662.018772,34.145182,1,1.110e-16,NVIDIA A100-PCIE-40GB
+# repetition=3
+markers,cpu_total_s,cuda_setup_s,cuda_h2d_s,cuda_kernel_s,cuda_d2h_s,cuda_total_s,h2d_bytes,d2h_bytes,h2d_gb_s,d2h_gb_s,kernel_speedup,total_speedup,output_buffer_reused,max_abs_error,device
+1000000,0.038052805,0.000000000,0.000520238,0.000057480,0.000436169,0.001021329,8000000,8000000,15.377577,18.341514,662.018180,37.258126,1,1.110e-16,NVIDIA A100-PCIE-40GB
+# repetition=4
+markers,cpu_total_s,cuda_setup_s,cuda_h2d_s,cuda_kernel_s,cuda_d2h_s,cuda_total_s,h2d_bytes,d2h_bytes,h2d_gb_s,d2h_gb_s,kernel_speedup,total_speedup,output_buffer_reused,max_abs_error,device
+1000000,0.038126843,0.000000000,0.000528461,0.000056760,0.000436105,0.001027910,8000000,8000000,15.138298,18.344206,671.720278,37.091616,1,1.110e-16,NVIDIA A100-PCIE-40GB
+# repetition=5
+markers,cpu_total_s,cuda_setup_s,cuda_h2d_s,cuda_kernel_s,cuda_d2h_s,cuda_total_s,h2d_bytes,d2h_bytes,h2d_gb_s,d2h_gb_s,kernel_speedup,total_speedup,output_buffer_reused,max_abs_error,device
+1000000,0.038057342,0.000000000,0.000525382,0.000056710,0.000436297,0.001025437,8000000,8000000,15.227016,18.336133,671.086969,37.113291,1,1.110e-16,NVIDIA A100-PCIE-40GB
+[2026-07-28T12:52:04Z INFO  rsx_core::commands::signif] signif FDR pass 1: collecting p-values
+[2026-07-28T12:52:04Z INFO  rsx_core::commands::signif] signif FDR pass 1: 311313 markers
+[2026-07-28T12:52:04Z INFO  rsx_core::commands::signif] signif FDR pass 2: filtering and writing
+	Command being timed: "ARTIFACT_DIR/rsx-cuda signif --markers-table ARTIFACT_DIR/rana_markers_table.tsv --popmap ARTIFACT_DIR/rana_popmap.tsv --output-file RUNTIME_DIR/rana-cpu.tsv --min-depth 1 --groups male,female --correction fdr --test chisq --backend cpu"
+	User time (seconds): 0.20
+	System time (seconds): 0.00
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 58180
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2543
+	Voluntary context switches: 7
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+[2026-07-28T12:52:04Z INFO  rsx_core::commands::signif] signif CUDA pass 1: collecting marker counts
+[2026-07-28T12:52:05Z INFO  rsx_core::compute_backend] pvalue backend=cuda device="NVIDIA A100-PCIE-40GB" markers=311313 h2d_bytes=2490504 d2h_bytes=2490504 setup_s=0.373756834 h2d_s=0.005477082 kernel_s=0.000030032 d2h_s=0.001097327 total_s=0.380368009
+[2026-07-28T12:52:05Z INFO  rsx_core::commands::signif] signif CUDA pass 2: filtering and writing
+	Command being timed: "ARTIFACT_DIR/rsx-cuda signif --markers-table ARTIFACT_DIR/rana_markers_table.tsv --popmap ARTIFACT_DIR/rana_popmap.tsv --output-file RUNTIME_DIR/rana-cuda.tsv --min-depth 1 --groups male,female --correction fdr --test chisq --backend cuda"
+	User time (seconds): 0.62
+	System time (seconds): 0.47
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 220704
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10894
+	Voluntary context switches: 89
+	Involuntary context switches: 18
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d  RUNTIME_DIR/rana-cpu.tsv
+ad59006d3b7574593aebd43eac8687961f6c10ba6b8b1b3a9894e5290b5db39d  RUNTIME_DIR/rana-cuda.tsv
