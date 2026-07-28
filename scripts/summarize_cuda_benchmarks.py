@@ -60,6 +60,12 @@ def summarize(rows: list[dict[str, str]]) -> list[dict[str, object]]:
             summary[f"{metric}_median"] = statistics.median(
                 float(row[metric]) for row in group
             )
+        summary["output_buffer_reused_repetitions"] = sum(
+            int(row.get("output_buffer_reused", "0")) for row in group
+        )
+        summary["setup_repetitions"] = sum(
+            float(row["cuda_setup_s"]) > 0.0 for row in group
+        )
         summary["max_abs_error_max"] = max(
             float(row["max_abs_error"]) for row in group
         )
@@ -85,6 +91,8 @@ def write_summary(path: Path, summaries: list[dict[str, object]]) -> None:
         "markers",
         "repetitions",
         *[f"{metric}_median" for metric in METRICS],
+        "output_buffer_reused_repetitions",
+        "setup_repetitions",
         "max_abs_error_max",
         "device",
     ]
@@ -119,6 +127,9 @@ def main() -> None:
             summaries, "total_speedup_median"
         ),
         "largest_batch_markers": largest["markers"],
+        "largest_batch_reused_repetitions": largest[
+            "output_buffer_reused_repetitions"
+        ],
         "largest_batch_h2d_gb_s_median": largest["h2d_gb_s_median"],
         "largest_batch_d2h_gb_s_median": largest["d2h_gb_s_median"],
         "max_abs_error": max(summary["max_abs_error_max"] for summary in summaries),
