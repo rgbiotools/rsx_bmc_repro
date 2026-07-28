@@ -14,13 +14,13 @@ class SummarizeCudaBenchmarksTests(unittest.TestCase):
         header = (
             "markers,cpu_total_s,cuda_setup_s,cuda_h2d_s,cuda_kernel_s,"
             "cuda_d2h_s,cuda_total_s,h2d_bytes,d2h_bytes,h2d_gb_s,d2h_gb_s,"
-            "kernel_speedup,total_speedup,max_abs_error,device\n"
+            "kernel_speedup,total_speedup,output_buffer_reused,max_abs_error,device\n"
         )
         rows = [
-            "1000,1,0.5,0.1,2,0.1,3,8000,8000,1,1,0.5,0.3,1e-16,A100\n",
-            "10000,4,0.5,0.1,2,0.1,3,80000,80000,2,2,2,1.3,2e-16,A100\n",
-            "1000,3,0.7,0.2,2,0.2,4,8000,8000,3,3,2.0,0.7,3e-16,A100\n",
-            "10000,6,0.7,0.2,2,0.2,4,80000,80000,4,4,3,1.7,4e-16,A100\n",
+            "1000,1,0.5,0.1,2,0.1,3,8000,8000,1,1,0.5,0.3,0,1e-16,A100\n",
+            "10000,4,0.5,0.1,2,0.1,3,80000,80000,2,2,2,1.3,0,2e-16,A100\n",
+            "1000,3,0.7,0.2,2,0.2,4,8000,8000,3,3,2.0,0.7,1,3e-16,A100\n",
+            "10000,6,0.7,0.2,2,0.2,4,80000,80000,4,4,3,1.7,1,4e-16,A100\n",
         ]
         with tempfile.TemporaryDirectory() as directory:
             directory = Path(directory)
@@ -63,6 +63,7 @@ class SummarizeCudaBenchmarksTests(unittest.TestCase):
             self.assertEqual(report["kernel_crossover_markers"], 1000)
             self.assertEqual(report["total_crossover_markers"], 10000)
             self.assertEqual(report["largest_batch_markers"], 10000)
+            self.assertEqual(report["largest_batch_reused_repetitions"], 1)
             self.assertEqual(report["max_abs_error"], 4e-16)
 
 
