@@ -43,7 +43,7 @@ pixi run frog-validation
 The package is self-contained: all build and run logic lives in =pixi.toml= tasks
 (there are no helper shell scripts). Run as dependencies of =smoke=/=bench=:
 - =build-rsx= clones =rsx-rs= at pinned commit
-  =2bdcdcebf9fddc0fe4faac75232fc16d2914004d= into =rsx-rs/=, verifies the
+  =c3fdce831cafd43680060ad7db92ecfcc353ec8b= into =rsx-rs/=, verifies the
   checkout, and builds the =rsx= binary;
 - =build-radsex= clones and builds the C++ RADSex v1.2.0 reference into
   =tools/radsex=, so no system =radsex= install is needed;
