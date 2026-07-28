@@ -62,6 +62,7 @@ class SummarizeCudaBenchmarksTests(unittest.TestCase):
             report = json.loads(metadata.read_text(encoding="utf-8"))
             self.assertEqual(report["kernel_crossover_markers"], 1000)
             self.assertEqual(report["total_crossover_markers"], 10000)
+            self.assertIsNone(report["tenfold_total_crossover_markers"])
             self.assertEqual(report["largest_batch_markers"], 10000)
             self.assertEqual(report["largest_batch_reused_repetitions"], 1)
             self.assertEqual(report["max_abs_error"], 4e-16)
