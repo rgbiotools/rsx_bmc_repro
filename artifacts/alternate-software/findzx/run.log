@@ -1,0 +1,2095 @@
+compute-1
+2026-07-28T11:56:48+00:00
+findZX_revision=e926637ac341815cc3cb7b425e15be5fe2016951
+patching file workflow/envs/multiqc.yaml
+b2b1c72ffedb8d17f869c15bc0d829e188ad8b6d855b294cac54522f7343cc00  /users/home/rog32/rsx-resubmission-bin/findzx-dependency-compat.patch
+b618b0765d58b2756101c4159b8806646e12ad43e54d4e20ff926c4f0e847c85  .test/AloPal_v1_subset.fasta
+5af6bd661a9ad683ea0872c528c6407ae8e9f6d7bcf7bb24dd116800cf3a4181  .test/subset_SRR9655168_1.fq.gz
+8d17260cdfe493c7fe72f3babaf0dc605806e780a6a40ab498da09f612933982  .test/subset_SRR9655168_2.fq.gz
+21a73603d307100ecc9acaf3ba46e289b7f58df055adbf9923bcf8da63dd46d7  .test/subset_SRR9655169_1.fq.gz
+633d279d3fd2aa9fd0e1066fe69b3d0ae927acab651237ef59be55949bf80945  .test/subset_SRR9655169_2.fq.gz
+7732a8988965a7973274277ede07b15c012d2aa9c0f47eed234fe63eef91f915  .test/subset_SRR9655170_1.fq.gz
+c8894ff1ce88bd1c90392452ae562791000bc6640784ee8480db337bb206a75f  .test/subset_SRR9655170_2.fq.gz
+83b790fc8ce37f16a1cc581bf217533c432026765afb7aa8706a373a7dbba460  .test/subset_SRR9655171_1.fq.gz
+0bb7c2bda7eeb4fe020b7382ba999f46e926eb03127b649ef0545d560bc2f4dd  .test/subset_SRR9655171_2.fq.gz
+108606065499f8a2d1c5030644c2aa1b0d985fbf748160ad95d87ce6c737f434  .test/units.tsv
+
+
+Transaction
+
+  Prefix: /tmp/findzx-literature.ERbd18/findzx-env
+
+  Updating specs:
+
+   - python=3.10
+   - setuptools=59.8.0
+   - snakemake=6.4.0
+   - snakemake-wrapper-utils=0.2.0
+
+
+  Package                           Version  Build                 Channel          Size
+──────────────────────────────────────────────────────────────────────────────────────────
+  Install:
+──────────────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex                       4.5  20_gnu                conda-forge      29kB
+  + adwaita-icon-theme                 49.0  unix_0                conda-forge     631kB
+  + aioeasywebdav                     2.4.0  pyha770c72_0          conda-forge      13kB
+  + aiohappyeyeballs                  2.7.1  pyhd8ed1ab_0          conda-forge      25kB
+  + aiohttp                          3.14.3  py310h31b6992_0       conda-forge     954kB
+  + aiosignal                         1.4.0  pyhd8ed1ab_0          conda-forge      14kB
+  + amply                             0.1.7  pyhd8ed1ab_0          conda-forge      27kB
+  + annotated-doc                     0.0.4  pyhcf101f3_0          conda-forge      14kB
+  + annotated-types                   0.8.0  pyhd8ed1ab_0          conda-forge      19kB
+  + aom                              3.14.1  pl5321h039972f_1      conda-forge       3MB
+  + appdirs                           1.4.4  pyhd8ed1ab_1          conda-forge      15kB
+  + async-timeout                     5.0.1  pyhcf101f3_2          conda-forge      14kB
+  + at-spi2-atk                      2.38.0  h0630a04_3            conda-forge     340kB
+  + at-spi2-core                     2.40.3  h0630a04_0            conda-forge     658kB
+  + atk-1.0                          2.38.0  h04ea711_2            conda-forge     356kB
+  + attrs                            26.1.0  pyhcf101f3_0          conda-forge      65kB
+  + backports.zstd                    1.6.0  py310h69bd2ac_0       conda-forge     193kB
+  + bcrypt                            5.0.0  py310hd8f68c5_1       conda-forge     293kB
+  + boto3                           1.43.56  pyhd8ed1ab_0          conda-forge      89kB
+  + botocore                        1.43.57  pyhd8ed1ab_0          conda-forge       9MB
+  + brotli-python                     1.2.0  py310hba01987_1       conda-forge     367kB
+  + bzip2                             1.0.8  hda65f42_9            conda-forge     260kB
+  + c-ares                           1.34.8  hb03c661_0            conda-forge     211kB
+  + ca-certificates               2026.7.22  hbd8a1cb_0            conda-forge     132kB
+  + cairo                            1.18.4  he90730b_1            conda-forge     990kB
+  + certifi                       2026.7.22  pyhd8ed1ab_0          conda-forge     137kB
+  + cffi                              2.1.0  py310he7384ee_0       conda-forge     249kB
+  + charset-normalizer                3.4.9  pyhd8ed1ab_0          conda-forge      61kB
+  + coin-or-cbc                     2.10.13  h4d16d09_1            conda-forge     910kB
+  + coin-or-cgl                     0.60.10  hc46dffc_1            conda-forge     534kB
+  + coin-or-clp                     1.17.11  hc03379b_1            conda-forge       1MB
+  + coin-or-osi                    0.108.12  hf4fecb4_1            conda-forge     378kB
+  + coin-or-utils                   2.11.13  hc93afbd_1            conda-forge     664kB
+  + coincbc                         2.10.13  1_metapackage         conda-forge      14kB
+  + colorama                          0.4.6  pyhd8ed1ab_1          conda-forge      27kB
+  + coloredlogs                      15.0.1  pyhd8ed1ab_4          conda-forge      44kB
+  + configargparse                    1.7.5  pyhcf101f3_0          conda-forge      46kB
+  + connection_pool                   0.0.3  pyhd3deb0d_0          conda-forge       8kB
+  + cryptography                     49.0.0  py310hb288b08_0       conda-forge       2MB
+  + datrie                            0.8.3  py310h7c4b9e2_0       conda-forge     152kB
+  + dav1d                             1.2.1  hd590300_0            conda-forge     760kB
+  + dbus                             1.16.2  h24cb091_1            conda-forge     448kB
+  + defusedxml                        0.7.1  pyhd8ed1ab_0          conda-forge      24kB
+  + docutils                           0.23  pyhcf101f3_0          conda-forge     460kB
+  + dropbox                          12.0.2  pyhd8ed1ab_1          conda-forge     963kB
+  + epoxy                            1.5.10  hb03c661_2            conda-forge     412kB
+  + fftw                             3.3.11  nompi_h3b011a4_100    conda-forge       2MB
+  + filechunkio                         1.8  py_2                  conda-forge       5kB
+  + filelock                         3.32.0  pyhd8ed1ab_0          conda-forge      77kB
+  + font-ttf-dejavu-sans-mono          2.37  hab24e00_0            conda-forge     397kB
+  + font-ttf-inconsolata              3.000  h77eed37_0            conda-forge      97kB
+  + font-ttf-source-code-pro          2.038  h77eed37_0            conda-forge     701kB
+  + font-ttf-ubuntu                    0.83  h77eed37_3            conda-forge       2MB
+  + fontconfig                       2.18.2  h27c8c51_0            conda-forge     293kB
+  + fonts-conda-ecosystem                 1  0                     conda-forge       4kB
+  + fonts-conda-forge                     1  hc364b38_1            conda-forge       4kB
+  + freeglut                          3.2.2  h215f996_4            conda-forge     146kB
+  + freetype                         2.14.3  ha770c72_0            conda-forge     174kB
+  + fribidi                          1.0.16  hb03c661_0            conda-forge      61kB
+  + frozenlist                        1.8.0  py310h9548a50_0       conda-forge      54kB
+  + ftputil                           5.1.0  pyhd8ed1ab_0          conda-forge      47kB
+  + gdk-pixbuf                       2.44.7  h2b0a6b4_0            conda-forge     582kB
+  + ghostscript                     10.07.1  hecca717_0            conda-forge      63MB
+  + giflib                            5.2.2  ha257d8a_1            conda-forge      77kB
+  + gitdb                            4.0.12  pyhd8ed1ab_0          conda-forge      53kB
+  + gitpython                        3.1.57  pyhd8ed1ab_0          conda-forge     166kB
+  + glib-tools                       2.88.2  h8094192_0            conda-forge     239kB
+  + google-api-core                  2.33.0  pyhcf101f3_0          conda-forge     107kB
+  + google-api-python-client        2.198.0  pyh332efcf_0          conda-forge       8MB
+  + google-auth                      2.56.2  pyhcf101f3_0          conda-forge     155kB
+  + google-auth-httplib2              0.4.0  pyhcf101f3_0          conda-forge      20kB
+  + google-cloud-core                 2.6.0  pyhcf101f3_1          conda-forge      33kB
+  + google-cloud-storage             3.13.0  pyhcf101f3_0          conda-forge     213kB
+  + google-crc32c                     1.8.0  py310hf432777_1       conda-forge      24kB
+  + google-resumable-media            2.8.0  pyhd8ed1ab_0          conda-forge      47kB
+  + googleapis-common-protos         1.75.0  pyhcf101f3_0          conda-forge     150kB
+  + graphite2                        1.3.15  hecca717_0            conda-forge     100kB
+  + graphviz                         14.1.2  h8b86629_0            conda-forge       2MB
+  + grpcio                           1.81.1  py310h99d1133_0       conda-forge     859kB
+  + grpcio-status                    1.81.1  pyhcf101f3_0          conda-forge      28kB
+  + gtk3                            3.24.52  ha5ea40c_0            conda-forge       6MB
+  + gts                               0.7.6  h977cf35_4            conda-forge     318kB
+  + h2                                4.4.0  pyhcf101f3_0          conda-forge     100kB
+  + harfbuzz                         14.2.1  ha770c72_1            conda-forge      11kB
+  + hicolor-icon-theme                 0.17  ha770c72_3            conda-forge      18kB
+  + hpack                             4.2.0  pyhd8ed1ab_0          conda-forge      33kB
+  + httplib2                         0.32.0  pyhcf101f3_0          conda-forge      94kB
+  + humanfriendly                      10.0  pyh707e725_8          conda-forge      74kB
+  + hyperframe                        6.1.0  pyhd8ed1ab_0          conda-forge      17kB
+  + icu                                78.3  h54a6638_2            conda-forge      14MB
+  + idna                               3.18  pyhcf101f3_0          conda-forge     164kB
+  + imagemagick                    7.1.2_27  agpl_h9fd05cd_100     conda-forge       3MB
+  + imath                             3.2.2  hde8ca8f_0            conda-forge     160kB
+  + invoke                            3.0.3  pyhd8ed1ab_0          conda-forge     134kB
+  + jasper                            4.2.9  h1588d4d_1            conda-forge     684kB
+  + jinja2                            3.1.6  pyhcf101f3_1          conda-forge     121kB
+  + jmespath                          1.1.0  pyhcf101f3_1          conda-forge      26kB
+  + jsonschema                       4.26.0  pyhcf101f3_0          conda-forge      82kB
+  + jsonschema-specifications      2025.9.1  pyhcf101f3_0          conda-forge      19kB
+  + jupyter_core                      5.9.1  pyhc90fa1f_0          conda-forge      66kB
+  + keyutils                          1.6.3  hb9d3cd8_0            conda-forge     134kB
+  + krb5                             1.22.2  hbde042b_1            conda-forge       1MB
+  + lcms2                            2.19.1  h0c24ade_1            conda-forge     252kB
+  + ld_impl_linux-64                 2.46.1  default_hbd61a6d_102  conda-forge     745kB
+  + lerc                              4.2.0  hdb68285_0            conda-forge     271kB
+  + libabseil                    20260107.1  cxx17_h7b12aa8_0      conda-forge       1MB
+  + libavif16                         1.4.2  h0ed3d04_3            conda-forge     165kB
+  + libblas                          3.11.0  8_h4a7cf45_openblas   conda-forge      19kB
+  + libbrotlicommon                   1.2.0  hb03c661_1            conda-forge      80kB
+  + libbrotlidec                      1.2.0  hb03c661_1            conda-forge      35kB
+  + libbrotlienc                      1.2.0  hb03c661_1            conda-forge     298kB
+  + libcblas                         3.11.0  8_h0358290_openblas   conda-forge      19kB
+  + libcrc32c                         1.1.2  h9c3ff4c_0            conda-forge      20kB
+  + libcups                           2.3.3  h7a8fb5f_6            conda-forge       5MB
+  + libde265                          1.1.1  h171cf75_0            conda-forge     403kB
+  + libdeflate                         1.25  h17f619e_0            conda-forge      73kB
+  + libdrm                          2.4.127  hb03c661_0            conda-forge     312kB
+  + libedit                    3.1.20250104  pl5321h7949ede_0      conda-forge     135kB
+  + libegl                            1.7.0  ha4b6fd6_3            conda-forge      46kB
+  + libegl-devel                      1.7.0  ha4b6fd6_3            conda-forge      32kB
+  + libexpat                          2.8.1  hecca717_1            conda-forge      78kB
+  + libffi                            3.5.2  h3435931_0            conda-forge      59kB
+  + libfreetype                      2.14.3  ha770c72_0            conda-forge       8kB
+  + libfreetype6                     2.14.3  h73754d4_0            conda-forge     385kB
+  + libgcc                           15.2.0  he0feb66_20           conda-forge       1MB
+  + libgcc-ng                        15.2.0  h69a702a_20           conda-forge      28kB
+  + libgd                             2.3.3  h5fbf134_12           conda-forge     177kB
+  + libgfortran                      15.2.0  h69a702a_20           conda-forge      28kB
+  + libgfortran5                     15.2.0  h68bc16d_20           conda-forge       2MB
+  + libgl                             1.7.0  ha4b6fd6_3            conda-forge     133kB
+  + libgl-devel                       1.7.0  ha4b6fd6_3            conda-forge     116kB
+  + libglib                          2.88.2  h0d30a3d_0            conda-forge       5MB
+  + libglu                            9.0.3  h5888daf_1            conda-forge     325kB
+  + libglvnd                          1.7.0  ha4b6fd6_3            conda-forge     134kB
+  + libglx                            1.7.0  ha4b6fd6_3            conda-forge      77kB
+  + libglx-devel                      1.7.0  ha4b6fd6_3            conda-forge      27kB
+  + libgomp                          15.2.0  he0feb66_20           conda-forge     604kB
+  + libgrpc                          1.81.1  h1d1128b_0            conda-forge       7MB
+  + libharfbuzz                      14.2.1  h17a8019_1            conda-forge       1MB
+  + libharfbuzz-devel                14.2.1  h17a8019_1            conda-forge       2MB
+  + libheif                          1.23.1  gpl_h214e2e5_100      conda-forge     915kB
+  + libhwy                            1.4.0  h3a9caae_0            conda-forge       1MB
+  + libiconv                           1.18  h3b78370_2            conda-forge     790kB
+  + libjpeg-turbo                     3.2.0  hb03c661_0            conda-forge     653kB
+  + libjxl                           0.12.0  h174a0a3_1            conda-forge       2MB
+  + liblapack                        3.11.0  8_h47877c9_openblas   conda-forge      19kB
+  + liblapacke                       3.11.0  8_h6ae95b6_openblas   conda-forge      19kB
+  + liblzma                           5.8.3  hb03c661_0            conda-forge     113kB
+  + libnsl                            2.0.1  hb9d3cd8_1            conda-forge      34kB
+  + libopenblas                      0.3.33  pthreads_h94d23a6_0   conda-forge       6MB
+  + libopengl                         1.7.0  ha4b6fd6_3            conda-forge      52kB
+  + libpciaccess                       0.19  hb03c661_0            conda-forge      29kB
+  + libpng                           1.6.58  h421ea60_0            conda-forge     318kB
+  + libprotobuf                      6.33.5  h538a264_2            conda-forge       4MB
+  + libraw                           0.22.2  h074291d_0            conda-forge     743kB
+  + libre2-11                    2025.11.05  h0dc7533_1            conda-forge     213kB
+  + librsvg                          2.62.3  h4c96295_0            conda-forge       3MB
+  + libsodium                        1.0.22  h280c20c_1            conda-forge     269kB
+  + libsqlite                        3.53.4  hf4e2dac_0            conda-forge     964kB
+  + libstdcxx                        15.2.0  h934c35e_20           conda-forge       6MB
+  + libstdcxx-ng                     15.2.0  hdf11a46_20           conda-forge      28kB
+  + libtiff                           4.7.2  h9d88235_0            conda-forge     452kB
+  + libuuid                          2.42.2  h5347b49_0            conda-forge      40kB
+  + libwebp-base                      1.6.0  hd42ef1d_0            conda-forge     429kB
+  + libxcb                           1.17.0  h8a09558_0            conda-forge     396kB
+  + libxcrypt                        4.4.36  hd590300_1            conda-forge     100kB
+  + libxkbcommon                     1.13.2  hca5e8e5_0            conda-forge     851kB
+  + libxml2                          2.15.3  h49c6c72_0            conda-forge      47kB
+  + libxml2-16                       2.15.3  hca6bf5a_0            conda-forge     560kB
+  + libzip                           1.11.2  h6991a6a_0            conda-forge     109kB
+  + libzlib                           1.3.2  h25fd6f3_2            conda-forge      64kB
+  + logmuse                           0.3.0  pyhcf101f3_0          conda-forge      16kB
+  + markdown-it-py                    4.2.0  pyhd8ed1ab_0          conda-forge      69kB
+  + markupsafe                        3.0.3  py310h3406613_1       conda-forge      24kB
+  + mdurl                             0.1.2  pyhd8ed1ab_1          conda-forge      14kB
+  + multidict                         6.7.1  py310h3406613_0       conda-forge      92kB
+  + nbformat                         5.10.4  pyhd8ed1ab_1          conda-forge     101kB
+  + ncurses                             6.6  hdb14827_0            conda-forge     919kB
+  + networkx                          3.4.2  pyh267e887_2          conda-forge       1MB
+  + numpy                             2.2.6  py310hefbff90_0       conda-forge       8MB
+  + oauth2client                      4.1.3  pyhd8ed1ab_1          conda-forge      73kB
+  + openexr                          3.4.13  hf734b31_1            conda-forge       1MB
+  + openjpeg                          2.5.4  h55fea9a_0            conda-forge     355kB
+  + openjph                          0.30.1  h8d634f6_0            conda-forge     294kB
+  + openssl                           3.6.3  h35e630c_0            conda-forge       3MB
+  + packaging                          26.2  pyhc364b38_0          conda-forge      92kB
+  + pandas                            2.3.3  py310h0158d43_2       conda-forge      12MB
+  + pango                            1.58.0  hda50119_0            conda-forge     469kB
+  + paramiko                          5.0.0  pyhd8ed1ab_0          conda-forge     153kB
+  + pcre2                             10.47  haa7fec5_0            conda-forge       1MB
+  + pephubclient                      0.4.4  pyhd8ed1ab_1          conda-forge      22kB
+  + peppy                            0.40.8  pyhd8ed1ab_0          conda-forge      30kB
+  + pip                              26.1.2  pyh8b19718_0          conda-forge       1MB
+  + pixman                           0.46.4  h54a6638_2            conda-forge     376kB
+  + platformdirs                     4.11.0  pyhcf101f3_0          conda-forge      27kB
+  + ply                                3.11  pyhd8ed1ab_3          conda-forge      49kB
+  + prettytable                      3.18.0  pyhd8ed1ab_0          conda-forge      39kB
+  + propcache                         0.5.2  py310h3406613_0       conda-forge      51kB
+  + proto-plus                       1.28.2  pyhcf101f3_0          conda-forge      44kB
+  + protobuf                         6.33.5  py310hd308c6d_2       conda-forge     409kB
+  + psutil                            7.2.2  py310h139afa4_0       conda-forge     179kB
+  + pthread-stubs                       0.4  hb9d3cd8_1002         conda-forge       8kB
+  + pulp                              2.7.0  py310hff52083_1       conda-forge     147kB
+  + pyasn1                            0.6.4  pyhcf101f3_0          conda-forge      67kB
+  + pyasn1-modules                    0.4.2  pyhd8ed1ab_0          conda-forge      96kB
+  + pycparser                           3.0  pyhcf101f3_0          conda-forge      56kB
+  + pydantic                         2.13.4  pyhcf101f3_0          conda-forge     347kB
+  + pydantic-core                    2.46.4  py310hd8f68c5_0       conda-forge       2MB
+  + pygments                         2.20.0  pyhd8ed1ab_0          conda-forge     893kB
+  + pygraphviz                         1.14  py310h7e80491_3       conda-forge     128kB
+  + pynacl                            1.6.2  py310h09d1a29_3       conda-forge       1MB
+  + pyparsing                         3.3.2  pyhcf101f3_0          conda-forge     111kB
+  + pysftp                            0.2.9  py_1                  conda-forge      16kB
+  + pysocks                           1.7.1  pyha55dd90_7          conda-forge      21kB
+  + python                          3.10.20  h267e890_1_cpython    conda-forge      25MB
+  + python-dateutil             2.9.0.post0  pyhe01879c_2          conda-forge     233kB
+  + python-fastjsonschema            2.22.0  pyhcf101f3_0          conda-forge     252kB
+  + python-irodsclient                3.1.1  pyhff2d567_1          conda-forge     203kB
+  + python-tzdata                    2026.3  pyhd8ed1ab_0          conda-forge     147kB
+  + python_abi                         3.10  8_cp310               conda-forge       7kB
+  + pytz                       2026.3.post1  pyhcf101f3_0          conda-forge     201kB
+  + pyu2f                             0.1.5  pyhd8ed1ab_1          conda-forge      37kB
+  + pyyaml                            6.0.3  py310h3406613_1       conda-forge     177kB
+  + ratelimiter                       1.2.0  pyhd8ed1ab_1003       conda-forge      13kB
+  + rav1e                             0.8.1  h1fbca29_0            conda-forge       6MB
+  + re2                          2025.11.05  h5301d42_1            conda-forge      27kB
+  + readline                            8.3  h853b02a_0            conda-forge     345kB
+  + referencing                      0.37.0  pyhcf101f3_0          conda-forge      52kB
+  + requests                         2.34.2  pyhcf101f3_0          conda-forge      69kB
+  + rich                             15.0.0  pyhcf101f3_0          conda-forge     209kB
+  + rpds-py                          0.30.0  py310hd8f68c5_0       conda-forge     383kB
+  + rsa                               4.9.1  pyhd8ed1ab_0          conda-forge      32kB
+  + s3transfer                       0.19.2  pyhd8ed1ab_0          conda-forge      74kB
+  + setuptools                       59.8.0  py310hff52083_1       conda-forge       1MB
+  + setuptools-scm                   10.2.1  pyhcf101f3_0          conda-forge      29kB
+  + shellingham                       1.5.4  pyhd8ed1ab_2          conda-forge      15kB
+  + six                              1.17.0  pyhe01879c_1          conda-forge      18kB
+  + slacker                          0.14.0  pyhd8ed1ab_1          conda-forge      21kB
+  + smart_open                        8.0.1  pyhcf101f3_0          conda-forge      62kB
+  + smmap                             5.0.3  pyhcf101f3_1          conda-forge      27kB
+  + snakemake                         6.4.0  hdfd78af_0            bioconda          7kB
+  + snakemake-minimal                 6.4.0  pyhdfd78af_0          bioconda        208kB
+  + snakemake-wrapper-utils           0.2.0  pyhdfd78af_0          bioconda         10kB
+  + stone                             3.3.2  pyhd8ed1ab_0          conda-forge     119kB
+  + stopit                            1.1.2  pyhcf101f3_2          conda-forge      20kB
+  + svt-av1                           4.2.0  hecca717_0            conda-forge       3MB
+  + tk                               8.6.13  noxft_hd70dff1_3      conda-forge       4MB
+  + toml                             0.10.2  pyhcf101f3_3          conda-forge      24kB
+  + tomli                             2.4.1  pyhcf101f3_0          conda-forge      22kB
+  + toposort                           1.10  pyhd8ed1ab_1          conda-forge      14kB
+  + traitlets                        5.15.1  pyhcf101f3_0          conda-forge     115kB
+  + typer                            0.27.0  pyhcf101f3_0          conda-forge     187kB
+  + typing-extensions                4.16.0  h69aa097_0            conda-forge      94kB
+  + typing-inspection                 0.4.2  pyhcf101f3_2          conda-forge      21kB
+  + typing_extensions                4.16.0  pyhcf101f3_0          conda-forge      53kB
+  + tzdata                            2026c  h151e31d_0            conda-forge     119kB
+  + ubiquerg                          0.9.3  pyhd8ed1ab_0          conda-forge      23kB
+  + uritemplate                       4.2.0  pyhd8ed1ab_0          conda-forge      16kB
+  + urllib3                           2.7.0  pyhd8ed1ab_0          conda-forge     104kB
+  + vcs_versioning                    2.2.2  pyhcf101f3_0          conda-forge      83kB
+  + wayland                          1.26.0  hd6090a7_0            conda-forge     341kB
+  + wcwidth                           0.8.2  pyhd8ed1ab_0          conda-forge     132kB
+  + wheel                            0.47.0  pyhd8ed1ab_0          conda-forge      33kB
+  + wrapt                             2.2.2  py310h7c4b9e2_0       conda-forge     103kB
+  + x265                                3.5  h924138e_3            conda-forge       3MB
+  + xkeyboard-config                   2.48  h280c20c_0            conda-forge     442kB
+  + xorg-libice                       1.1.2  hb9d3cd8_0            conda-forge      59kB
+  + xorg-libsm                        1.2.6  he73a12e_0            conda-forge      28kB
+  + xorg-libx11                      1.8.13  he1eb515_0            conda-forge     840kB
+  + xorg-libxau                      1.0.12  hb03c661_1            conda-forge      15kB
+  + xorg-libxcomposite                0.4.7  hb03c661_0            conda-forge      14kB
+  + xorg-libxcursor                   1.2.3  hb9d3cd8_0            conda-forge      33kB
+  + xorg-libxdamage                   1.1.6  hb9d3cd8_0            conda-forge      13kB
+  + xorg-libxdmcp                     1.1.5  hb03c661_1            conda-forge      21kB
+  + xorg-libxext                      1.3.7  hb03c661_0            conda-forge      50kB
+  + xorg-libxfixes                    6.0.2  hb03c661_0            conda-forge      20kB
+  + xorg-libxi                        1.8.3  hb03c661_0            conda-forge      48kB
+  + xorg-libxinerama                  1.1.6  hecca717_0            conda-forge      15kB
+  + xorg-libxrandr                    1.5.5  hb03c661_0            conda-forge      30kB
+  + xorg-libxrender                  0.9.12  hb9d3cd8_0            conda-forge      33kB
+  + xorg-libxt                        1.3.1  hb9d3cd8_0            conda-forge     380kB
+  + xorg-libxtst                      1.2.5  hb9d3cd8_3            conda-forge      33kB
+  + xorg-libxxf86vm                   1.1.7  hb03c661_0            conda-forge      19kB
+  + xorg-xorgproto                   2025.1  hb03c661_0            conda-forge     570kB
+  + yaml                              0.2.5  h280c20c_3            conda-forge      85kB
+  + yarl                             1.24.5  py310h3406613_0       conda-forge     158kB
+  + zstd                              1.5.7  hb78ec9c_6            conda-forge     601kB
+
+  Summary:
+
+  Install: 287 packages
+
+  Total download: 283MB
+
+──────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+Transaction starting
+Linking libzlib-1.3.2-h25fd6f3_2
+Linking libgomp-15.2.0-he0feb66_20
+Linking hicolor-icon-theme-0.17-ha770c72_3
+Linking libglvnd-1.7.0-ha4b6fd6_3
+Linking zstd-1.5.7-hb78ec9c_6
+Linking _openmp_mutex-4.5-20_gnu
+Linking libegl-1.7.0-ha4b6fd6_3
+Linking libopengl-1.7.0-ha4b6fd6_3
+Linking ld_impl_linux-64-2.46.1-default_hbd61a6d_102
+Linking libgcc-15.2.0-he0feb66_20
+Linking libffi-3.5.2-h3435931_0
+Linking tk-8.6.13-noxft_hd70dff1_3
+Linking keyutils-1.6.3-hb9d3cd8_0
+Linking xorg-xorgproto-2025.1-hb03c661_0
+Linking libpciaccess-0.19-hb03c661_0
+Linking c-ares-1.34.8-hb03c661_0
+Linking rav1e-0.8.1-h1fbca29_0
+Linking libbrotlicommon-1.2.0-hb03c661_1
+Linking libsodium-1.0.22-h280c20c_1
+Linking yaml-0.2.5-h280c20c_3
+Linking libgfortran5-15.2.0-h68bc16d_20
+Linking giflib-5.2.2-ha257d8a_1
+Linking libexpat-2.8.1-hecca717_1
+Linking libiconv-1.18-h3b78370_2
+Linking fribidi-1.0.16-hb03c661_0
+Linking xorg-libice-1.1.2-hb9d3cd8_0
+Linking libjpeg-turbo-3.2.0-hb03c661_0
+Linking xorg-libxdmcp-1.1.5-hb03c661_1
+Linking xorg-libxau-1.0.12-hb03c661_1
+Linking pthread-stubs-0.4-hb9d3cd8_1002
+Linking bzip2-1.0.8-hda65f42_9
+Linking libuuid-2.42.2-h5347b49_0
+Linking libnsl-2.0.1-hb9d3cd8_1
+Linking libstdcxx-15.2.0-h934c35e_20
+Linking libgcc-ng-15.2.0-h69a702a_20
+Linking libdeflate-1.25-h17f619e_0
+Linking libwebp-base-1.6.0-hd42ef1d_0
+Linking libpng-1.6.58-h421ea60_0
+Linking ncurses-6.6-hdb14827_0
+Linking liblzma-5.8.3-hb03c661_0
+Linking libdrm-2.4.127-hb03c661_0
+Linking libbrotlienc-1.2.0-hb03c661_1
+Linking libbrotlidec-1.2.0-hb03c661_1
+Linking libgfortran-15.2.0-h69a702a_20
+Linking libxcb-1.17.0-h8a09558_0
+Linking pcre2-10.47-haa7fec5_0
+Linking xorg-libsm-1.2.6-he73a12e_0
+Linking libhwy-1.4.0-h3a9caae_0
+Linking wayland-1.26.0-hd6090a7_0
+Linking libglu-9.0.3-h5888daf_1
+Linking svt-av1-4.2.0-hecca717_0
+Linking aom-3.14.1-pl5321h039972f_1
+Linking libabseil-20260107.1-cxx17_h7b12aa8_0
+Linking pixman-0.46.4-h54a6638_2
+Linking imath-3.2.2-hde8ca8f_0
+Linking libde265-1.1.1-h171cf75_0
+Linking ghostscript-10.07.1-hecca717_0
+Linking icu-78.3-h54a6638_2
+Linking graphite2-1.3.15-hecca717_0
+Linking lerc-4.2.0-hdb68285_0
+Linking libstdcxx-ng-15.2.0-hdf11a46_20
+Linking dav1d-1.2.1-hd590300_0
+Linking libxcrypt-4.4.36-hd590300_1
+Linking libfreetype6-2.14.3-h73754d4_0
+Linking libedit-3.1.20250104-pl5321h7949ede_0
+Linking readline-8.3-h853b02a_0
+Linking libopenblas-0.3.33-pthreads_h94d23a6_0
+Linking fftw-3.3.11-nompi_h3b011a4_100
+Linking xorg-libx11-1.8.13-he1eb515_0
+Linking libglib-2.88.2-h0d30a3d_0
+Linking libjxl-0.12.0-h174a0a3_1
+Linking libprotobuf-6.33.5-h538a264_2
+Linking libre2-11-2025.11.05-h0dc7533_1
+Linking libsqlite-3.53.4-hf4e2dac_0
+Linking libxml2-16-2.15.3-hca6bf5a_0
+Linking libtiff-4.7.2-h9d88235_0
+Linking x265-3.5-h924138e_3
+Linking libcrc32c-1.1.2-h9c3ff4c_0
+Linking libavif16-1.4.2-h0ed3d04_3
+Linking libfreetype-2.14.3-ha770c72_0
+Linking libblas-3.11.0-8_h4a7cf45_openblas
+Linking xkeyboard-config-2.48-h280c20c_0
+Linking libglx-1.7.0-ha4b6fd6_3
+Linking xorg-libxfixes-6.0.2-hb03c661_0
+Linking xorg-libxt-1.3.1-hb9d3cd8_0
+Linking xorg-libxrender-0.9.12-hb9d3cd8_0
+Linking xorg-libxext-1.3.7-hb03c661_0
+Linking dbus-1.16.2-h24cb091_1
+Linking atk-1.0-2.38.0-h04ea711_2
+Linking gts-0.7.6-h977cf35_4
+Linking glib-tools-2.88.2-h8094192_0
+Linking re2-2025.11.05-h5301d42_1
+Linking libxml2-2.15.3-h49c6c72_0
+Linking openjph-0.30.1-h8d634f6_0
+Linking lcms2-2.19.1-h0c24ade_1
+Linking gdk-pixbuf-2.44.7-h2b0a6b4_0
+
+Linking openjpeg-2.5.4-h55fea9a_0
+Linking libheif-1.23.1-gpl_h214e2e5_100
+Linking freetype-2.14.3-ha770c72_0
+Linking fontconfig-2.18.2-h27c8c51_0
+Linking libcblas-3.11.0-8_h0358290_openblas
+Linking liblapack-3.11.0-8_h47877c9_openblas
+Linking libglx-devel-1.7.0-ha4b6fd6_3
+Linking libgl-1.7.0-ha4b6fd6_3
+Linking xorg-libxcomposite-0.4.7-hb03c661_0
+Linking xorg-libxcursor-1.2.3-hb9d3cd8_0
+Linking xorg-libxi-1.8.3-hb03c661_0
+Linking xorg-libxxf86vm-1.1.7-hb03c661_0
+Linking xorg-libxrandr-1.5.5-hb03c661_0
+Linking xorg-libxinerama-1.1.6-hecca717_0
+Linking xorg-libxdamage-1.1.6-hb9d3cd8_0
+Linking libxkbcommon-1.13.2-hca5e8e5_0
+Linking openexr-3.4.13-hf734b31_1
+Linking coin-or-utils-2.11.13-hc93afbd_1
+Linking liblapacke-3.11.0-8_h6ae95b6_openblas
+Linking libgl-devel-1.7.0-ha4b6fd6_3
+Linking xorg-libxtst-1.2.5-hb9d3cd8_3
+Linking freeglut-3.2.2-h215f996_4
+Linking coin-or-osi-0.108.12-hf4fecb4_1
+Linking libegl-devel-1.7.0-ha4b6fd6_3
+Linking at-spi2-core-2.40.3-h0630a04_0
+Linking jasper-4.2.9-h1588d4d_1
+Linking coin-or-clp-1.17.11-hc03379b_1
+Linking epoxy-1.5.10-hb03c661_2
+Linking at-spi2-atk-2.38.0-h0630a04_3
+Linking libraw-0.22.2-h074291d_0
+Linking coin-or-cgl-0.60.10-hc46dffc_1
+Linking coin-or-cbc-2.10.13-h4d16d09_1
+Linking tzdata-2026c-h151e31d_0
+Linking python_abi-3.10-8_cp310
+Linking ca-certificates-2026.7.22-hbd8a1cb_0
+Linking font-ttf-dejavu-sans-mono-2.37-hab24e00_0
+Linking font-ttf-ubuntu-0.83-h77eed37_3
+Linking font-ttf-inconsolata-3.000-h77eed37_0
+Linking font-ttf-source-code-pro-2.038-h77eed37_0
+Linking coincbc-2.10.13-1_metapackage
+Linking fonts-conda-forge-1-hc364b38_1
+Linking fonts-conda-ecosystem-1-0
+Linking openssl-3.6.3-h35e630c_0
+Linking libgd-2.3.3-h5fbf134_12
+Linking cairo-1.18.4-he90730b_1
+Linking krb5-1.22.2-hbde042b_1
+Linking libgrpc-1.81.1-h1d1128b_0
+Linking libzip-1.11.2-h6991a6a_0
+Linking python-3.10.20-h267e890_1_cpython
+Linking libharfbuzz-14.2.1-h17a8019_1
+Linking libcups-2.3.3-h7a8fb5f_6
+Linking setuptools-59.8.0-py310hff52083_1
+Linking pango-1.58.0-hda50119_0
+Linking libharfbuzz-devel-14.2.1-h17a8019_1
+Linking harfbuzz-14.2.1-ha770c72_1
+Linking gtk3-3.24.52-ha5ea40c_0
+
+Linking librsvg-2.62.3-h4c96295_0
+
+Linking packaging-26.2-pyhc364b38_0
+Linking adwaita-icon-theme-49.0-unix_0
+Linking wheel-0.47.0-pyhd8ed1ab_0
+Linking pip-26.1.2-pyh8b19718_0
+Linking mdurl-0.1.2-pyhd8ed1ab_1
+Linking ply-3.11-pyhd8ed1ab_3
+Linking shellingham-1.5.4-pyhd8ed1ab_2
+Linking annotated-doc-0.0.4-pyhcf101f3_0
+Linking colorama-0.4.6-pyhd8ed1ab_1
+Linking pysocks-1.7.1-pyha55dd90_7
+Linking hyperframe-6.1.0-pyhd8ed1ab_0
+Linking hpack-4.2.0-pyhd8ed1ab_0
+Linking async-timeout-5.0.1-pyhcf101f3_2
+Linking aiohappyeyeballs-2.7.1-pyhd8ed1ab_0
+Linking pycparser-3.0-pyhcf101f3_0
+Linking pytz-2026.3.post1-pyhcf101f3_0
+Linking python-tzdata-2026.3-pyhd8ed1ab_0
+Linking jmespath-1.1.0-pyhcf101f3_1
+Linking humanfriendly-10.0-pyh707e725_8
+Linking toml-0.10.2-pyhcf101f3_3
+Linking smmap-5.0.3-pyhcf101f3_1
+Linking uritemplate-4.2.0-pyhd8ed1ab_0
+Linking pyparsing-3.3.2-pyhcf101f3_0
+Linking attrs-26.1.0-pyhcf101f3_0
+Linking platformdirs-4.11.0-pyhcf101f3_0
+Linking traitlets-5.15.1-pyhcf101f3_0
+Linking python-fastjsonschema-2.22.0-pyhcf101f3_0
+Linking pyasn1-0.6.4-pyhcf101f3_0
+Linking invoke-3.0.3-pyhd8ed1ab_0
+Linking ubiquerg-0.9.3-pyhd8ed1ab_0
+Linking logmuse-0.3.0-pyhcf101f3_0
+Linking wcwidth-0.8.2-pyhd8ed1ab_0
+Linking six-1.17.0-pyhe01879c_1
+Linking defusedxml-0.7.1-pyhd8ed1ab_0
+Linking charset-normalizer-3.4.9-pyhd8ed1ab_0
+Linking certifi-2026.7.22-pyhd8ed1ab_0
+Linking idna-3.18-pyhcf101f3_0
+Linking tomli-2.4.1-pyhcf101f3_0
+Linking typing_extensions-4.16.0-pyhcf101f3_0
+Linking pygments-2.20.0-pyhd8ed1ab_0
+Linking networkx-3.4.2-pyh267e887_2
+Linking ftputil-5.1.0-pyhd8ed1ab_0
+Linking toposort-1.10-pyhd8ed1ab_1
+Linking stopit-1.1.2-pyhcf101f3_2
+Linking ratelimiter-1.2.0-pyhd8ed1ab_1003
+Linking filelock-3.32.0-pyhd8ed1ab_0
+Linking appdirs-1.4.4-pyhd8ed1ab_1
+Linking docutils-0.23-pyhcf101f3_0
+Linking filechunkio-1.8-py_2
+Linking connection_pool-0.0.3-pyhd3deb0d_0
+Linking markdown-it-py-4.2.0-pyhd8ed1ab_0
+Linking h2-4.4.0-pyhcf101f3_0
+Linking coloredlogs-15.0.1-pyhd8ed1ab_4
+Linking configargparse-1.7.5-pyhcf101f3_0
+Linking gitdb-4.0.12-pyhd8ed1ab_0
+Linking httplib2-0.32.0-pyhcf101f3_0
+Linking jupyter_core-5.9.1-pyhc90fa1f_0
+Linking rsa-4.9.1-pyhd8ed1ab_0
+Linking pyasn1-modules-0.4.2-pyhd8ed1ab_0
+Linking prettytable-3.18.0-pyhd8ed1ab_0
+Linking python-dateutil-2.9.0.post0-pyhe01879c_2
+Linking stone-3.3.2-pyhd8ed1ab_0
+Linking pyu2f-0.1.5-pyhd8ed1ab_1
+Linking typing-inspection-0.4.2-pyhcf101f3_2
+Linking typing-extensions-4.16.0-h69aa097_0
+Linking vcs_versioning-2.2.2-pyhcf101f3_0
+Linking amply-0.1.7-pyhd8ed1ab_0
+Linking rich-15.0.0-pyhcf101f3_0
+Linking gitpython-3.1.57-pyhd8ed1ab_0
+Linking oauth2client-4.1.3-pyhd8ed1ab_1
+Linking python-irodsclient-3.1.1-pyhff2d567_1
+Linking annotated-types-0.8.0-pyhd8ed1ab_0
+Linking setuptools-scm-10.2.1-pyhcf101f3_0
+Linking typer-0.27.0-pyhcf101f3_0
+Linking graphviz-14.1.2-h8b86629_0
+
+Linking backports.zstd-1.6.0-py310h69bd2ac_0
+Linking propcache-0.5.2-py310h3406613_0
+Linking brotli-python-1.2.0-py310hba01987_1
+Linking numpy-2.2.6-py310hefbff90_0
+Linking frozenlist-1.8.0-py310h9548a50_0
+Linking protobuf-6.33.5-py310hd308c6d_2
+Linking markupsafe-3.0.3-py310h3406613_1
+Linking rpds-py-0.30.0-py310hd8f68c5_0
+Linking bcrypt-5.0.0-py310hd8f68c5_1
+Linking google-crc32c-1.8.0-py310hf432777_1
+Linking wrapt-2.2.2-py310h7c4b9e2_0
+Linking pyyaml-6.0.3-py310h3406613_1
+Linking psutil-7.2.2-py310h139afa4_0
+Linking datrie-0.8.3-py310h7c4b9e2_0
+Linking cffi-2.1.0-py310he7384ee_0
+Linking multidict-6.7.1-py310h3406613_0
+Linking grpcio-1.81.1-py310h99d1133_0
+Linking pydantic-core-2.46.4-py310hd8f68c5_0
+Linking pulp-2.7.0-py310hff52083_1
+Linking pygraphviz-1.14-py310h7e80491_3
+Linking imagemagick-7.1.2_27-agpl_h9fd05cd_100
+Linking pandas-2.3.3-py310h0158d43_2
+Linking pynacl-1.6.2-py310h09d1a29_3
+Linking cryptography-49.0.0-py310hb288b08_0
+Linking yarl-1.24.5-py310h3406613_0
+Linking snakemake-wrapper-utils-0.2.0-pyhdfd78af_0
+Linking urllib3-2.7.0-pyhd8ed1ab_0
+Linking aiosignal-1.4.0-pyhd8ed1ab_0
+Linking proto-plus-1.28.2-pyhcf101f3_0
+Linking googleapis-common-protos-1.75.0-pyhcf101f3_0
+Linking jinja2-3.1.6-pyhcf101f3_1
+Linking referencing-0.37.0-pyhcf101f3_0
+Linking google-resumable-media-2.8.0-pyhd8ed1ab_0
+Linking smart_open-8.0.1-pyhcf101f3_0
+Linking pydantic-2.13.4-pyhcf101f3_0
+Linking paramiko-5.0.0-pyhd8ed1ab_0
+Linking botocore-1.43.57-pyhd8ed1ab_0
+Linking requests-2.34.2-pyhcf101f3_0
+Linking grpcio-status-1.81.1-pyhcf101f3_0
+Linking jsonschema-specifications-2025.9.1-pyhcf101f3_0
+Linking pysftp-0.2.9-py_1
+Linking s3transfer-0.19.2-pyhd8ed1ab_0
+Linking peppy-0.40.8-pyhd8ed1ab_0
+Linking pephubclient-0.4.4-pyhd8ed1ab_1
+Linking slacker-0.14.0-pyhd8ed1ab_1
+Linking dropbox-12.0.2-pyhd8ed1ab_1
+Linking jsonschema-4.26.0-pyhcf101f3_0
+Linking boto3-1.43.56-pyhd8ed1ab_0
+Linking nbformat-5.10.4-pyhd8ed1ab_1
+Linking aiohttp-3.14.3-py310h31b6992_0
+Linking snakemake-minimal-6.4.0-pyhdfd78af_0
+Linking google-auth-2.56.2-pyhcf101f3_0
+Linking aioeasywebdav-2.4.0-pyha770c72_0
+Linking google-auth-httplib2-0.4.0-pyhcf101f3_0
+Linking google-api-core-2.33.0-pyhcf101f3_0
+Linking google-cloud-core-2.6.0-pyhcf101f3_1
+Linking google-api-python-client-2.198.0-pyh332efcf_0
+Linking google-cloud-storage-3.13.0-pyhcf101f3_0
+Linking snakemake-6.4.0-hdfd78af_0
+
+Transaction finished
+
+To activate this environment, use:
+
+    micromamba activate /tmp/findzx-literature.ERbd18/findzx-env
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p /tmp/findzx-literature.ERbd18/findzx-env mycommand
+
+Python 3.10.20
+6.4.0
+mamba 4.2.0
+/tmp/findzx-literature.ERbd18/findzx-env/lib/python3.10/site-packages/google/api_core/_python_version_support.py:254: FutureWarning: You are using a Python version (3.10.20) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2026-10-04). Please upgrade to the latest Python version, or at least Python 3.11, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+Workflow defines that rule genome_faidx is eligible for caching between workflows (use the --cache argument to enable this).
+Workflow defines that rule bwa_index is eligible for caching between workflows (use the --cache argument to enable this).
+Building DAG of jobs...
+Creating conda environment workflow/envs/platypus.yaml...
+Downloading and installing remote packages.
+Environment for workflow/envs/platypus.yaml created (location: .snakemake/conda/4442d258b0c25ee6d33b56d08fc79604)
+Creating conda environment https:/github.com/snakemake/snakemake-wrappers/raw/0.78.0/bio/samtools/view/environment.yaml...
+Downloading and installing remote packages.
+Environment for ../../tmpnkfo6dxu.yaml created (location: .snakemake/conda/8500a8104267106c950c55d389ac470f)
+Creating conda environment workflow/envs/python_gawk.yaml...
+Downloading and installing remote packages.
+Environment for workflow/envs/python_gawk.yaml created (location: .snakemake/conda/330496ea597b45b7222cdf416c70f88a)
+Creating conda environment workflow/envs/vcftools_filter.yaml...
+Downloading and installing remote packages.
+Environment for workflow/envs/vcftools_filter.yaml created (location: .snakemake/conda/abaef98f185cdcbd531e4abd66f97042)
+Creating conda environment workflow/envs/bbtools.yaml...
+Downloading and installing remote packages.
+Environment for workflow/envs/bbtools.yaml created (location: .snakemake/conda/8acb487049b87cd3d642feaa26932add)
+Creating conda environment https:/github.com/snakemake/snakemake-wrappers/raw/v0.86.0/bio/assembly-stats/environment.yaml...
+Downloading and installing remote packages.
+Environment for ../../tmp4tqqab7e.yaml created (location: .snakemake/conda/220b45ccd7ff709a08cda192bc157f9c)
+Creating conda environment workflow/envs/R.yaml...
+Downloading and installing remote packages.
+Environment for workflow/envs/R.yaml created (location: .snakemake/conda/e481ace9fb1c106690ca2197a491cef4)
+Creating conda environment https:/github.com/snakemake/snakemake-wrappers/raw/0.74.0/bio/trimmomatic/pe/environment.yaml...
+Downloading and installing remote packages.
+Environment for ../../tmpa_ibq_t1.yaml created (location: .snakemake/conda/33860b8b6843407593f41c95c848d78e)
+Creating conda environment workflow/envs/bedtools.yaml...
+Downloading and installing remote packages.
+Environment for workflow/envs/bedtools.yaml created (location: .snakemake/conda/ba35db0c07e607e92df5bfaae3fbb10f)
+Creating conda environment https:/github.com/snakemake/snakemake-wrappers/raw/0.74.0/bio/samtools/faidx/environment.yaml...
+Downloading and installing remote packages.
+Environment for ../../tmp_fe1mtzs.yaml created (location: .snakemake/conda/ada191f8119f5a7c4be17df515979583)
+Creating conda environment https:/github.com/snakemake/snakemake-wrappers/raw/0.74.0/bio/fastqc/environment.yaml...
+Downloading and installing remote packages.
+Environment for ../../tmpezrev5cc.yaml created (location: .snakemake/conda/a012c6467aa64d5b6e7c83163a052548)
+Creating conda environment https:/github.com/snakemake/snakemake-wrappers/raw/0.74.0/bio/picard/markduplicates/environment.yaml...
+Downloading and installing remote packages.
+Environment for ../../tmppwhwvglk.yaml created (location: .snakemake/conda/baafafce61e1ed0268822974c4e7f5bd)
+Creating conda environment workflow/envs/multiqc.yaml...
+Downloading and installing remote packages.
+Environment for workflow/envs/multiqc.yaml created (location: .snakemake/conda/5959901fbdf75914ae3da17239b89dd3)
+Creating conda environment https:/github.com/snakemake/snakemake-wrappers/raw/0.74.0/bio/bamtools/filter/environment.yaml...
+Downloading and installing remote packages.
+Environment for ../../tmpb7m3q8h3.yaml created (location: .snakemake/conda/930736cbc02d422d979d0a3715043e99)
+Creating conda environment https:/github.com/snakemake/snakemake-wrappers/raw/0.74.0/bio/bwa/mem/environment.yaml...
+Downloading and installing remote packages.
+Environment for ../../tmpx5qbgx3f.yaml created (location: .snakemake/conda/ca9d11e19e8a2626ebe4dd4df7edb443)
+Creating conda environment https:/github.com/snakemake/snakemake-wrappers/raw/0.74.0/bio/bwa/index/environment.yaml...
+Downloading and installing remote packages.
+Environment for ../../tmp5mjlpr6i.yaml created (location: .snakemake/conda/5e766bf288d5d3ed6f833ad1ad1abcd6)
+Using shell: /usr/bin/bash
+Provided cores: 4
+Rules claiming more threads will be scaled down.
+Job counts:
+	count	jobs
+	1	all
+	8	bamtools_filter
+	1	bgzip_tabix
+	1	bwa_index
+	1	calculate_heterozygosity_chr
+	3	calculate_heterozygosity_window
+	3	calculate_ratio_chr
+	9	calculate_ratio_window
+	3	confirm_sexing
+	4	fastqc
+	4	fastqc_2
+	3	gencov_bedtools
+	1	gencov_prepare_fasta
+	1	genome_faidx
+	1	het_calc
+	1	het_calc_genome
+	1	highlight_file
+	4	map_reads
+	4	mark_duplicates
+	1	multiqc
+	1	multiqc_2
+	1	multiqc_stop
+	3	normalize_cov_mean
+	1	platypus
+	3	plotting
+	1	plotting_chr
+	3	plotting_linear
+	1	proportion_heterozygosity
+	1	proportion_heterozygosity_window
+	1	proportion_heterozygosity_window_2
+	1	run_assembly_stats
+	12	samtools_index
+	12	samtools_stats
+	4	samtools_view
+	4	subsample
+	1	table_readme
+	4	trim_reads_pe_2
+	1	vcftools_filter
+	110
+Select jobs to execute...
+
+[Tue Jul 28 12:00:10 2026]
+Job 26: Index reference genome (bwa)
+
+[Tue Jul 28 12:00:10 2026]
+rule highlight_file:
+    output: results/howler_monkey_test_dataset/output/no_synteny/highlight_file.list
+    jobid: 103
+
+
+[Tue Jul 28 12:00:10 2026]
+Job 2: Running FastQC on the untrimmed fastq file. Sample: subset_SRR9655168
+
+[Tue Jul 28 12:00:10 2026]
+rule table_readme:
+    input: workflow/report/output_table_README.md
+    output: results/howler_monkey_test_dataset/output/no_synteny/tables/output_table_README.md
+    jobid: 106
+
+[Tue Jul 28 12:00:10 2026]
+Finished job 103.
+1 of 110 steps (0.91%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:10 2026]
+Finished job 106.
+2 of 110 steps (2%) done
+
+[Tue Jul 28 12:00:10 2026]
+Job 5: Running FastQC on the untrimmed fastq file. Sample: subset_SRR9655171
+
+Select jobs to execute...
+
+[Tue Jul 28 12:00:10 2026]
+Job 3: Running FastQC on the untrimmed fastq file. Sample: subset_SRR9655169
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/5e766bf288d5d3ed6f833ad1ad1abcd6
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/a012c6467aa64d5b6e7c83163a052548
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/a012c6467aa64d5b6e7c83163a052548
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/a012c6467aa64d5b6e7c83163a052548
+[Tue Jul 28 12:00:12 2026]
+Finished job 26.
+3 of 110 steps (3%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:12 2026]
+rule run_assembly_stats:
+    input: .test/AloPal_v1_subset.fasta
+    output: results/howler_monkey_test_dataset/qc/assembly_stats/AloPal_v1_subset_stats.txt
+    log: results/howler_monkey_test_dataset/logs/assembly_stats/AloPal_v1_subset.assembly-stats.log
+    jobid: 107
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/220b45ccd7ff709a08cda192bc157f9c
+[Tue Jul 28 12:00:14 2026]
+Finished job 107.
+4 of 110 steps (4%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:14 2026]
+Job 44: Index reference genome (samtools)
+Downstream jobs will be updated after completion.
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Updating job gencov_prepare_fasta.
+[Tue Jul 28 12:00:15 2026]
+Finished job 44.
+5 of 110 steps (5%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:15 2026]
+Job 4: Running FastQC on the untrimmed fastq file. Sample: subset_SRR9655170
+
+[Tue Jul 28 12:00:15 2026]
+Finished job 5.
+6 of 110 steps (5%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:15 2026]
+Finished job 2.
+7 of 110 steps (6%) done
+
+[Tue Jul 28 12:00:15 2026]
+Job 43: Make 5kb genome windows for BEDtools
+
+Select jobs to execute...
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ba35db0c07e607e92df5bfaae3fbb10f
+[Tue Jul 28 12:00:15 2026]
+Finished job 43.
+8 of 110 steps (7%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:15 2026]
+Finished job 3.
+9 of 110 steps (8%) done
+Select jobs to execute...
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/a012c6467aa64d5b6e7c83163a052548
+[Tue Jul 28 12:00:18 2026]
+Finished job 4.
+10 of 110 steps (9%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:18 2026]
+Job 9: Trimming fastq reads with Trimmomatic. Sample: subset_SRR9655168
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/33860b8b6843407593f41c95c848d78e
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/33860b8b6843407593f41c95c848d78e
+/tmp/findzx-literature.ERbd18/findzx-env/lib/python3.10/site-packages/snakemake/workflow.py:1168: SyntaxWarning: invalid escape sequence '\d'
+  self.global_wildcard_constraints(scatteritem="\d+-of-\d+")
+/tmp/findzx-literature.ERbd18/findzx-env/lib/python3.10/site-packages/snakemake/sourcecache.py:22: SyntaxWarning: invalid escape sequence '\d'
+  "https://raw.githubusercontent.com/snakemake/snakemake-wrappers/\d+\.\d+.\d+"
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655168__homogametic.1.unpaired.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655168__homogametic.2.unpaired.fastq.gz.
+[Tue Jul 28 12:00:20 2026]
+Finished job 9.
+11 of 110 steps (10%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:20 2026]
+Job 15: Trimming fastq reads with Trimmomatic. Sample: subset_SRR9655170
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/33860b8b6843407593f41c95c848d78e
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/33860b8b6843407593f41c95c848d78e
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655170__heterogametic.1.unpaired.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655170__heterogametic.2.unpaired.fastq.gz.
+[Tue Jul 28 12:00:22 2026]
+Finished job 15.
+12 of 110 steps (11%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:22 2026]
+Job 18: Trimming fastq reads with Trimmomatic. Sample: subset_SRR9655171
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/33860b8b6843407593f41c95c848d78e
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/33860b8b6843407593f41c95c848d78e
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655171__heterogametic.1.unpaired.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655171__heterogametic.2.unpaired.fastq.gz.
+[Tue Jul 28 12:00:24 2026]
+Finished job 18.
+13 of 110 steps (12%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:24 2026]
+Job 17: Subsample reads to 1888226 bp. Sample: subset_SRR9655171
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8acb487049b87cd3d642feaa26932add
+
+[Tue Jul 28 12:00:24 2026]
+Job 14: Subsample reads to 1888226 bp. Sample: subset_SRR9655170
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8acb487049b87cd3d642feaa26932add
+
+[Tue Jul 28 12:00:24 2026]
+Job 8: Subsample reads to 1888226 bp. Sample: subset_SRR9655168
+
+
+[Tue Jul 28 12:00:24 2026]
+Job 1: Running MultiQC on the untrimmed fastq files
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8acb487049b87cd3d642feaa26932add
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/5959901fbdf75914ae3da17239b89dd3
+/tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/5959901fbdf75914ae3da17239b89dd3/lib/python3.11/site-packages/multiqc/utils/config.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655171__heterogametic.2.tmp.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655171__heterogametic.1.tmp.fastq.gz.
+[Tue Jul 28 12:00:25 2026]
+Finished job 17.
+14 of 110 steps (13%) done
+Select jobs to execute...
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655170__heterogametic.2.tmp.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655170__heterogametic.1.tmp.fastq.gz.
+[Tue Jul 28 12:00:25 2026]
+Finished job 14.
+15 of 110 steps (14%) done
+
+[Tue Jul 28 12:00:25 2026]
+Job 16: Running FastQC on the trimmed fastq file. Sample: subset_SRR9655171
+
+Select jobs to execute...
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655168__homogametic.2.tmp.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655168__homogametic.1.tmp.fastq.gz.
+[Tue Jul 28 12:00:25 2026]
+Finished job 8.
+16 of 110 steps (15%) done
+
+[Tue Jul 28 12:00:25 2026]
+Job 13: Running FastQC on the trimmed fastq file. Sample: subset_SRR9655170
+
+Select jobs to execute...
+
+[Tue Jul 28 12:00:25 2026]
+Job 7: Running FastQC on the trimmed fastq file. Sample: subset_SRR9655168
+
+
+  /// MultiQC 🔍 | v1.11
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/a012c6467aa64d5b6e7c83163a052548
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/a012c6467aa64d5b6e7c83163a052548
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/a012c6467aa64d5b6e7c83163a052548
+|           multiqc | MultiQC Version v1.35 now available!
+|           multiqc | Search path : /tmp/findzx-literature.ERbd18/findZX/results/howler_monkey_test_dataset/qc/fastqc/subset_SRR9655168__homogametic.untrimmed_fastqc.zip
+|           multiqc | Search path : /tmp/findzx-literature.ERbd18/findZX/results/howler_monkey_test_dataset/qc/fastqc/subset_SRR9655169__homogametic.untrimmed_fastqc.zip
+|           multiqc | Search path : /tmp/findzx-literature.ERbd18/findZX/results/howler_monkey_test_dataset/qc/fastqc/subset_SRR9655170__heterogametic.untrimmed_fastqc.zip
+|           multiqc | Search path : /tmp/findzx-literature.ERbd18/findZX/results/howler_monkey_test_dataset/qc/fastqc/subset_SRR9655171__heterogametic.untrimmed_fastqc.zip
+|         searching | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 4/4  
+|            fastqc | Found 4 reports
+|           multiqc | Compressing plot data
+|           multiqc | Report      : results/howler_monkey_test_dataset/qc/fastqc/multiqc.untrimmed.html
+|           multiqc | Data        : results/howler_monkey_test_dataset/qc/fastqc/multiqc.untrimmed_data
+|           multiqc | MultiQC complete
+[Tue Jul 28 12:00:27 2026]
+Finished job 1.
+17 of 110 steps (15%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:29 2026]
+Finished job 7.
+18 of 110 steps (16%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:29 2026]
+Job 30: Mapping reads to reference genome. Sample: subset_SRR9655171
+
+[Tue Jul 28 12:00:29 2026]
+Finished job 13.
+19 of 110 steps (17%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:29 2026]
+Finished job 16.
+20 of 110 steps (18%) done
+
+[Tue Jul 28 12:00:29 2026]
+Job 34: Mapping reads to reference genome. Sample: subset_SRR9655168
+
+Select jobs to execute...
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ca9d11e19e8a2626ebe4dd4df7edb443
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ca9d11e19e8a2626ebe4dd4df7edb443
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ca9d11e19e8a2626ebe4dd4df7edb443
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ca9d11e19e8a2626ebe4dd4df7edb443
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655168__homogametic.1.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655168__homogametic.2.fastq.gz.
+[Tue Jul 28 12:00:30 2026]
+Finished job 34.
+21 of 110 steps (19%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:30 2026]
+Job 25: Mapping reads to reference genome. Sample: subset_SRR9655170
+
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655171__heterogametic.2.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655171__heterogametic.1.fastq.gz.
+[Tue Jul 28 12:00:31 2026]
+Finished job 30.
+22 of 110 steps (20%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:31 2026]
+Job 29: Filtering mapped reads, only proper pairs and quality score >20. Sample: subset_SRR9655171
+
+[Tue Jul 28 12:00:31 2026]
+Job 33: Filtering mapped reads, only proper pairs and quality score >20. Sample: subset_SRR9655168
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ca9d11e19e8a2626ebe4dd4df7edb443
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ca9d11e19e8a2626ebe4dd4df7edb443
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8500a8104267106c950c55d389ac470f
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8500a8104267106c950c55d389ac470f
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8500a8104267106c950c55d389ac470f
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8500a8104267106c950c55d389ac470f
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655170__heterogametic.2.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655170__heterogametic.1.fastq.gz.
+[Tue Jul 28 12:00:32 2026]
+Finished job 25.
+23 of 110 steps (21%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:32 2026]
+Job 24: Filtering mapped reads, only proper pairs and quality score >20. Sample: subset_SRR9655170
+
+Removing temporary output file results/ref/AloPal_v1_subset/mapped/subset_SRR9655168__homogametic.sorted.tmp.bam.
+[Tue Jul 28 12:00:32 2026]
+Finished job 33.
+24 of 110 steps (22%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:32 2026]
+Job 32: Remove duplicate reads. Sample: subset_SRR9655168
+
+Removing temporary output file results/ref/AloPal_v1_subset/mapped/subset_SRR9655171__heterogametic.sorted.tmp.bam.
+[Tue Jul 28 12:00:32 2026]
+Finished job 29.
+25 of 110 steps (23%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:32 2026]
+Job 28: Remove duplicate reads. Sample: subset_SRR9655171
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8500a8104267106c950c55d389ac470f
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8500a8104267106c950c55d389ac470f
+Removing temporary output file results/ref/AloPal_v1_subset/mapped/subset_SRR9655170__heterogametic.sorted.tmp.bam.
+[Tue Jul 28 12:00:33 2026]
+Finished job 24.
+26 of 110 steps (24%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:33 2026]
+Job 23: Remove duplicate reads. Sample: subset_SRR9655170
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/baafafce61e1ed0268822974c4e7f5bd
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/baafafce61e1ed0268822974c4e7f5bd
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/baafafce61e1ed0268822974c4e7f5bd
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/baafafce61e1ed0268822974c4e7f5bd
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/baafafce61e1ed0268822974c4e7f5bd
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/baafafce61e1ed0268822974c4e7f5bd
+/tmp/findzx-literature.ERbd18/findzx-env/lib/python3.10/site-packages/snakemake/workflow.py:1168: SyntaxWarning: "\d" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\d"? A raw string is also an option.
+  self.global_wildcard_constraints(scatteritem="\d+-of-\d+")
+/tmp/findzx-literature.ERbd18/findzx-env/lib/python3.10/site-packages/snakemake/sourcecache.py:22: SyntaxWarning: "\d" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\d"? A raw string is also an option.
+  "https://raw.githubusercontent.com/snakemake/snakemake-wrappers/\d+\.\d+.\d+"
+/tmp/findzx-literature.ERbd18/findzx-env/lib/python3.10/site-packages/snakemake/sourcecache.py:22: SyntaxWarning: "\d" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\d"? A raw string is also an option.
+  "https://raw.githubusercontent.com/snakemake/snakemake-wrappers/\d+\.\d+.\d+"
+Removing temporary output file results/ref/AloPal_v1_subset/mapped/subset_SRR9655168__homogametic.sorted.bam.
+[Tue Jul 28 12:00:40 2026]
+Finished job 32.
+27 of 110 steps (25%) done
+Select jobs to execute...
+Removing temporary output file results/ref/AloPal_v1_subset/mapped/subset_SRR9655171__heterogametic.sorted.bam.
+[Tue Jul 28 12:00:40 2026]
+Finished job 28.
+28 of 110 steps (25%) done
+
+[Tue Jul 28 12:00:40 2026]
+Job 31: Filter mapped reads for mismatches. Maximum 0 mismatches. Sample: subset_SRR9655168
+
+[Tue Jul 28 12:00:40 2026]
+Job 75: Calculating BAM file statistics: subset_SRR9655168__homogametic.sorted.dedup.mismatch.unfiltered.bam
+
+Select jobs to execute...
+
+[Tue Jul 28 12:00:40 2026]
+Job 51: Index BAM file: subset_SRR9655168__homogametic.sorted.dedup.mismatch.unfiltered.bam
+
+Removing temporary output file results/ref/AloPal_v1_subset/mapped/subset_SRR9655170__heterogametic.sorted.bam.
+[Tue Jul 28 12:00:40 2026]
+Finished job 23.
+29 of 110 steps (26%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:40 2026]
+Job 53: Index BAM file: subset_SRR9655170__heterogametic.sorted.dedup.mismatch.unfiltered.bam
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+[Tue Jul 28 12:00:41 2026]
+Finished job 53.
+30 of 110 steps (27%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:41 2026]
+Finished job 51.
+31 of 110 steps (28%) done
+
+[Tue Jul 28 12:00:41 2026]
+Job 27: Filter mapped reads for mismatches. Maximum 0 mismatches. Sample: subset_SRR9655171
+
+Select jobs to execute...
+
+[Tue Jul 28 12:00:41 2026]
+Job 62: Filter mapped reads for mismatches. Maximum 2 mismatches. Sample: subset_SRR9655171
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/930736cbc02d422d979d0a3715043e99
+[Tue Jul 28 12:00:41 2026]
+Finished job 75.
+32 of 110 steps (29%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:41 2026]
+Job 78: Calculating BAM file statistics: subset_SRR9655171__heterogametic.sorted.dedup.mismatch.unfiltered.bam
+
+[Tue Jul 28 12:00:41 2026]
+Finished job 31.
+33 of 110 steps (30%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:41 2026]
+Job 41: Index BAM file: subset_SRR9655168__homogametic.sorted.dedup.mismatch.0.0.bam
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/930736cbc02d422d979d0a3715043e99
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/930736cbc02d422d979d0a3715043e99
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+[Tue Jul 28 12:00:42 2026]
+Finished job 27.
+34 of 110 steps (31%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:42 2026]
+Job 58: Calculating BAM file statistics: subset_SRR9655171__heterogametic.sorted.dedup.mismatch.0.0.bam
+
+[Tue Jul 28 12:00:42 2026]
+Finished job 78.
+35 of 110 steps (32%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:42 2026]
+Job 40: Index BAM file: subset_SRR9655171__heterogametic.sorted.dedup.mismatch.0.0.bam
+
+[Tue Jul 28 12:00:42 2026]
+Finished job 62.
+36 of 110 steps (33%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:42 2026]
+Finished job 41.
+37 of 110 steps (34%) done
+
+[Tue Jul 28 12:00:42 2026]
+Job 66: Index BAM file: subset_SRR9655171__heterogametic.sorted.dedup.mismatch.0.2.bam
+
+Select jobs to execute...
+
+[Tue Jul 28 12:00:42 2026]
+Job 72: Calculating BAM file statistics: subset_SRR9655171__heterogametic.sorted.dedup.mismatch.0.2.bam
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+[Tue Jul 28 12:00:43 2026]
+Finished job 58.
+38 of 110 steps (35%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:43 2026]
+Job 55: Calculating BAM file statistics: subset_SRR9655168__homogametic.sorted.dedup.mismatch.0.0.bam
+
+[Tue Jul 28 12:00:43 2026]
+Finished job 40.
+39 of 110 steps (35%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:43 2026]
+Job 77: Calculating BAM file statistics: subset_SRR9655170__heterogametic.sorted.dedup.mismatch.unfiltered.bam
+
+[Tue Jul 28 12:00:43 2026]
+Finished job 66.
+40 of 110 steps (36%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:43 2026]
+Job 22: Filter mapped reads for mismatches. Maximum 0 mismatches. Sample: subset_SRR9655170
+
+[Tue Jul 28 12:00:43 2026]
+Finished job 72.
+41 of 110 steps (37%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:43 2026]
+Job 63: Filter mapped reads for mismatches. Maximum 2 mismatches. Sample: subset_SRR9655168
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/930736cbc02d422d979d0a3715043e99
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/930736cbc02d422d979d0a3715043e99
+[Tue Jul 28 12:00:43 2026]
+Finished job 55.
+42 of 110 steps (38%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:43 2026]
+Finished job 77.
+43 of 110 steps (39%) done
+
+[Tue Jul 28 12:00:43 2026]
+Job 54: Index BAM file: subset_SRR9655171__heterogametic.sorted.dedup.mismatch.unfiltered.bam
+
+Select jobs to execute...
+
+[Tue Jul 28 12:00:43 2026]
+Job 61: Filter mapped reads for mismatches. Maximum 2 mismatches. Sample: subset_SRR9655170
+
+[Tue Jul 28 12:00:44 2026]
+Finished job 22.
+44 of 110 steps (40%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:44 2026]
+Job 39: Index BAM file: subset_SRR9655170__heterogametic.sorted.dedup.mismatch.0.0.bam
+
+[Tue Jul 28 12:00:44 2026]
+Finished job 63.
+45 of 110 steps (41%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:44 2026]
+Job 67: Index BAM file: subset_SRR9655168__homogametic.sorted.dedup.mismatch.0.2.bam
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/930736cbc02d422d979d0a3715043e99
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+[Tue Jul 28 12:00:44 2026]
+Finished job 54.
+46 of 110 steps (42%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:44 2026]
+Job 69: Calculating BAM file statistics: subset_SRR9655168__homogametic.sorted.dedup.mismatch.0.2.bam
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+[Tue Jul 28 12:00:44 2026]
+Finished job 39.
+47 of 110 steps (43%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:44 2026]
+Job 57: Calculating BAM file statistics: subset_SRR9655170__heterogametic.sorted.dedup.mismatch.0.0.bam
+
+[Tue Jul 28 12:00:44 2026]
+Finished job 67.
+48 of 110 steps (44%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:44 2026]
+Finished job 61.
+49 of 110 steps (45%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:44 2026]
+Job 71: Calculating BAM file statistics: subset_SRR9655170__heterogametic.sorted.dedup.mismatch.0.2.bam
+
+[Tue Jul 28 12:00:44 2026]
+Job 65: Index BAM file: subset_SRR9655170__heterogametic.sorted.dedup.mismatch.0.2.bam
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+[Tue Jul 28 12:00:45 2026]
+Finished job 69.
+50 of 110 steps (45%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:45 2026]
+Finished job 57.
+51 of 110 steps (46%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:45 2026]
+Finished job 71.
+52 of 110 steps (47%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:45 2026]
+Finished job 65.
+53 of 110 steps (48%) done
+
+[Tue Jul 28 12:00:45 2026]
+Job 12: Trimming fastq reads with Trimmomatic. Sample: subset_SRR9655169
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/33860b8b6843407593f41c95c848d78e
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/33860b8b6843407593f41c95c848d78e
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655169__homogametic.1.unpaired.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655169__homogametic.2.unpaired.fastq.gz.
+[Tue Jul 28 12:00:47 2026]
+Finished job 12.
+54 of 110 steps (49%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:47 2026]
+Job 11: Subsample reads to 1888226 bp. Sample: subset_SRR9655169
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8acb487049b87cd3d642feaa26932add
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655169__homogametic.1.tmp.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655169__homogametic.2.tmp.fastq.gz.
+[Tue Jul 28 12:00:48 2026]
+Finished job 11.
+55 of 110 steps (50%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:48 2026]
+Job 10: Running FastQC on the trimmed fastq file. Sample: subset_SRR9655169
+
+[Tue Jul 28 12:00:48 2026]
+Job 38: Mapping reads to reference genome. Sample: subset_SRR9655169
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/a012c6467aa64d5b6e7c83163a052548
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ca9d11e19e8a2626ebe4dd4df7edb443
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ca9d11e19e8a2626ebe4dd4df7edb443
+[Tue Jul 28 12:00:49 2026]
+Finished job 38.
+56 of 110 steps (51%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:49 2026]
+Job 37: Filtering mapped reads, only proper pairs and quality score >20. Sample: subset_SRR9655169
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8500a8104267106c950c55d389ac470f
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/8500a8104267106c950c55d389ac470f
+Removing temporary output file results/ref/AloPal_v1_subset/mapped/subset_SRR9655169__homogametic.sorted.tmp.bam.
+[Tue Jul 28 12:00:50 2026]
+Finished job 37.
+57 of 110 steps (52%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:50 2026]
+Job 36: Remove duplicate reads. Sample: subset_SRR9655169
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/baafafce61e1ed0268822974c4e7f5bd
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655169__homogametic.1.fastq.gz.
+Removing temporary output file results/howler_monkey_test_dataset/trimmed/subset_SRR9655169__homogametic.2.fastq.gz.
+[Tue Jul 28 12:00:51 2026]
+Finished job 10.
+58 of 110 steps (53%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:51 2026]
+Job 6: Running MultiQC on the trimmed fastq files
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/5959901fbdf75914ae3da17239b89dd3
+/tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/5959901fbdf75914ae3da17239b89dd3/lib/python3.11/site-packages/multiqc/utils/config.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+
+  /// MultiQC 🔍 | v1.11
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/baafafce61e1ed0268822974c4e7f5bd
+|           multiqc | MultiQC Version v1.35 now available!
+|           multiqc | Search path : /tmp/findzx-literature.ERbd18/findZX/results/howler_monkey_test_dataset/qc/fastqc/subset_SRR9655168__homogametic.trimmed_fastqc.zip
+|           multiqc | Search path : /tmp/findzx-literature.ERbd18/findZX/results/howler_monkey_test_dataset/qc/fastqc/subset_SRR9655169__homogametic.trimmed_fastqc.zip
+|           multiqc | Search path : /tmp/findzx-literature.ERbd18/findZX/results/howler_monkey_test_dataset/qc/fastqc/subset_SRR9655170__heterogametic.trimmed_fastqc.zip
+|           multiqc | Search path : /tmp/findzx-literature.ERbd18/findZX/results/howler_monkey_test_dataset/qc/fastqc/subset_SRR9655171__heterogametic.trimmed_fastqc.zip
+|         searching | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 4/4  
+|            fastqc | Found 4 reports
+|           multiqc | Compressing plot data
+|           multiqc | Report      : results/howler_monkey_test_dataset/qc/fastqc/multiqc.trimmed.html
+|           multiqc | Data        : results/howler_monkey_test_dataset/qc/fastqc/multiqc.trimmed_data
+|           multiqc | MultiQC complete
+[Tue Jul 28 12:00:53 2026]
+Finished job 6.
+59 of 110 steps (54%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:53 2026]
+localrule multiqc_stop:
+    input: results/howler_monkey_test_dataset/qc/fastqc/multiqc.untrimmed.html, results/howler_monkey_test_dataset/qc/fastqc/multiqc.trimmed.html
+    jobid: 0
+
+[Tue Jul 28 12:00:53 2026]
+Finished job 0.
+60 of 110 steps (55%) done
+Removing temporary output file results/ref/AloPal_v1_subset/mapped/subset_SRR9655169__homogametic.sorted.bam.
+[Tue Jul 28 12:00:55 2026]
+Finished job 36.
+61 of 110 steps (55%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:55 2026]
+Job 52: Index BAM file: subset_SRR9655169__homogametic.sorted.dedup.mismatch.unfiltered.bam
+
+[Tue Jul 28 12:00:55 2026]
+Job 76: Calculating BAM file statistics: subset_SRR9655169__homogametic.sorted.dedup.mismatch.unfiltered.bam
+
+[Tue Jul 28 12:00:55 2026]
+Job 35: Filter mapped reads for mismatches. Maximum 0 mismatches. Sample: subset_SRR9655169
+
+[Tue Jul 28 12:00:55 2026]
+Job 64: Filter mapped reads for mismatches. Maximum 2 mismatches. Sample: subset_SRR9655169
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/930736cbc02d422d979d0a3715043e99
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/930736cbc02d422d979d0a3715043e99
+[Tue Jul 28 12:00:55 2026]
+Finished job 52.
+62 of 110 steps (56%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:55 2026]
+Job 74: Calculate genome coverage with BEDtools
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ba35db0c07e607e92df5bfaae3fbb10f
+[Tue Jul 28 12:00:55 2026]
+Finished job 76.
+63 of 110 steps (57%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:56 2026]
+Finished job 64.
+64 of 110 steps (58%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:56 2026]
+Job 68: Index BAM file: subset_SRR9655169__homogametic.sorted.dedup.mismatch.0.2.bam
+
+[Tue Jul 28 12:00:56 2026]
+Job 70: Calculating BAM file statistics: subset_SRR9655169__homogametic.sorted.dedup.mismatch.0.2.bam
+
+[Tue Jul 28 12:00:56 2026]
+Finished job 35.
+65 of 110 steps (59%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:56 2026]
+Job 42: Index BAM file: subset_SRR9655169__homogametic.sorted.dedup.mismatch.0.0.bam
+
+[Tue Jul 28 12:00:56 2026]
+Finished job 74.
+66 of 110 steps (60%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:56 2026]
+Job 85: Normalize genome coverage values between samples, and calculate mean value per sex for each 5 kb window
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/330496ea597b45b7222cdf416c70f88a
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+[Tue Jul 28 12:00:57 2026]
+Finished job 42.
+67 of 110 steps (61%) done
+Select jobs to execute...
+[Tue Jul 28 12:00:57 2026]
+Finished job 68.
+68 of 110 steps (62%) done
+
+[Tue Jul 28 12:00:57 2026]
+Job 21: Calculate genome coverage with BEDtools
+
+Select jobs to execute...
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ba35db0c07e607e92df5bfaae3fbb10f
+
+[Tue Jul 28 12:00:57 2026]
+Job 60: Calculate genome coverage with BEDtools
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ba35db0c07e607e92df5bfaae3fbb10f
+[Tue Jul 28 12:00:57 2026]
+Finished job 85.
+69 of 110 steps (63%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:57 2026]
+Job 100: Calculating genome coverage sex differences. Mismatch setting: unfiltered. Window size: 100000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:00:57 2026]
+Finished job 70.
+70 of 110 steps (64%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:57 2026]
+Job 95: Calculating genome coverage sex differences. Mismatch setting: unfiltered. Window size: 50000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:00:58 2026]
+Finished job 21.
+71 of 110 steps (65%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:58 2026]
+Job 81: Normalize genome coverage values between samples, and calculate mean value per sex for each 5 kb window
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/330496ea597b45b7222cdf416c70f88a
+[Tue Jul 28 12:00:58 2026]
+Finished job 60.
+72 of 110 steps (65%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:58 2026]
+Job 83: Normalize genome coverage values between samples, and calculate mean value per sex for each 5 kb window
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/330496ea597b45b7222cdf416c70f88a
+[Tue Jul 28 12:00:58 2026]
+Finished job 81.
+73 of 110 steps (66%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:58 2026]
+Job 98: Calculating genome coverage sex differences. Mismatch setting: 0.0. Window size: 100000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:00:58 2026]
+Finished job 83.
+74 of 110 steps (67%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:58 2026]
+Job 80: Calculating genome coverage sex differences. Mismatch setting: 0.0. Per chromosome.
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:00:59 2026]
+Finished job 100.
+75 of 110 steps (68%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:59 2026]
+Job 82: Calculating genome coverage sex differences. Mismatch setting: 0.2. Per chromosome.
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:00:59 2026]
+Finished job 95.
+76 of 110 steps (69%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:00:59 2026]
+Job 88: Calculating genome coverage sex differences. Mismatch setting: 0.0. Window size: 25000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:01:00 2026]
+Finished job 98.
+77 of 110 steps (70%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:00 2026]
+Job 84: Calculating genome coverage sex differences. Mismatch setting: unfiltered. Per chromosome.
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:01:00 2026]
+Finished job 80.
+78 of 110 steps (71%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:00 2026]
+Job 90: Calculating genome coverage sex differences. Mismatch setting: unfiltered. Window size: 25000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:01:01 2026]
+Finished job 82.
+79 of 110 steps (72%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:01 2026]
+Job 56: Calculating BAM file statistics: subset_SRR9655169__homogametic.sorted.dedup.mismatch.0.0.bam
+
+[Tue Jul 28 12:01:01 2026]
+Finished job 88.
+80 of 110 steps (73%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:01 2026]
+Job 93: Calculating genome coverage sex differences. Mismatch setting: 0.0. Window size: 50000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ada191f8119f5a7c4be17df515979583
+[Tue Jul 28 12:01:02 2026]
+Finished job 56.
+81 of 110 steps (74%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:02 2026]
+Job 94: Calculating genome coverage sex differences. Mismatch setting: 0.2. Window size: 50000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:01:03 2026]
+Finished job 84.
+82 of 110 steps (75%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:03 2026]
+Job 99: Calculating genome coverage sex differences. Mismatch setting: 0.2. Window size: 100000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:01:03 2026]
+Finished job 90.
+83 of 110 steps (75%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:03 2026]
+Job 89: Calculating genome coverage sex differences. Mismatch setting: 0.2. Window size: 25000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:01:03 2026]
+Finished job 93.
+84 of 110 steps (76%) done
+Select jobs to execute...
+[Tue Jul 28 12:01:04 2026]
+Finished job 89.
+85 of 110 steps (77%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:04 2026]
+Job 50: Variant calling (platypus-variant)
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/4442d258b0c25ee6d33b56d08fc79604
+2026-07-28 12:01:04,737 - INFO - Beginning variant calling
+2026-07-28 12:01:04,738 - INFO - Output will go to results/howler_monkey_test_dataset/variant_calling/AloPal_v1_subset.vcf
+2026-07-28 12:01:04,743 - INFO - Processing region PVKV010001533.1:0-100000. (Only printing this message every 10 regions of size 100000)
+2026-07-28 12:01:04,743 - INFO - Processing region PVKV010001533.1:100000-200000. (Only printing this message every 10 regions of size 100000)
+[Tue Jul 28 12:01:04 2026]
+Finished job 94.
+86 of 110 steps (78%) done
+[Tue Jul 28 12:01:05 2026]
+Finished job 99.
+87 of 110 steps (79%) done
+2026-07-28 12:01:05,743 - INFO - Merging output VCF file(s) into final file results/howler_monkey_test_dataset/variant_calling/AloPal_v1_subset.vcf
+2026-07-28 12:01:05,768 - INFO - Finished merging VCF file(s)
+2026-07-28 12:01:05,768 - INFO - Finished variant calling
+[Tue Jul 28 12:01:05 2026]
+Finished job 50.
+88 of 110 steps (80%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:05 2026]
+Job 49: Compress VCF file
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/abaef98f185cdcbd531e4abd66f97042
+Removing temporary output file results/howler_monkey_test_dataset/variant_calling/AloPal_v1_subset.vcf.
+[Tue Jul 28 12:01:05 2026]
+Finished job 49.
+89 of 110 steps (81%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:05 2026]
+Job 48: Filter VCF file
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/abaef98f185cdcbd531e4abd66f97042
+
+VCFtools - 0.1.16
+(C) Adam Auton and Anthony Marcketta 2009
+
+Parameters as interpreted:
+	--gzvcf results/howler_monkey_test_dataset/variant_calling/AloPal_v1_subset.vcf.gz
+	--max-alleles 2
+	--min-alleles 2
+	--minDP 3
+	--minQ 20
+	--recode
+	--remove-filtered-geno-all
+	--stdout
+
+Using zlib version: 1.2.13
+Warning: Expected at least 2 parts in INFO entry: ID=Source,Number=.,Type=String,Description="Was this variant suggested by Playtypus, Assembler, or from a VCF?">
+Warning: Expected at least 2 parts in INFO entry: ID=Source,Number=.,Type=String,Description="Was this variant suggested by Playtypus, Assembler, or from a VCF?">
+Warning: Expected at least 2 parts in FORMAT entry: ID=badReads,Description="Variant supported only by reads with low quality bases close to variant position, and not present on both strands.">
+Warning: Expected at least 2 parts in FORMAT entry: ID=GL,Number=.,Type=Float,Description="Genotype log10-likelihoods for AA,AB and BB genotypes, where A = ref and B = variant. Only applicable for bi-allelic sites">
+After filtering, kept 4 out of 4 Individuals
+Outputting VCF file...
+After filtering, kept 2707 out of a possible 2843 Sites
+Run Time = 0.00 seconds
+Removing temporary output file results/howler_monkey_test_dataset/variant_calling/AloPal_v1_subset.biallelic.minQ20.minDP3.vcf.
+[Tue Jul 28 12:01:05 2026]
+Finished job 48.
+90 of 110 steps (82%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:05 2026]
+Job 47: Scores individuals as heterozygotes or homozygotes for all sites in the VCF file
+
+
+[Tue Jul 28 12:01:05 2026]
+Job 108: Filter VCF file
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/abaef98f185cdcbd531e4abd66f97042
+
+VCFtools - 0.1.16
+(C) Adam Auton and Anthony Marcketta 2009
+
+Parameters as interpreted:
+	--gzvcf results/howler_monkey_test_dataset/variant_calling/AloPal_v1_subset.biallelic.minQ20.minDP3.vcf.gz
+	--het
+	--stdout
+
+Using zlib version: 1.2.13
+Warning: Expected at least 2 parts in INFO entry: ID=Source,Number=.,Type=String,Description="Was this variant suggested by Playtypus, Assembler, or from a VCF?">
+Warning: Expected at least 2 parts in INFO entry: ID=Source,Number=.,Type=String,Description="Was this variant suggested by Playtypus, Assembler, or from a VCF?">
+Warning: Expected at least 2 parts in FORMAT entry: ID=badReads,Description="Variant supported only by reads with low quality bases close to variant position, and not present on both strands.">
+Warning: Expected at least 2 parts in FORMAT entry: ID=GL,Number=.,Type=Float,Description="Genotype log10-likelihoods for AA,AB and BB genotypes, where A = ref and B = variant. Only applicable for bi-allelic sites">
+After filtering, kept 4 out of 4 Individuals
+Outputting Individual Heterozygosity
+After filtering, kept 2707 out of a possible 2707 Sites
+Run Time = 0.00 seconds
+[Tue Jul 28 12:01:05 2026]
+Finished job 108.
+91 of 110 steps (83%) done
+Select jobs to execute...
+[Tue Jul 28 12:01:05 2026]
+Finished job 47.
+92 of 110 steps (84%) done
+
+[Tue Jul 28 12:01:05 2026]
+Job 109: Calculate heterozygosity
+
+Select jobs to execute...
+[Tue Jul 28 12:01:05 2026]
+Finished job 109.
+93 of 110 steps (85%) done
+
+[Tue Jul 28 12:01:05 2026]
+Job 46: Calculates number of heterozygous sites per individual and 5kb window
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/ba35db0c07e607e92df5bfaae3fbb10f
+Removing temporary output file results/howler_monkey_test_dataset/variant_calling/AloPal_v1_subset.heterozygosity.bed.
+Removing temporary output file results/howler_monkey_test_dataset/variant_calling/genome_5kb_windows.out.
+Removing temporary output file results/howler_monkey_test_dataset/variant_calling/AloPal_v1_subset.heterozygosity.5kb.windows.tmp.
+[Tue Jul 28 12:01:06 2026]
+Finished job 46.
+94 of 110 steps (85%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:06 2026]
+Job 45: Calculates mean heterozygosity per sex and 5kb window
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/330496ea597b45b7222cdf416c70f88a
+Removing temporary output file results/howler_monkey_test_dataset/variant_calling/AloPal_v1_subset.heterozygosity.5kb.windows.bed.
+[Tue Jul 28 12:01:06 2026]
+Finished job 45.
+95 of 110 steps (86%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:06 2026]
+Job 73: Plotting results 6_confirmSexing
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+
+[Tue Jul 28 12:01:06 2026]
+Job 59: Plotting results 6_confirmSexing
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+
+[Tue Jul 28 12:01:06 2026]
+Job 20: Plotting results 6_confirmSexing
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+
+[Tue Jul 28 12:01:06 2026]
+Job 91: Calculating heterozygosity sex differences. Window size: 25000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:01:08 2026]
+Finished job 91.
+96 of 110 steps (87%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:08 2026]
+Job 102: Plotting results 4_sexDifferences
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:plyr’:
+
+    arrange, count, desc, failwith, id, mutate, rename, summarise,
+    summarize
+
+The following objects are masked from ‘package:data.table’:
+
+    between, first, last
+
+The following object is masked from ‘package:doBy’:
+
+    order_by
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+
+Attaching package: ‘ggpubr’
+
+The following object is masked from ‘package:plyr’:
+
+    mutate
+
+The following object is masked from ‘package:cowplot’:
+
+    get_legend
+
+Touching output file results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.25000bp.done.
+[Tue Jul 28 12:01:17 2026]
+Finished job 102.
+97 of 110 steps (88%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:17 2026]
+Job 96: Calculating heterozygosity sex differences. Window size: 50000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:01:19 2026]
+Finished job 96.
+98 of 110 steps (89%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:19 2026]
+Job 86: Calculating heterozygosity sex differences per chromosome.
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+pdf 
+  2 
+[Tue Jul 28 12:01:19 2026]
+Finished job 59.
+99 of 110 steps (90%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:19 2026]
+Job 104: Plotting results 4_sexDifferences
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+pdf 
+  2 
+[Tue Jul 28 12:01:20 2026]
+Finished job 73.
+100 of 110 steps (91%) done
+Select jobs to execute...
+pdf 
+  2 
+
+[Tue Jul 28 12:01:20 2026]
+Job 101: Calculating heterozygosity sex differences. Window size: 100000
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:01:20 2026]
+Finished job 20.
+101 of 110 steps (92%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:20 2026]
+Job 92: Plotting results 1_sexDifferences
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+[Tue Jul 28 12:01:21 2026]
+Finished job 86.
+102 of 110 steps (93%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:21 2026]
+Job 87: Plotting results 1_sexDifferences
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:plyr’:
+
+    arrange, count, desc, failwith, id, mutate, rename, summarise,
+    summarize
+
+The following objects are masked from ‘package:data.table’:
+
+    between, first, last
+
+The following object is masked from ‘package:doBy’:
+
+    order_by
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+[Tue Jul 28 12:01:22 2026]
+Finished job 101.
+103 of 110 steps (94%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:22 2026]
+Job 79: Plotting results 3_sexDifferences
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+
+Attaching package: ‘ggpubr’
+
+The following object is masked from ‘package:plyr’:
+
+    mutate
+
+The following object is masked from ‘package:cowplot’:
+
+    get_legend
+
+pdf 
+  2 
+pdf 
+  2 
+pdf 
+  2 
+pdf 
+  2 
+Touching output file results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting_chr.done.
+[Tue Jul 28 12:01:27 2026]
+Finished job 79.
+104 of 110 steps (95%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:27 2026]
+Job 97: Plotting results 1_sexDifferences
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+pdf 
+  2 
+pdf 
+  2 
+Touching output file results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.50000bp.done.
+[Tue Jul 28 12:01:28 2026]
+Finished job 104.
+105 of 110 steps (95%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:28 2026]
+Job 105: Plotting results 4_sexDifferences
+
+Activating conda environment: /tmp/findzx-literature.ERbd18/findZX/.snakemake/conda/e481ace9fb1c106690ca2197a491cef4
+pdf 
+  2 
+Touching output file results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.linear.50000bp.done.
+[Tue Jul 28 12:01:29 2026]
+Finished job 92.
+106 of 110 steps (96%) done
+pdf 
+  2 
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:plyr’:
+
+    arrange, count, desc, failwith, id, mutate, rename, summarise,
+    summarize
+
+The following objects are masked from ‘package:data.table’:
+
+    between, first, last
+
+The following object is masked from ‘package:doBy’:
+
+    order_by
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+
+Attaching package: ‘ggpubr’
+
+The following object is masked from ‘package:plyr’:
+
+    mutate
+
+The following object is masked from ‘package:cowplot’:
+
+    get_legend
+
+pdf 
+  2 
+Touching output file results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.linear.25000bp.done.
+[Tue Jul 28 12:01:31 2026]
+Finished job 87.
+107 of 110 steps (97%) done
+pdf 
+  2 
+pdf 
+  2 
+pdf 
+  2 
+Touching output file results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.100000bp.done.
+[Tue Jul 28 12:01:33 2026]
+Finished job 105.
+108 of 110 steps (98%) done
+pdf 
+  2 
+Touching output file results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.linear.100000bp.done.
+[Tue Jul 28 12:01:34 2026]
+Finished job 97.
+109 of 110 steps (99%) done
+Select jobs to execute...
+
+[Tue Jul 28 12:01:34 2026]
+localrule all:
+    input: results/howler_monkey_test_dataset/qc/fastqc/multiqc.untrimmed.html, results/howler_monkey_test_dataset/qc/fastqc/multiqc.trimmed.html, results/howler_monkey_test_dataset/output/no_synteny/plots/5_confirmSexing.samplesSeparately.mismatch.0.0.pdf, results/howler_monkey_test_dataset/output/no_synteny/plots/5_confirmSexing.samplesSeparately.mismatch.0.2.pdf, results/howler_monkey_test_dataset/output/no_synteny/plots/5_confirmSexing.samplesSeparately.mismatch.unfiltered.pdf, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting_chr.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.linear.25000bp.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.linear.50000bp.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.linear.100000bp.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.25000bp.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.50000bp.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.100000bp.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting_chr.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.25000bp.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.50000bp.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.100000bp.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.25000bp.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.50000bp.done, results/howler_monkey_test_dataset/output/no_synteny/plots/.misc/plotting.100000bp.done, results/howler_monkey_test_dataset/output/no_synteny/tables/output_table_README.md, results/howler_monkey_test_dataset/qc/assembly_stats/AloPal_v1_subset_stats.txt, results/howler_monkey_test_dataset/variant_calling/AloPal_v1_subset.biallelic.minQ20.minDP3.het, results/howler_monkey_test_dataset/variant_calling/AloPal_v1_subset.heterozygosity.perc.csv
+    jobid: 19
+
+[Tue Jul 28 12:01:34 2026]
+Finished job 19.
+110 of 110 steps (100%) done
+Complete log: /tmp/findzx-literature.ERbd18/findZX/.snakemake/log/2026-07-28T115715.913221.snakemake.log
+	Command being timed: "snakemake -s workflow/findZX --configfile .test/config.yml --cores 4 -R all --use-conda"
+	User time (seconds): 424.01
+	System time (seconds): 43.00
+	Percent of CPU this job got: 180%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:18.91
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2570776
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 12358910
+	Voluntary context switches: 186869
+	Involuntary context switches: 85525
+	Swaps: 0
+	File system inputs: 392
+	File system outputs: 2696
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+no_synteny/highlight_file.list	5
+no_synteny/plots/.misc/plotting.100000bp.done	0
+no_synteny/plots/.misc/plotting.25000bp.done	0
+no_synteny/plots/.misc/plotting.50000bp.done	0
+no_synteny/plots/.misc/plotting.linear.100000bp.done	0
+no_synteny/plots/.misc/plotting.linear.25000bp.done	0
+no_synteny/plots/.misc/plotting.linear.50000bp.done	0
+no_synteny/plots/.misc/plotting_chr.done	0
+no_synteny/plots/.misc/read_length.sorted.nodup.mismatch.0.0.csv	144
+no_synteny/plots/.misc/read_length.sorted.nodup.mismatch.0.2.csv	144
+no_synteny/plots/.misc/read_length.sorted.nodup.mismatch.unfiltered.csv	144
+no_synteny/plots/1_sexDifferences.genomeWide.100000bp.window.pdf	14439
+no_synteny/plots/1_sexDifferences.genomeWide.100000bp.window.verticalXaxis.pdf	15068
+no_synteny/plots/1_sexDifferences.genomeWide.25000bp.window.pdf	19475
+no_synteny/plots/1_sexDifferences.genomeWide.25000bp.window.verticalXaxis.pdf	20122
+no_synteny/plots/1_sexDifferences.genomeWide.50000bp.window.pdf	16878
+no_synteny/plots/1_sexDifferences.genomeWide.50000bp.window.verticalXaxis.pdf	17484
+no_synteny/plots/2_sexesSeparate.genomeWide.100000bp.window.pdf	10505
+no_synteny/plots/2_sexesSeparate.genomeWide.100000bp.window.verticalXaxis.pdf	10536
+no_synteny/plots/2_sexesSeparate.genomeWide.25000bp.window.pdf	18060
+no_synteny/plots/2_sexesSeparate.genomeWide.25000bp.window.verticalXaxis.pdf	18173
+no_synteny/plots/2_sexesSeparate.genomeWide.50000bp.window.pdf	14060
+no_synteny/plots/2_sexesSeparate.genomeWide.50000bp.window.verticalXaxis.pdf	14107
+no_synteny/plots/3_sexDifferences.chromosome.pdf	12074
+no_synteny/plots/4_sexDifferences.100000bp.window.highlight.pdf	10121
+no_synteny/plots/4_sexDifferences.100000bp.window.pdf	10024
+no_synteny/plots/4_sexDifferences.25000bp.window.highlight.pdf	10809
+no_synteny/plots/4_sexDifferences.25000bp.window.pdf	10784
+no_synteny/plots/4_sexDifferences.50000bp.window.highlight.pdf	10628
+no_synteny/plots/4_sexDifferences.50000bp.window.pdf	10594
+no_synteny/plots/5_confirmSexing.samplesSeparately.mismatch.0.0.pdf	71454
+no_synteny/plots/5_confirmSexing.samplesSeparately.mismatch.0.2.pdf	72111
+no_synteny/plots/5_confirmSexing.samplesSeparately.mismatch.unfiltered.pdf	69895
+no_synteny/tables/diffGenomeCoverage.mismatch.0.0.100000bp.out	1427
+no_synteny/tables/diffGenomeCoverage.mismatch.0.0.100000bp.outlier.out	114
+no_synteny/tables/diffGenomeCoverage.mismatch.0.0.25000bp.out	5501
+no_synteny/tables/diffGenomeCoverage.mismatch.0.0.25000bp.outlier.out	114
+no_synteny/tables/diffGenomeCoverage.mismatch.0.0.50000bp.out	2780
+no_synteny/tables/diffGenomeCoverage.mismatch.0.0.50000bp.outlier.out	114
+no_synteny/tables/diffGenomeCoverage.mismatch.0.0.chr.out	713
+no_synteny/tables/diffGenomeCoverage.mismatch.0.2.100000bp.out	1430
+no_synteny/tables/diffGenomeCoverage.mismatch.0.2.100000bp.outlier.out	114
+no_synteny/tables/diffGenomeCoverage.mismatch.0.2.25000bp.out	5512
+no_synteny/tables/diffGenomeCoverage.mismatch.0.2.25000bp.outlier.out	288
+no_synteny/tables/diffGenomeCoverage.mismatch.0.2.50000bp.out	2790
+no_synteny/tables/diffGenomeCoverage.mismatch.0.2.50000bp.outlier.out	114
+no_synteny/tables/diffGenomeCoverage.mismatch.0.2.chr.out	716
+no_synteny/tables/diffGenomeCoverage.mismatch.unfiltered.100000bp.out	1430
+no_synteny/tables/diffGenomeCoverage.mismatch.unfiltered.100000bp.outlier.out	114
+no_synteny/tables/diffGenomeCoverage.mismatch.unfiltered.25000bp.out	5535
+no_synteny/tables/diffGenomeCoverage.mismatch.unfiltered.25000bp.outlier.out	114
+no_synteny/tables/diffGenomeCoverage.mismatch.unfiltered.50000bp.out	2794
+no_synteny/tables/diffGenomeCoverage.mismatch.unfiltered.50000bp.outlier.out	114
+no_synteny/tables/diffGenomeCoverage.mismatch.unfiltered.chr.out	719
+no_synteny/tables/diffHeterozygosity.100000bp.out	668
+no_synteny/tables/diffHeterozygosity.100000bp.outlier.out	114
+no_synteny/tables/diffHeterozygosity.25000bp.out	1719
+no_synteny/tables/diffHeterozygosity.25000bp.outlier.out	472
+no_synteny/tables/diffHeterozygosity.50000bp.out	1249
+no_synteny/tables/diffHeterozygosity.50000bp.outlier.out	397
+no_synteny/tables/diffHeterozygosity.chr.out	416
+no_synteny/tables/output_table_README.md	2254
+no_synteny/tables/sexDifferences_mean_SD.100000bp.window.tsv	975
+no_synteny/tables/sexDifferences_mean_SD.25000bp.window.tsv	1118
+no_synteny/tables/sexDifferences_mean_SD.50000bp.window.tsv	1138
+29b4ebf9d3a0d64b92e5eab3c5f32748b2be5cef9340ba20fa3d84dc3bf5d2b3  /users/home/rog32/rsx-resubmission-bin/findzx-1753455-results.tar.gz
+2026-07-28T12:01:34+00:00
