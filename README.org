@@ -26,6 +26,12 @@ This package follows the exact shape of other MCA/Zenodo repro entries in this c
 - CUDA crossover benchmarks on an NVIDIA A100 and RTX 5070, including raw
   repeated timings, transfer volumes, numerical error, and CPU/CUDA output
   identity on the amphibian panel under =artifacts/cuda/=.
+- Fixed and Beta-integrated posterior-family sensitivity on all four literature
+  panels. The complete runtime profiles, marker counts, and figure series are
+  under =config/posterior_family_profiles.toml= and =results/posterior/=.
+- Strict Pydantic v2 profile validation, checked JSON Schema parity, hydrated
+  TOML output, and pre-execution software reproducibility archives from the
+  Python/Rust interface tests at the pinned source revision.
 - Method-native operability runs for SEX-DETector++ on its supplied /Silene
   latifolia/ cross and findZX on its supplied mantled-howler-monkey WGS example
   under =artifacts/alternate-software/=.
@@ -49,7 +55,7 @@ pixi run frog-validation
 The package is self-contained: all build and run logic lives in =pixi.toml= tasks
 (there are no helper shell scripts). Run as dependencies of =smoke=/=bench=:
 - =build-rsx= clones =rsx-rs= at pinned commit
-  =e65a0b83e0241f51e439c7691c5f27590276e20d= into =rsx-rs/=, verifies the
+  =d605b84d7d00c1b8776e19e453a13f7356fc0b95= into =rsx-rs/=, verifies the
   checkout, and builds the =rsx= binary;
 - =build-radsex= clones and builds the C++ RADSex v1.2.0 reference into
   =tools/radsex=, so no system =radsex= install is needed;
@@ -104,6 +110,6 @@ Primary paper: rsx BMC Bioinformatics (in prep/submission). Cite the rsx-rs repo
 
 * Relation to rsx-rs
 The workflow drives the analysis and plotting scripts in =rsx-rs/benchmarks/= from a
-pinned clone (=e65a0b83e0241f51e439c7691c5f27590276e20d=), so the repro and the upstream source never drift. =build-rsx=
+pinned clone (=d605b84d7d00c1b8776e19e453a13f7356fc0b95=), so the repro and the upstream source never drift. =build-rsx=
 performs the clone and =cargo build --release -p rsx-cli=; the exact commit and binary
 version are recorded in MANIFEST.txt after a run.
