@@ -39,6 +39,24 @@ class UpgradePayloadTests(unittest.TestCase):
         self.assertGreater(float(rows[-1]["total_speedup"]), 10.0)
         self.assertGreater(float(rows[-1]["kernel_speedup"]), 10.0)
 
+    def test_final_binding_and_arrow_verification_logs_are_archived(self):
+        root = ROOT / "artifacts/software-verification/elja/final-20260729"
+        readme = root / "README.org"
+        stdout = root / "full-final-1756165.out"
+        stderr = root / "full-final-1756165.err"
+        for path in (readme, stdout, stderr):
+            with self.subTest(path=path.name):
+                self.assertTrue(path.is_file())
+                self.assertGreater(path.stat().st_size, 0)
+
+        stdout_text = stdout.read_text()
+        stderr_text = stderr.read_text()
+        self.assertIn(f"source_commit={RSX_REVISION}", stdout_text)
+        self.assertIn("45 passed", stdout_text)
+        self.assertIn("PASS 25", stdout_text)
+        self.assertIn("143 tests run: 143 passed, 0 skipped", stderr_text)
+        self.assertIn("speedup≈11.48x", stderr_text)
+
 
 if __name__ == "__main__":
     unittest.main()
