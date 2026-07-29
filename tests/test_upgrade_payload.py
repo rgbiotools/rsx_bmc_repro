@@ -1,0 +1,44 @@
+import csv
+import unittest
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+RSX_REVISION = "d605b84d7d00c1b8776e19e453a13f7356fc0b95"
+
+
+class UpgradePayloadTests(unittest.TestCase):
+    def test_workflow_pins_verified_rsx_revision(self):
+        for relative_path in ("README.org", "pixi.toml", "MANIFEST.txt"):
+            with self.subTest(path=relative_path):
+                self.assertIn(RSX_REVISION, (ROOT / relative_path).read_text())
+
+    def test_cuda_and_posterior_artifacts_are_archived(self):
+        expected = (
+            "config/posterior_family_profiles.toml",
+            "results/cuda/cuda_benchmark_elja_a100_raw.csv",
+            "results/cuda/cuda_benchmark_elja_a100_summary.csv",
+            "results/posterior/literature_posterior_family_sensitivity.csv",
+            "results/figures/cuda_speedup.svg",
+            "results/figures/cuda_timing.svg",
+            "results/figures/literature_posterior_family_sensitivity.svg",
+            "artifacts/cuda/elja/a100-20260729/slurm-1756063.out",
+            "artifacts/cuda/elja/a100-20260729/slurm-1756063.err",
+        )
+        for relative_path in expected:
+            with self.subTest(path=relative_path):
+                path = ROOT / relative_path
+                self.assertTrue(path.is_file())
+                self.assertGreater(path.stat().st_size, 0)
+
+    def test_a100_summary_records_total_and_kernel_speedups(self):
+        path = ROOT / "results/cuda/cuda_benchmark_elja_a100_summary.csv"
+        with path.open(newline="") as handle:
+            rows = list(csv.DictReader(handle))
+        self.assertEqual({row["markers"] for row in rows}, {"100000", "1000000", "10000000", "50000000"})
+        self.assertGreater(float(rows[-1]["total_speedup"]), 10.0)
+        self.assertGreater(float(rows[-1]["kernel_speedup"]), 10.0)
+
+
+if __name__ == "__main__":
+    unittest.main()
