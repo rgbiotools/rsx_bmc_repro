@@ -1,0 +1,770 @@
+   Compiling libc v0.2.184
+   Compiling libm v0.2.16
+   Compiling autocfg v1.5.0
+   Compiling proc-macro2 v1.0.106
+   Compiling cfg-if v1.0.4
+   Compiling unicode-ident v1.0.24
+   Compiling quote v1.0.45
+   Compiling find-msvc-tools v0.1.9
+   Compiling shlex v2.0.1
+   Compiling pkg-config v0.3.33
+   Compiling version_check v0.9.5
+   Compiling zerocopy v0.8.48
+   Compiling memchr v2.8.0
+   Compiling num-traits v0.2.19
+   Compiling once_cell v1.21.4
+   Compiling getrandom v0.3.4
+   Compiling ahash v0.8.12
+   Compiling bytes v1.11.1
+   Compiling serde_core v1.0.228
+   Compiling arrow-schema v55.2.0
+   Compiling iana-time-zone v0.1.65
+   Compiling hashbrown v0.15.5
+   Compiling lexical-util v1.0.7
+   Compiling syn v2.0.117
+   Compiling aho-corasick v1.1.4
+   Compiling jobserver v0.1.34
+   Compiling cc v1.4.0
+   Compiling crossbeam-utils v0.8.21
+   Compiling regex-syntax v0.8.10
+   Compiling lexical-write-integer v1.0.6
+   Compiling lexical-parse-integer v1.0.6
+   Compiling semver v1.0.28
+   Compiling zmij v1.0.21
+   Compiling num-integer v0.1.46
+   Compiling num-complex v0.4.6
+   Compiling chrono v0.4.44
+   Compiling num-bigint v0.4.6
+   Compiling num-iter v0.1.45
+   Compiling itoa v1.0.18
+   Compiling serde v1.0.228
+   Compiling rustc_version v0.4.1
+   Compiling lexical-write-float v1.0.6
+   Compiling zstd-sys v2.0.16+zstd.1.5.7
+   Compiling lexical-parse-float v1.0.6
+   Compiling generic-array v0.14.7
+   Compiling num-rational v0.4.2
+   Compiling regex-automata v0.4.14
+   Compiling ryu v1.0.23
+   Compiling zstd-safe v7.2.4
+   Compiling crc32fast v1.5.0
+   Compiling vcpkg v0.2.15
+   Compiling serde_json v1.0.149
+   Compiling num v0.4.3
+   Compiling bitflags v2.11.0
+   Compiling lexical-core v1.0.6
+   Compiling flatbuffers v25.12.19
+   Compiling liblzma-sys v0.3.13
+   Compiling bzip2-sys v0.1.13+1.0.8
+   Compiling atoi v2.0.0
+   Compiling anstyle v1.0.14
+   Compiling adler2 v2.0.1
+   Compiling base64 v0.22.1
+   Compiling typenum v1.20.1
+   Compiling libz-sys v1.1.28
+   Compiling simd-adler32 v0.3.9
+   Compiling paste v1.0.15
+   Compiling miniz_oxide v0.8.9
+   Compiling zerocopy-derive v0.8.48
+   Compiling serde_derive v1.0.228
+   Compiling regex v1.12.3
+   Compiling crossbeam-epoch v0.9.18
+   Compiling either v1.15.0
+   Compiling zlib-rs v0.6.3
+   Compiling rayon-core v1.13.0
+   Compiling alloc-no-stdlib v2.0.4
+   Compiling alloc-stdlib v0.2.2
+   Compiling crossbeam-deque v0.8.6
+   Compiling minimap2-sys v0.1.30+minimap2.2.30
+   Compiling csv-core v0.1.13
+   Compiling equivalent v1.0.2
+   Compiling snap v1.1.1
+   Compiling rustix v1.1.4
+   Compiling utf8parse v0.2.2
+   Compiling syn v1.0.109
+   Compiling hashbrown v0.16.1
+   Compiling simdutf8 v0.1.5
+   Compiling getrandom v0.4.2
+   Compiling parking_lot_core v0.9.12
+   Compiling indexmap v2.13.1
+   Compiling anstyle-parse v1.0.0
+   Compiling csv v1.4.0
+   Compiling brotli-decompressor v5.0.0
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling ordered-float v2.10.1
+   Compiling flate2 v1.1.9
+   Compiling bzip2 v0.4.4
+   Compiling buffer-redux v1.1.0
+   Compiling log v0.4.29
+   Compiling anstyle-query v1.1.5
+   Compiling bytecount v0.6.9
+   Compiling ciborium-io v0.2.2
+   Compiling byteorder v1.5.0
+   Compiling winnow v1.0.4
+   Compiling linux-raw-sys v0.12.1
+   Compiling plotters-backend v0.3.7
+   Compiling colorchoice v1.0.5
+   Compiling clap_lex v1.1.0
+   Compiling scopeguard v1.2.0
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling smallvec v1.15.2
+   Compiling integer-encoding v3.0.4
+   Compiling twox-hash v2.1.2
+   Compiling lz4_flex v0.11.6
+   Compiling half v2.7.1
+   Compiling thrift v0.17.0
+   Compiling arrow-buffer v55.2.0
+   Compiling ciborium-ll v0.2.2
+   Compiling anstream v1.0.0
+   Compiling toml_parser v1.1.3+spec-1.1.0
+   Compiling lock_api v0.4.14
+   Compiling clap_builder v4.6.0
+   Compiling plotters-svg v0.3.7
+   Compiling arrow-data v55.2.0
+   Compiling env_filter v1.0.1
+   Compiling brotli v8.0.2
+   Compiling digest v0.10.7
+   Compiling rayon v1.11.0
+   Compiling arrow-array v55.2.0
+   Compiling itertools v0.10.5
+   Compiling serde_spanned v1.1.1
+   Compiling toml_datetime v0.7.5+spec-1.1.0
+   Compiling fastrand v2.4.0
+   Compiling winnow v0.7.15
+   Compiling hashbrown v0.14.5
+   Compiling arrow-select v55.2.0
+   Compiling arrow-ipc v55.2.0
+   Compiling arrow-row v55.2.0
+   Compiling arrow-arith v55.2.0
+   Compiling arrow-cast v55.2.0
+   Compiling arrow-string v55.2.0
+   Compiling arrow-ord v55.2.0
+   Compiling arrow-json v55.2.0
+   Compiling liblzma v0.3.6
+   Compiling arrow-csv v55.2.0
+   Compiling same-file v1.0.6
+   Compiling hexf-parse v0.2.1
+   Compiling seq-macro v0.3.6
+   Compiling jiff v0.2.23
+   Compiling cast v0.3.0
+   Compiling rsxcore v0.2.6 (/users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/rsxcore)
+   Compiling toml_writer v1.1.2+spec-1.1.0
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling toml v0.9.12+spec-1.1.0
+   Compiling criterion-plot v0.5.0
+   Compiling arrow v55.2.0
+   Compiling hexf v0.2.1
+   Compiling walkdir v2.5.0
+   Compiling dashmap v6.1.0
+   Compiling tempfile v3.27.0
+   Compiling clap v4.6.0
+   Compiling plotters v0.3.7
+   Compiling ciborium v0.2.2
+   Compiling tinytemplate v1.2.1
+   Compiling memmap2 v0.9.10
+   Compiling is-terminal v0.4.17
+   Compiling anes v0.1.6
+   Compiling oorandom v11.1.5
+   Compiling criterion v0.5.1
+   Compiling env_logger v0.11.10
+   Compiling zstd v0.13.3
+   Compiling parquet v55.2.0
+   Compiling needletail v0.6.3
+   Compiling minimap2 v0.1.31+minimap2.2.30
+    Finished `test` profile [unoptimized] target(s) in 40.33s
+     Running unittests src/lib.rs (/tmp/rsx-rs-final-1756165/target/debug/deps/rsx_core-868d0cb220437d1a)
+arrow_columnar_ns=265454563 marker_stream_ns=3046459194 speedup≈11.48x
+     Running tests/test_bayes_profile.rs (/tmp/rsx-rs-final-1756165/target/debug/deps/test_bayes_profile-94db4f2813987f15)
+     Running tests/test_compute_backend.rs (/tmp/rsx-rs-final-1756165/target/debug/deps/test_compute_backend-e6768812a65a2223)
+     Running tests/test_header_sync.rs (/tmp/rsx-rs-final-1756165/target/debug/deps/test_header_sync-cfe8c7238b97ba42)
+     Running tests/test_pipeline.rs (/tmp/rsx-rs-final-1756165/target/debug/deps/test_pipeline-0f8e71f599fc4243)
+     Running tests/test_precision.rs (/tmp/rsx-rs-final-1756165/target/debug/deps/test_precision-b24bb2a326dfc8aa)
+     Running tests/test_run_profile.rs (/tmp/rsx-rs-final-1756165/target/debug/deps/test_run_profile-d20ff3dba957decb)
+Pixi task (prepare-python-build in python): python scripts/prepare_python_build.py
+
+Pixi task (build-python in python): cd rsx-python && PYO3_USE_ABI3_FORWARD_COMPATIBILITY=1 maturin develop --release
+🍹 Building a mixed python/rust project
+🔗 Found pyo3 bindings with abi3 support
+🐍 Found CPython 3.12 at /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/bin/python
+📡 Using build options features from pyproject.toml
+   Compiling libc v0.2.184
+   Compiling autocfg v1.5.0
+   Compiling proc-macro2 v1.0.106
+   Compiling unicode-ident v1.0.24
+   Compiling quote v1.0.45
+   Compiling libm v0.2.16
+   Compiling cfg-if v1.0.4
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.9
+   Compiling pkg-config v0.3.33
+   Compiling version_check v0.9.5
+   Compiling zerocopy v0.8.48
+   Compiling once_cell v1.21.4
+   Compiling num-traits v0.2.19
+   Compiling getrandom v0.3.4
+   Compiling memchr v2.8.0
+   Compiling ahash v0.8.12
+   Compiling target-lexicon v0.12.16
+   Compiling bytes v1.11.1
+   Compiling iana-time-zone v0.1.65
+   Compiling arrow-schema v55.2.0
+   Compiling syn v2.0.117
+   Compiling hashbrown v0.15.5
+   Compiling jobserver v0.1.34
+   Compiling pyo3-build-config v0.23.5
+   Compiling serde_core v1.0.228
+   Compiling cc v1.4.0
+   Compiling lexical-util v1.0.7
+   Compiling num-integer v0.1.46
+   Compiling num-complex v0.4.6
+   Compiling chrono v0.4.44
+   Compiling num-bigint v0.4.6
+   Compiling num-iter v0.1.45
+   Compiling lexical-write-integer v1.0.6
+   Compiling lexical-parse-integer v1.0.6
+   Compiling aho-corasick v1.1.4
+   Compiling crossbeam-utils v0.8.21
+   Compiling semver v1.0.28
+   Compiling regex-syntax v0.8.10
+   Compiling zstd-sys v2.0.16+zstd.1.5.7
+   Compiling rustc_version v0.4.1
+   Compiling lexical-parse-float v1.0.6
+   Compiling num-rational v0.4.2
+   Compiling num v0.4.3
+   Compiling lexical-write-float v1.0.6
+   Compiling generic-array v0.14.7
+   Compiling vcpkg v0.2.15
+   Compiling ryu v1.0.23
+   Compiling regex-automata v0.4.14
+   Compiling crc32fast v1.5.0
+   Compiling bitflags v2.11.0
+   Compiling zstd-safe v7.2.4
+   Compiling zerocopy-derive v0.8.48
+   Compiling libz-sys v1.1.28
+   Compiling lexical-core v1.0.6
+   Compiling flatbuffers v25.12.19
+   Compiling liblzma-sys v0.3.13
+   Compiling bzip2-sys v0.1.13+1.0.8
+   Compiling atoi v2.0.0
+   Compiling simd-adler32 v0.3.9
+   Compiling paste v1.0.15
+   Compiling itoa v1.0.18
+   Compiling zmij v1.0.21
+   Compiling base64 v0.22.1
+   Compiling typenum v1.20.1
+   Compiling adler2 v2.0.1
+   Compiling miniz_oxide v0.8.9
+   Compiling regex v1.12.3
+   Compiling alloc-no-stdlib v2.0.4
+   Compiling zlib-rs v0.6.3
+   Compiling serde v1.0.228
+   Compiling serde_json v1.0.149
+   Compiling alloc-stdlib v0.2.2
+   Compiling crossbeam-epoch v0.9.18
+   Compiling serde_derive v1.0.228
+   Compiling minimap2-sys v0.1.30+minimap2.2.30
+   Compiling pyo3-ffi v0.23.5
+   Compiling pyo3-macros-backend v0.23.5
+   Compiling csv-core v0.1.13
+   Compiling syn v1.0.109
+   Compiling parking_lot_core v0.9.12
+   Compiling hashbrown v0.16.1
+   Compiling rayon-core v1.13.0
+   Compiling getrandom v0.4.2
+   Compiling rustix v1.1.4
+   Compiling flate2 v1.1.9
+   Compiling equivalent v1.0.2
+   Compiling snap v1.1.1
+   Compiling utf8parse v0.2.2
+   Compiling simdutf8 v0.1.5
+   Compiling anstyle-parse v1.0.0
+   Compiling indexmap v2.13.1
+   Compiling csv v1.4.0
+   Compiling half v2.7.1
+   Compiling crossbeam-deque v0.8.6
+   Compiling arrow-buffer v55.2.0
+   Compiling bzip2 v0.4.4
+   Compiling brotli-decompressor v5.0.0
+   Compiling arrow-data v55.2.0
+   Compiling arrow-array v55.2.0
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling ordered-float v2.10.1
+   Compiling buffer-redux v1.1.0
+   Compiling memoffset v0.9.1
+   Compiling integer-encoding v3.0.4
+   Compiling bytecount v0.6.9
+   Compiling colorchoice v1.0.5
+   Compiling smallvec v1.15.2
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling heck v0.5.0
+   Compiling twox-hash v2.1.2
+   Compiling anstyle v1.0.14
+   Compiling anstyle-query v1.1.5
+   Compiling scopeguard v1.2.0
+   Compiling linux-raw-sys v0.12.1
+   Compiling log v0.4.29
+   Compiling winnow v1.0.4
+   Compiling arrow-select v55.2.0
+   Compiling arrow-ipc v55.2.0
+   Compiling byteorder v1.5.0
+   Compiling thrift v0.17.0
+   Compiling arrow-cast v55.2.0
+   Compiling arrow-string v55.2.0
+   Compiling liblzma v0.3.6
+   Compiling arrow-csv v55.2.0
+   Compiling arrow-json v55.2.0
+   Compiling arrow-ord v55.2.0
+   Compiling toml_parser v1.1.3+spec-1.1.0
+   Compiling arrow-arith v55.2.0
+   Compiling arrow-row v55.2.0
+   Compiling env_filter v1.0.1
+   Compiling lock_api v0.4.14
+   Compiling anstream v1.0.0
+   Compiling lz4_flex v0.11.6
+   Compiling digest v0.10.7
+   Compiling brotli v8.0.2
+   Compiling serde_spanned v1.1.1
+   Compiling toml_datetime v0.7.5+spec-1.1.0
+   Compiling pyo3 v0.23.5
+   Compiling either v1.15.0
+   Compiling toml_writer v1.1.2+spec-1.1.0
+   Compiling seq-macro v0.3.6
+   Compiling fastrand v2.4.0
+   Compiling rsxcore v0.2.6 (/users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/rsxcore)
+   Compiling jiff v0.2.23
+   Compiling winnow v0.7.15
+   Compiling hexf-parse v0.2.1
+   Compiling hashbrown v0.14.5
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling toml v0.9.12+spec-1.1.0
+   Compiling dashmap v6.1.0
+   Compiling hexf v0.2.1
+   Compiling tempfile v3.27.0
+   Compiling rayon v1.11.0
+   Compiling env_logger v0.11.10
+   Compiling pyo3-macros v0.23.5
+   Compiling arrow v55.2.0
+   Compiling memmap2 v0.9.10
+   Compiling unindent v0.2.4
+   Compiling indoc v2.0.7
+   Compiling zstd v0.13.3
+   Compiling parquet v55.2.0
+   Compiling needletail v0.6.3
+   Compiling minimap2 v0.1.31+minimap2.2.30
+   Compiling pyrsx v0.2.6 (/users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/rsx-python)
+    Finished `release` profile [optimized] target(s) in 2m 41s
+📦 Built wheel for abi3 Python ≥ 3.9 to /tmp/rsx-rs-final-1756165/tmp/.tmpXu7IBH/pyrsx-0.2.6-cp39-abi3-linux_x86_64.whl
+🛠 Installed pyrsx-0.2.6
+The dev environment has been installed.
+   Compiling libc v0.2.184
+   Compiling autocfg v1.5.0
+   Compiling proc-macro2 v1.0.106
+   Compiling unicode-ident v1.0.24
+   Compiling quote v1.0.45
+   Compiling libm v0.2.16
+    Checking cfg-if v1.0.4
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.9
+   Compiling pkg-config v0.3.33
+   Compiling version_check v0.9.5
+   Compiling zerocopy v0.8.48
+    Checking memchr v2.8.0
+   Compiling num-traits v0.2.19
+    Checking once_cell v1.21.4
+   Compiling getrandom v0.3.4
+   Compiling ahash v0.8.12
+   Compiling serde_core v1.0.228
+    Checking bytes v1.11.1
+    Checking arrow-schema v55.2.0
+    Checking iana-time-zone v0.1.65
+   Compiling syn v2.0.117
+    Checking hashbrown v0.15.5
+    Checking lexical-util v1.0.7
+    Checking aho-corasick v1.1.4
+    Checking regex-syntax v0.8.10
+   Compiling jobserver v0.1.34
+   Compiling crossbeam-utils v0.8.21
+   Compiling crc32fast v1.5.0
+   Compiling cc v1.4.0
+    Checking lexical-parse-integer v1.0.6
+    Checking lexical-write-integer v1.0.6
+   Compiling zmij v1.0.21
+    Checking num-integer v0.1.46
+    Checking num-complex v0.4.6
+    Checking chrono v0.4.44
+   Compiling semver v1.0.28
+    Checking num-bigint v0.4.6
+    Checking num-iter v0.1.45
+    Checking itoa v1.0.18
+   Compiling serde v1.0.228
+    Checking simd-adler32 v0.3.9
+   Compiling rustc_version v0.4.1
+    Checking lexical-write-float v1.0.6
+    Checking lexical-parse-float v1.0.6
+   Compiling generic-array v0.14.7
+    Checking bitflags v2.11.0
+    Checking num-rational v0.4.2
+    Checking ryu v1.0.23
+   Compiling vcpkg v0.2.15
+    Checking utf8parse v0.2.2
+    Checking regex-automata v0.4.14
+   Compiling zstd-safe v7.2.4
+   Compiling serde_json v1.0.149
+    Checking adler2 v2.0.1
+    Checking miniz_oxide v0.8.9
+    Checking anstyle-parse v1.0.0
+    Checking num v0.4.3
+   Compiling zstd-sys v2.0.16+zstd.1.5.7
+   Compiling liblzma-sys v0.3.13
+   Compiling bzip2-sys v0.1.13+1.0.8
+    Checking lexical-core v1.0.6
+   Compiling flatbuffers v25.12.19
+    Checking atoi v2.0.0
+    Checking zlib-rs v0.6.3
+   Compiling paste v1.0.15
+    Checking anstyle-query v1.1.5
+   Compiling heck v0.5.0
+    Checking colorchoice v1.0.5
+    Checking anstyle v1.0.14
+   Compiling libz-sys v1.1.28
+    Checking base64 v0.22.1
+    Checking is_terminal_polyfill v1.70.2
+    Checking typenum v1.20.1
+    Checking anstream v1.0.0
+    Checking crossbeam-epoch v0.9.18
+    Checking flate2 v1.1.9
+    Checking either v1.15.0
+    Checking hashbrown v0.16.1
+    Checking regex v1.12.3
+    Checking log v0.4.29
+   Compiling rayon-core v1.13.0
+    Checking alloc-no-stdlib v2.0.4
+    Checking equivalent v1.0.2
+    Checking crossbeam-deque v0.8.6
+    Checking alloc-stdlib v0.2.2
+   Compiling minimap2-sys v0.1.30+minimap2.2.30
+    Checking csv-core v0.1.13
+    Checking indexmap v2.13.1
+   Compiling getrandom v0.4.2
+   Compiling snap v1.1.1
+   Compiling rustix v1.1.4
+   Compiling parking_lot_core v0.9.12
+    Checking simdutf8 v0.1.5
+   Compiling syn v1.0.109
+    Checking csv v1.4.0
+   Compiling zerocopy-derive v0.8.48
+   Compiling serde_derive v1.0.228
+    Checking brotli-decompressor v5.0.0
+    Checking crypto-common v0.1.7
+    Checking block-buffer v0.10.4
+    Checking ordered-float v2.10.1
+    Checking buffer-redux v1.1.0
+    Checking linux-raw-sys v0.12.1
+    Checking byteorder v1.5.0
+    Checking scopeguard v1.2.0
+    Checking winnow v1.0.4
+    Checking twox-hash v2.1.2
+    Checking integer-encoding v3.0.4
+   Compiling target-lexicon v0.12.16
+    Checking smallvec v1.15.2
+    Checking bytecount v0.6.9
+    Checking toml_parser v1.1.3+spec-1.1.0
+    Checking thrift v0.17.0
+    Checking lz4_flex v0.11.6
+    Checking lock_api v0.4.14
+    Checking brotli v8.0.2
+    Checking bzip2 v0.4.4
+    Checking digest v0.10.7
+    Checking rayon v1.11.0
+    Checking env_filter v1.0.1
+    Checking toml_datetime v0.7.5+spec-1.1.0
+    Checking serde_spanned v1.1.1
+   Compiling rsxcore v0.2.6 (/users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/rsxcore)
+   Compiling seq-macro v0.3.6
+    Checking hashbrown v0.14.5
+   Compiling hexf-parse v0.2.1
+    Checking fastrand v2.4.0
+    Checking toml_writer v1.1.2+spec-1.1.0
+    Checking jiff v0.2.23
+    Checking winnow v0.7.15
+    Checking cpufeatures v0.2.17
+    Checking sha2 v0.10.9
+    Checking dashmap v6.1.0
+    Checking tempfile v3.27.0
+   Compiling hexf v0.2.1
+    Checking memmap2 v0.9.10
+    Checking half v2.7.1
+    Checking strsim v0.11.1
+    Checking clap_lex v1.1.0
+   Compiling pyo3-build-config v0.23.5
+    Checking arrow-buffer v55.2.0
+    Checking clap_builder v4.6.0
+    Checking arrow-data v55.2.0
+   Compiling clap_derive v4.6.0
+    Checking toml v0.9.12+spec-1.1.0
+    Checking arrow-array v55.2.0
+    Checking plotters-backend v0.3.7
+    Checking ciborium-io v0.2.2
+    Checking ciborium-ll v0.2.2
+    Checking plotters-svg v0.3.7
+    Checking env_logger v0.11.10
+    Checking itertools v0.10.5
+    Checking same-file v1.0.6
+    Checking cast v0.3.0
+    Checking walkdir v2.5.0
+    Checking clap v4.6.0
+    Checking plotters v0.3.7
+    Checking ciborium v0.2.2
+    Checking tinytemplate v1.2.1
+    Checking is-terminal v0.4.17
+    Checking anes v0.1.6
+    Checking arrow-select v55.2.0
+    Checking arrow-ipc v55.2.0
+    Checking arrow-row v55.2.0
+    Checking arrow-arith v55.2.0
+    Checking criterion-plot v0.5.0
+    Checking oorandom v11.1.5
+   Compiling pyo3-ffi v0.23.5
+    Checking arrow-cast v55.2.0
+    Checking arrow-ord v55.2.0
+    Checking arrow-string v55.2.0
+    Checking criterion v0.5.1
+   Compiling pyo3-macros-backend v0.23.5
+   Compiling memoffset v0.9.1
+    Checking bumpalo v3.20.2
+   Compiling pyo3 v0.23.5
+    Checking zopfli v0.8.3
+   Compiling rsx-cli v0.2.6 (/users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/rsx-cli)
+    Checking zip v4.6.1
+    Checking arrow-json v55.2.0
+    Checking arrow-csv v55.2.0
+   Compiling indoc v2.0.7
+    Checking arrow v55.2.0
+    Checking unindent v0.2.4
+    Checking liblzma v0.3.6
+   Compiling pyo3-macros v0.23.5
+    Checking zstd v0.13.3
+    Checking needletail v0.6.3
+    Checking parquet v55.2.0
+    Checking minimap2 v0.1.31+minimap2.2.30
+    Checking pyrsx v0.2.6 (/users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/rsx-python)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 37.23s
+   Compiling syn v2.0.117
+   Compiling simd-adler32 v0.3.9
+   Compiling heck v0.5.0
+   Compiling anstream v1.0.0
+   Compiling target-lexicon v0.12.16
+   Compiling strsim v0.11.1
+   Compiling rsxcore v0.2.6 (/users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/rsxcore)
+   Compiling bumpalo v3.20.2
+   Compiling miniz_oxide v0.8.9
+   Compiling zopfli v0.8.3
+   Compiling clap_builder v4.6.0
+   Compiling env_logger v0.11.10
+   Compiling memoffset v0.9.1
+   Compiling rsx-cli v0.2.6 (/users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/rsx-cli)
+   Compiling indoc v2.0.7
+   Compiling unindent v0.2.4
+   Compiling flate2 v1.1.9
+   Compiling pyo3-build-config v0.23.5
+   Compiling zip v4.6.1
+   Compiling needletail v0.6.3
+   Compiling minimap2 v0.1.31+minimap2.2.30
+   Compiling pyo3-macros-backend v0.23.5
+   Compiling pyo3-ffi v0.23.5
+   Compiling pyo3 v0.23.5
+   Compiling zerocopy-derive v0.8.48
+   Compiling serde_derive v1.0.228
+   Compiling clap_derive v4.6.0
+   Compiling zerocopy v0.8.48
+   Compiling clap v4.6.0
+   Compiling serde v1.0.228
+   Compiling pyo3-macros v0.23.5
+   Compiling tinytemplate v1.2.1
+   Compiling half v2.7.1
+   Compiling ahash v0.8.12
+   Compiling arrow-buffer v55.2.0
+   Compiling ciborium-ll v0.2.2
+   Compiling ciborium v0.2.2
+   Compiling arrow-data v55.2.0
+   Compiling criterion v0.5.1
+   Compiling arrow-array v55.2.0
+   Compiling arrow-select v55.2.0
+   Compiling arrow-ipc v55.2.0
+   Compiling arrow-arith v55.2.0
+   Compiling arrow-row v55.2.0
+   Compiling arrow-cast v55.2.0
+   Compiling arrow-ord v55.2.0
+   Compiling arrow-string v55.2.0
+   Compiling arrow-json v55.2.0
+   Compiling arrow-csv v55.2.0
+   Compiling parquet v55.2.0
+   Compiling arrow v55.2.0
+   Compiling pyrsx v0.2.6 (/users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/rsx-python)
+    Finished `test` profile [unoptimized] target(s) in 26.84s
+────────────
+ Nextest run ID 129d2aa7-1603-4895-aecb-6151fb59a329 with nextest profile: default
+    Starting 143 tests across 10 binaries
+        PASS [   0.011s] (  1/143) rsx-cli::bin/rsx repro_archive::tests::atomic_writer_rejects_a_member_checksum_mismatch
+        PASS [   0.011s] (  2/143) rsx-cli::test_profile_cli depth_profile_controls_and_hydrates_streaming_policy
+        PASS [   0.013s] (  3/143) rsx-cli::test_profile_cli triage_profile_posterior_family_reaches_the_runtime_calculation
+        PASS [   0.015s] (  4/143) rsx-cli::test_profile_cli triage_profile_priors_reach_the_runtime_calculation
+        PASS [   0.010s] (  5/143) rsx-cli::bin/rsx tests::a_genuine_parse_error_is_not_a_display_request
+        PASS [   0.012s] (  6/143) rsx-cli::bin/rsx tests::bayesian_profile_fields_are_cli_overridable
+        PASS [   0.009s] (  7/143) rsx-cli::bin/rsx tests::malformed_groups_are_rejected
+        PASS [   0.013s] (  8/143) rsx-cli::bin/rsx tests::help_and_version_are_display_requests_not_failures
+        PASS [   0.008s] (  9/143) rsx-cli::bin/rsx tests::pair_groups_are_accepted
+        PASS [   0.012s] ( 10/143) rsx-cli::bin/rsx tests::missing_groups_uses_popmap_resolution
+        PASS [   0.008s] ( 11/143) rsxcore bitset::tests::test_bitset_clear
+        PASS [   0.011s] ( 12/143) rsx-cli::bin/rsx tests::profile_supplies_required_arguments_and_cli_overrides_values
+        PASS [   0.008s] ( 13/143) rsxcore bitset::tests::test_bitset_large
+        PASS [   0.008s] ( 14/143) rsxcore bitset::tests::test_bitset_masked_count
+        PASS [   0.008s] ( 15/143) rsxcore bitset::tests::test_bitset_set_and_count
+        PASS [   0.008s] ( 16/143) rsxcore bitset::tests::test_group_mask_from_columns
+        PASS [   0.008s] ( 17/143) rsxcore c_api::commands::cstr_tests::cstr_to_string_accepts_valid_utf8
+        PASS [   0.007s] ( 18/143) rsxcore c_api::commands::cstr_tests::cstr_to_string_rejects_invalid_utf8
+        PASS [   0.008s] ( 19/143) rsxcore c_api::commands::cstr_tests::cstr_to_string_rejects_null
+        PASS [   0.009s] ( 20/143) rsxcore commands::pca::tests::run_to_arrow_matches_file_based_pca
+        PASS [   0.007s] ( 21/143) rsxcore commands::process::tests::parallel_merge_capacity_scales_with_input_size
+        PASS [   0.008s] ( 22/143) rsxcore commands::process::tests::parallel_merge_capacity_uses_input_metadata
+        PASS [   0.008s] ( 23/143) rsxcore commands::process::tests::process_errors_when_an_input_file_is_unreadable
+        PASS [   0.009s] ( 24/143) rsxcore commands::process::tests::process_header_matches_retained_rows_with_min_depth
+        PASS [   0.009s] ( 25/143) rsxcore commands::signif::tests::signif_f64_threshold_emits_strong_marker
+        PASS [   0.008s] ( 26/143) rsxcore commands::signif::tests::signif_fdr_plus_fasta_is_rejected_without_truncating_output
+        PASS [   0.008s] ( 27/143) rsxcore commands::signif::tests::signif_fdr_two_pass_writes_table
+        PASS [   0.008s] ( 28/143) rsxcore commands::triage::tests::run_to_arrow_matches_file_based_triage
+        PASS [   0.008s] ( 29/143) rsxcore io::seq_reader::tests::test_count_sequences_keeps_distinct_long_reads
+        PASS [   0.008s] ( 30/143) rsxcore io::seq_reader::tests::test_count_sequences_packed_uses_inline_short_read_key
+        PASS [   0.008s] ( 31/143) rsxcore io::seq_reader::tests::test_extension_matching
+        PASS [   0.007s] ( 32/143) rsxcore io::seq_reader::tests::test_pack_2bit_case_insensitive
+        PASS [   0.007s] ( 33/143) rsxcore io::seq_reader::tests::test_pack_2bit_compression
+        PASS [   0.007s] ( 34/143) rsxcore io::seq_reader::tests::test_pack_unpack_roundtrip
+        PASS [   0.007s] ( 35/143) rsxcore io::table_io::tests::test_fast_parse_u16
+        PASS [   0.008s] ( 36/143) rsxcore io::table_io::tests::test_table_header
+        PASS [   0.007s] ( 37/143) rsxcore kmer::tests::test_canonical_deterministic
+        PASS [   0.007s] ( 38/143) rsxcore kmer::tests::test_canonical_different_seqs_differ
+        PASS [   0.007s] ( 39/143) rsxcore kmer::tests::test_canonical_is_symmetric
+        PASS [   0.008s] ( 40/143) rsxcore kmer::tests::test_group_empty_and_short
+        PASS [   0.007s] ( 41/143) rsxcore kmer::tests::test_group_identical_together
+        PASS [   0.007s] ( 42/143) rsxcore kmer::tests::test_group_single_base_error_not_guaranteed
+        PASS [   0.007s] ( 43/143) rsxcore kmer::tests::test_kmer_encoding_roundtrip
+        PASS [   0.007s] ( 44/143) rsxcore kmer::tests::test_min_hash_groups_identical_windows
+        PASS [   0.007s] ( 45/143) rsxcore kmer::tests::test_min_hash_not_majority_label
+        PASS [   0.008s] ( 46/143) rsxcore kmer::tests::test_revcomp_correctness
+        PASS [   0.007s] ( 47/143) rsxcore marker::tests::test_marker_fasta_bitset_output
+        PASS [   0.007s] ( 48/143) rsxcore marker::tests::test_marker_reset
+        PASS [   0.007s] ( 49/143) rsxcore marker::tests::test_marker_table_output
+        PASS [   0.008s] ( 50/143) rsxcore popmap::tests::test_basic_popmap
+        PASS [   0.008s] ( 51/143) rsxcore popmap::tests::test_resolve_groups_too_few
+        PASS [   0.008s] ( 52/143) rsxcore popmap::tests::test_resolve_groups_two
+        PASS [   0.007s] ( 53/143) rsxcore popmap::tests::test_windows_line_endings
+        PASS [   0.010s] ( 54/143) rsxcore source::tests::file_arrow_parquet_marker_counts_agree
+        PASS [   0.008s] ( 55/143) rsxcore stats::tests::test_bayes_factor_no_association
+        PASS [   0.021s] ( 56/143) rsxcore source::tests::freq_outputs_match_across_sources
+        PASS [   0.007s] ( 57/143) rsxcore stats::tests::test_bayes_factor_strong_association
+        PASS [   0.008s] ( 58/143) rsxcore stats::tests::test_bh_fdr_basic
+        PASS [   0.007s] ( 59/143) rsxcore stats::tests::test_bh_fdr_monotone
+        PASS [   0.007s] ( 60/143) rsxcore stats::tests::test_bonferroni
+        PASS [   0.007s] ( 61/143) rsxcore stats::tests::test_cg_basic_and_small_p
+        PASS [   0.007s] ( 62/143) rsxcore stats::tests::test_cg_exponent_boundary_cases
+        PASS [   0.007s] ( 63/143) rsxcore stats::tests::test_cg_significant_digits_and_scientific
+        PASS [   0.008s] ( 64/143) rsxcore stats::tests::test_cg_used_in_p_association_matches_expected_strings
+        PASS [   0.007s] ( 65/143) rsxcore stats::tests::test_chi_squared_known_values
+        PASS [   0.007s] ( 66/143) rsxcore stats::tests::test_chi_squared_yates_large_values_no_overflow
+        PASS [   0.007s] ( 67/143) rsxcore stats::tests::test_configurable_bayes_factor_rejects_non_positive_prior_shapes
+        PASS [   0.008s] ( 68/143) rsxcore stats::tests::test_configurable_bayes_factor_uniform_profile_matches_compatibility_api
+        PASS [   0.007s] ( 69/143) rsxcore stats::tests::test_configurable_bayes_factor_uses_distinct_group_and_null_priors
+        PASS [   0.007s] ( 70/143) rsxcore stats::tests::test_em_convergence
+        PASS [   0.007s] ( 71/143) rsxcore stats::tests::test_equal_distribution_not_significant
+        PASS [   0.007s] ( 72/143) rsxcore stats::tests::test_find_median_avoids_overflow_at_maximum_depth
+        PASS [   0.007s] ( 73/143) rsxcore stats::tests::test_find_median_even
+        PASS [   0.008s] ( 74/143) rsxcore stats::tests::test_find_median_matches_sorted_definition
+        PASS [   0.007s] ( 75/143) rsxcore stats::tests::test_find_median_odd
+        PASS [   0.007s] ( 76/143) rsxcore stats::tests::test_fisher_exact_invalid_table_returns_one
+        PASS [   0.008s] ( 77/143) rsxcore stats::tests::test_fisher_exact_no_association
+        PASS [   0.007s] ( 78/143) rsxcore stats::tests::test_fisher_exact_small_sample
+        PASS [   0.007s] ( 79/143) rsxcore stats::tests::test_fisher_exact_strong_association
+        PASS [   0.007s] ( 80/143) rsxcore stats::tests::test_fisher_exact_strong_signal_stable_sum
+        PASS [   0.008s] ( 81/143) rsxcore stats::tests::test_fisher_exact_two_sided_known_table
+        PASS [   0.007s] ( 82/143) rsxcore stats::tests::test_g_test_no_association
+        PASS [   0.007s] ( 83/143) rsxcore stats::tests::test_g_test_strong_association
+        PASS [   0.007s] ( 84/143) rsxcore stats::tests::test_group_bias
+        PASS [   0.008s] ( 85/143) rsxcore stats::tests::test_group_bias_empty_group
+        PASS [   0.007s] ( 86/143) rsxcore stats::tests::test_logistic_basic
+        PASS [   0.007s] ( 87/143) rsxcore stats::tests::test_p_association_floor
+        PASS [   0.007s] ( 88/143) rsxcore stats::tests::test_posterior_no_signal
+        PASS [   0.007s] ( 89/143) rsxcore stats::tests::test_posterior_strong_signal
+        PASS [   0.007s] ( 90/143) rsxcore stats::tests::test_posterior_strong_signal_is_symmetric
+        PASS [   0.007s] ( 91/143) rsxcore stats::tests::test_weighted_bh_excludes_zero_weight_cells
+        PASS [   0.007s] ( 92/143) rsxcore stats::tests::test_weighted_bh_matches_expanded_marker_values
+        PASS [   0.007s] ( 93/143) rsxcore status::tests::test_catch_unwind_panic
+        PASS [   0.007s] ( 94/143) rsxcore status::tests::test_catch_unwind_returns_callback_status
+        PASS [   0.007s] ( 95/143) rsxcore status::tests::test_catch_unwind_success
+        PASS [   0.007s] ( 96/143) rsxcore status::tests::test_error_overwrite
+        PASS [   0.007s] ( 97/143) rsxcore status::tests::test_interior_nul_is_handled
+        PASS [   0.007s] ( 98/143) rsxcore status::tests::test_set_and_get_last_error
+        PASS [   0.008s] ( 99/143) rsxcore::test_bayes_profile complete_profile_hydrates_with_stable_digest
+        PASS [   0.007s] (100/143) rsxcore::test_bayes_profile directional_posterior_uses_null_prevalence_and_direction_weight
+        PASS [   0.007s] (101/143) rsxcore::test_bayes_profile posterior_prevalence_families_hydrate_and_change_the_calculation
+        PASS [   0.007s] (102/143) rsxcore::test_compute_backend backend_names_are_explicit
+        PASS [   0.007s] (103/143) rsxcore::test_compute_backend cpu_batch_matches_scalar_reference
+        PASS [   0.007s] (104/143) rsxcore::test_header_sync generated_c_header_matches_the_r_package_copy
+        PASS [   0.009s] (105/143) rsxcore::test_pipeline distrib_posterior_uses_the_configured_direction_weight
+        PASS [   0.007s] (106/143) rsxcore::test_pipeline test_depth_command
+        PASS [   0.007s] (107/143) rsxcore::test_pipeline test_distrib_command
+        PASS [   0.007s] (108/143) rsxcore::test_pipeline test_freq_command
+        PASS [   0.009s] (109/143) rsxcore::test_pipeline test_map_command
+        PASS [   0.012s] (110/143) rsxcore::test_pipeline test_full_pipeline
+        PASS [   0.008s] (111/143) rsxcore::test_pipeline test_pca_command_uses_depth_values
+        PASS [   0.007s] (112/143) rsxcore::test_pipeline test_signif_command
+        PASS [   0.015s] (113/143) rsxcore::test_pipeline test_process_command
+        PASS [   0.007s] (114/143) rsxcore::test_pipeline test_signif_fasta_output
+        PASS [   0.007s] (115/143) rsxcore::test_pipeline test_subset_command
+        PASS [   0.007s] (116/143) rsxcore::test_pipeline test_triage_command_outputs_biological_candidate_classes
+        PASS [   0.006s] (117/143) rsxcore::test_precision test_bonferroni_identity
+        PASS [   0.006s] (118/143) rsxcore::test_precision test_cg_format_matches_cpp_g
+        PASS [   0.006s] (119/143) rsxcore::test_precision test_chi_squared_exact_values
+        PASS [   0.007s] (120/143) rsxcore::test_precision test_depth_exact_and_streaming_report_mathematical_medians
+        PASS [   0.065s] (121/143) rsxcore::test_precision test_bitset_group_counts_consistent
+        PASS [   0.007s] (122/143) rsxcore::test_precision test_distrib_exact_output
+        PASS [   0.007s] (123/143) rsxcore::test_precision test_distrib_fdr_uses_marker_multiplicity
+        PASS [   0.007s] (124/143) rsxcore::test_precision test_freq_exact_output
+        PASS [   1.572s] (125/143) rsxcore commands::pca::gram_tests::sparse_rank1_matches_naive_and_beats_dense_on_sparse_rows
+        PASS [   0.256s] (126/143) rsxcore::test_precision test_marker_table_parallel_fold_matches_serial_frequency
+        PASS [   0.008s] (127/143) rsxcore::test_precision test_markers_table_crlf_depth_fields
+        PASS [   0.007s] (128/143) rsxcore::test_precision test_p_value_floor
+        PASS [   0.007s] (129/143) rsxcore::test_precision test_p_value_monotonicity
+        PASS [   0.007s] (130/143) rsxcore::test_precision test_p_value_symmetry
+        PASS [   0.007s] (131/143) rsxcore::test_run_profile depth_profile_records_the_streaming_policy
+        PASS [   0.010s] (132/143) rsxcore::test_run_profile every_analysis_command_has_a_strict_toml_variant
+        PASS [   0.007s] (133/143) rsxcore::test_run_profile legacy_directional_profile_serializes_its_uniform_prior_defaults
+        PASS [   0.007s] (134/143) rsxcore::test_run_profile run_profile_hydrates_beta_posterior_prevalence_families
+        PASS [   0.007s] (135/143) rsxcore::test_run_profile run_profile_hydrates_explicit_beta_priors_for_bayesian_commands
+        PASS [   0.007s] (136/143) rsxcore::test_run_profile run_profile_rejects_unknown_command_fields
+        PASS [   1.824s] (137/143) rsxcore::test_precision test_marker_table_parallel_filter_map_collect_preserves_serial_order
+        PASS [   4.375s] (138/143) rsxcore::test_precision test_depth_exact_parallel_matches_streaming_large_table
+        PASS [   6.979s] (139/143) rsxcore source::tests::arrow_columnar_freq_matches_marker_stream_and_is_faster
+        PASS [   7.505s] (140/143) rsx-cli::test_profile_cli invalid_profile_syntax_still_creates_a_resolution_failure_archive
+        PASS [   8.074s] (141/143) rsx-cli::test_profile_cli unhandled_termination_leaves_the_started_archive
+        PASS [  10.843s] (142/143) rsx-cli::test_profile_cli failed_analysis_keeps_the_hydrated_profile_written_before_execution
+        PASS [  21.705s] (143/143) rsx-cli::test_profile_cli successful_analysis_creates_a_completed_repeatable_archive
+────────────
+     Summary [  21.706s] 143 tests run: 143 passed, 0 skipped
+Pixi task (prepare-python-build in python): python scripts/prepare_python_build.py
+
+Pixi task (build-python in python): cd rsx-python && PYO3_USE_ABI3_FORWARD_COMPATIBILITY=1 maturin develop --release
+🍹 Building a mixed python/rust project
+🔗 Found pyo3 bindings with abi3 support
+🐍 Found CPython 3.12 at /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/bin/python
+📡 Using build options features from pyproject.toml
+    Finished `release` profile [optimized] target(s) in 0.16s
+📦 Built wheel for abi3 Python ≥ 3.9 to /tmp/rsx-rs-final-1756165/tmp/.tmpM5IDff/pyrsx-0.2.6-cp39-abi3-linux_x86_64.whl
+🛠 Installed pyrsx-0.2.6
+
+Pixi task (test-python in python): PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 pytest rsx-python/tests/
+i Loading rsxr
+Merging 1 marker tables (buffer: 2000000 entries)...
