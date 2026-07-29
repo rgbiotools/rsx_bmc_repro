@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-RSX_REVISION = "d605b84d7d00c1b8776e19e453a13f7356fc0b95"
+RSX_REVISION = "b3ebcf26454cf9142e0ad25e15ad8aa92b0b38c8"
 
 
 class UpgradePayloadTests(unittest.TestCase):

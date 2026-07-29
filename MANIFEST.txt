@@ -1,7 +1,7 @@
 rsx_bmc_repro release manifest
 generated_utc=2026-07-29
 package_version=0.2.3
-rsx_revision=d605b84d7d00c1b8776e19e453a13f7356fc0b95
+rsx_revision=b3ebcf26454cf9142e0ad25e15ad8aa92b0b38c8
 rsx_version=0.2.6
 paper_concept_doi=10.5281/zenodo.20531538
 
