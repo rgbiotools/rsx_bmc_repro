@@ -1,0 +1,23 @@
+#+title: rsx-rs final binding verification on Elja
+#+date: 2026-07-29
+
+Slurm job =1756165= verified rsx-rs revision
+=b3ebcf26454cf9142e0ad25e15ad8aa92b0b38c8= on an Elja CPU node. The job
+used isolated Cargo, Pixi, and temporary directories. It ran:
+
+- =cargo fmt --check= and workspace =clippy= with warnings denied;
+- the Arrow columnar equivalence and timing test with =arrow-input= enabled;
+- all workspace tests through =cargo nextest=;
+- the complete Python binding suite, including strict Pydantic profile models
+  and the checked JSON Schema; and
+- the R binding suite after a package-local Rust build.
+
+The Rust run passed 143 of 143 tests with no skips. Python passed 45 of 45
+tests, and the R suite passed 25 of 25 assertions. The Arrow test produced the
+same histogram through both paths and measured 11.48-fold speedup for the
+columnar reduction in this run.
+
+The standard-output SHA256 is
+=cbb2001d5561820cc8162cf4aa80376071b8dba72e598cbfe8ef892dd002dc9d=.
+The standard-error SHA256 is
+=2575098ca0d7e0acfefb2b9ca1d1252dbd9c05d685aaa02d7e2e5af1ba35a043=.

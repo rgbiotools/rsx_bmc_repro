@@ -1,0 +1,102 @@
+source_commit=b3ebcf26454cf9142e0ad25e15ad8aa92b0b38c8
+test_makevars_target_dir.sh: all assertions passed
+
+running 1 test
+test source::tests::arrow_columnar_freq_matches_marker_stream_and_is_faster ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 86 filtered out; finished in 3.83s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 12 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 15 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+
+Ignoring tomli: markers 'python_full_version < "3.11"' don't match your environment
+Ignoring plotnine: markers 'extra == "plot"' don't match your environment
+Requirement already satisfied: click>=8 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (8.4.2)
+Requirement already satisfied: narwhals>=1.0 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (2.21.2)
+Requirement already satisfied: pydantic<3,>=2 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (2.13.4)
+Requirement already satisfied: pyarrow>=14 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (24.0.0)
+Requirement already satisfied: typing-extensions>=4.12 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (4.15.0)
+Requirement already satisfied: annotated-types>=0.6.0 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (from pydantic<3,>=2) (0.8.0)
+Requirement already satisfied: pydantic-core==2.46.4 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (from pydantic<3,>=2) (2.46.4)
+Requirement already satisfied: typing-inspection>=0.4.2 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (from pydantic<3,>=2) (0.4.2)
+✏️ Setting installed package as editable
+.                                                                        [100%]
+1 passed in 0.22s
+Ignoring tomli: markers 'python_full_version < "3.11"' don't match your environment
+Ignoring plotnine: markers 'extra == "plot"' don't match your environment
+Requirement already satisfied: click>=8 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (8.4.2)
+Requirement already satisfied: narwhals>=1.0 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (2.21.2)
+Requirement already satisfied: pydantic<3,>=2 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (2.13.4)
+Requirement already satisfied: pyarrow>=14 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (24.0.0)
+Requirement already satisfied: typing-extensions>=4.12 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (4.15.0)
+Requirement already satisfied: annotated-types>=0.6.0 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (from pydantic<3,>=2) (0.8.0)
+Requirement already satisfied: pydantic-core==2.46.4 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (from pydantic<3,>=2) (2.46.4)
+Requirement already satisfied: typing-inspection>=0.4.2 in /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/.pixi/envs/python/lib/python3.12/site-packages (from pydantic<3,>=2) (0.4.2)
+✏️ Setting installed package as editable
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.0.2, pluggy-1.6.0
+rootdir: /users/home/rog32/Git/tmp/rsx-rs-verify-a681a38/rsx-python
+configfile: pyproject.toml
+collected 45 items
+
+rsx-python/tests/test_marker_table_from_arrow.py ..........              [ 22%]
+rsx-python/tests/test_profile_schema.py ..........                       [ 44%]
+rsx-python/tests/test_pyrsx.py .........................                 [100%]
+
+============================== 45 passed in 1.14s ==============================
+
+== Testing test-bindings.R =====================================================
+
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 0 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 1 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 2 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 3 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 4 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 5 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 6 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 7 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 8 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 9 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 10 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 11 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 12 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 13 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 14 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 15 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 16 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 17 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 18 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 19 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 20 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 21 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 22 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 23 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 24 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 25 ] Done!
