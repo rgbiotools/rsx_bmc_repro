@@ -26,6 +26,12 @@ This package follows the exact shape of other MCA/Zenodo repro entries in this c
 - CUDA crossover benchmarks on an NVIDIA A100 and RTX 5070, including raw
   repeated timings, transfer volumes, numerical error, and CPU/CUDA output
   identity on the amphibian panel under =artifacts/cuda/=.
+- The CUDA coverage campaign: one row per kernel, batch size and repetition for
+  both hosts under =results/cuda/cuda_coverage_*.csv=, the medians derived by
+  =scripts/summarize_cuda_coverage.py=, and the manuscript tables and crossover
+  figure rendered from that summary by =scripts/render_cuda_tables.py= and
+  =scripts/render_cuda_figure.py=. Every device ratio in the paper is
+  recomputable from those rows.
 - Fixed and Beta-integrated posterior-family sensitivity on all four literature
   panels. The complete runtime profiles, marker counts, and figure series are
   under =config/posterior_family_profiles.toml= and =results/posterior/=.
