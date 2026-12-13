@@ -2,9 +2,11 @@
 #+AUTHOR: Rohit Goswami
 #+OPTIONS: toc:nil
 
-Snakemake + pixi reproducibility harness for the benchmarks in the rsx BMC Bioinformatics paper ("rsx: a high-performance streaming toolkit for RAD-seq sex determination").
+Snakemake + pixi workflow behind the results in "rsx: a high-performance streaming toolkit for RAD-seq sex determination".
 
-This package follows the exact shape of other MCA/Zenodo repro entries in this collection (e.g. gprd_orchestrator, nebmmf_repro): pixi envs, profiles/<machine>/ for snakemake, workflow/Snakefile with param sweeps, smoke vs full configs, results, and archive tarball for deposition.
+- Paper (open access): Goswami and Goswami, /BMC Bioinformatics/ (2026), https://doi.org/10.1186/s12859-026-06628-4
+- Archive, latest version: https://doi.org/10.5281/zenodo.20531538
+- Software: https://github.com/rgbiotools/rsx-rs
 
 * What this reproduces
 - Synthetic RAD-seq-like timing regression suite (small/medium/large scales for process/distrib/signif/depth/freq/map/subset).
@@ -16,7 +18,7 @@ This package follows the exact shape of other MCA/Zenodo repro entries in this c
 - Exact depth-median contract: odd sample counts select the middle depth, while
   even sample counts average the adjacent middle depths and preserve
   half-integer values.
-- Reviewer resource matrix: five runs per case on Terra and Elja, with raw and
+- Resource matrix: five runs per case on Terra and Elja, with raw and
   aggregate wall, user, system, maximum-RSS, host, scale, and explicit thread
   metadata under =results/response/=.
 - K-mer approximation audit: seeded samples from all four deposited marker
@@ -112,7 +114,7 @@ Extract on a machine with pixi, cd into the tree, then `pixi run bench` to regen
 * Citation
 See CITATION.cff .
 
-Primary paper: rsx BMC Bioinformatics (in prep/submission). Cite the rsx-rs repo + this archive (Zenodo DOI 10.5281/zenodo.20531539) + the original RADSex DOI 10.1111/1755-0998.13360 for the literature datasets.
+Primary paper: doi:10.1186/s12859-026-06628-4. Cite the rsx-rs repo + this archive (Zenodo DOI 10.5281/zenodo.20531539) + the original RADSex DOI 10.1111/1755-0998.13360 for the literature datasets.
 
 * Relation to rsx-rs
 The workflow drives the analysis and plotting scripts in =rsx-rs/benchmarks/= from a
